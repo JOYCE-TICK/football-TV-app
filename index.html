@@ -165,7 +165,7 @@ const state={view:store.get('view','day'),date:startOfDay(new Date()),sel:new Se
 const tk=t=>t.id||t.name;
 const tState=t=>state.teams[tk(t)]?.s||'';
 const starred=m=>tState(m.home)==='star'||tState(m.away)==='star';
-const hiddenM=m=>!starred(m)&&(tState(m.home)==='hide'||tState(m.away)==='hide');
+const hiddenM=m=>tState(m.home)==='hide'&&tState(m.away)==='hide'; /* hidden only when both teams are ignored */
 const visible=ms=>state.showHidden?ms:ms.filter(m=>!hiddenM(m));
 function setTeam(t,s){const k=tk(t);if(!s||tState(t)===s)delete state.teams[k];else state.teams[k]={s,n:t.name};store.set('teams',state.teams)}
 let matches=[],errors=[],byId=new Map(),loadSeq=0;
@@ -380,7 +380,7 @@ function openLeagues(){
 }
 const teamCache=new Map();
 async function openTeams(lg){
- sheet(`<div class="sh"><h3>${esc(LG[lg].n)} teams</h3><button class="x" data-back aria-label="Back to leagues">‹</button></div><p class="note">★ puts a team's matches on top and keeps them visible. Ignore hides its matches (unless the opponent is highlighted).</p><div id="tl"><p class="note">Loading teams…</p></div>`);
+ sheet(`<div class="sh"><h3>${esc(LG[lg].n)} teams</h3><button class="x" data-back aria-label="Back to leagues">‹</button></div><p class="note">★ puts a team's matches on top and keeps them visible. Ignore hides a match only when both teams in it are ignored.</p><div id="tl"><p class="note">Loading teams…</p></div>`);
  try{
   if(!teamCache.has(lg)){
    /* teams.json is written by the repo's TV listings job (ESPN's team endpoint blocks browsers) */
