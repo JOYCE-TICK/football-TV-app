@@ -153,7 +153,7 @@ const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${Str
 const espnD=d=>ymd(d).replace(/-/g,'');
 const monday=d=>{const x=startOfDay(d);return addDays(x,-((x.getDay()+6)%7))};
 const sameDay=(a,b)=>ymd(a)===ymd(b);
-const hm=d=>d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});
+const hm=d=>d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 
 const state={view:store.get('view','day'),date:startOfDay(new Date()),sel:new Set(store.get('sel',DEFAULT)),key:store.get('key',''),
  pin:store.get('pin','Belgium, France, Netherlands, United Kingdom, England'),teams:store.get('teams',{}),showHidden:false};
@@ -262,7 +262,9 @@ function render(){
  if(state.view==='week'){const t=document.querySelector('.day.today');if(t)t.scrollIntoView({inline:'start',block:'nearest'})}
 }
 
-/* ---- TV by country (TheSportsDB premium) ---- */
+/* ---- TV by country: season rights table (rights.json) + optional TheSportsDB per-match listings ---- */
+let rightsP=null;
+const rights=()=>rightsP||(rightsP=fetch('rights.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({})));
 const tvCache=new Map();
 const clean=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()
  .replace(/\b(fc|cf|afc|sc|ac|as|ssc|sv|vfl|vfb|fk|sk|kv|krc|rsc|rc|cd|ud|club|de|the|and|&)\b/g,' ').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(w=>w.length>1);
@@ -293,14 +295,18 @@ async function openMatch(id){
  <div>${img(m.away.logo)}<div class="n">${esc(m.away.name)}</div></div></div>
  <div class="meta">${esc(m.t.toLocaleDateString([], {weekday:'long',day:'numeric',month:'long'}))} · ${hm(m.t)}${m.detail?' · '+esc(m.detail):''}${m.venue?`<br>${esc(m.venue)}${m.city?', '+esc(m.city):''}`:''}</div>
  <div class="tbar">${[m.home,m.away].map((t,i)=>`<div><button class="tb${tState(t)==='star'?' on':''}" data-team="${i}" data-s="star">★ ${tState(t)==='star'?'Highlighted':'Highlight'}</button><button class="tb${tState(t)==='hide'?' on':''}" data-team="${i}" data-s="hide">${tState(t)==='hide'?'Ignored':'Ignore'}</button></div>`).join('')}</div>
- <h4>Where to watch</h4><div id="tv"><p class="note">${state.key?'Looking up channels…':''}</p></div>
- ${m.bc.length?`<h4>ESPN listing</h4>${tvTable(new Map(m.bc.map(b=>[b.where,new Set([b.n])])))}`:''}
+ <h4>Where to watch</h4><div id="rights"><p class="note">Loading…</p></div>
+ ${state.key?'<h4>This match (TheSportsDB)</h4><div id="tv"><p class="note">Looking up channels…</p></div>':''}
+ ${m.bc.length?`<h4>US listing (ESPN)</h4>${tvTable(new Map(m.bc.map(b=>[b.where,new Set([b.n])])))}`:''}
  <p class="note" style="margin-top:16px"><a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Search the web for channels</a>${m.link?` · <a href="${esc(m.link)}" target="_blank" rel="noopener">Match page on ESPN</a>`:''}</p>`);
+ rights().then(R=>{const b=$('#rights');if(!b||cur!==m)return;const x=R[m.lg];
+  b.innerHTML=x&&x.countries?`${tvTable(new Map(Object.entries(x.countries).map(([c,v])=>[c,new Set(v)])))}<p class="note">Rights holders for ${esc(LG[m.lg].n)}, ${esc(x.season)}. The exact channel can vary per match. <a href="${esc(x.source)}" target="_blank" rel="noopener">Source</a></p>`
+  :'<p class="note">No rights table for this competition yet. It can be added to rights.json in the repo.</p>'});
  const box=$('#tv');
- if(!state.key){box.innerHTML=`<p class="note">Channels per country come from TheSportsDB, which needs a Premium key ($9/month). <a href="#" data-settings>Add your key</a>.</p>`;return}
+ if(!state.key)return;
  try{const by=await tvFor(m);if(!$('#tv'))return;
-  box.innerHTML=by&&by.size?tvTable(by):'<p class="note">No TV listings found for this match yet. Listings usually appear a few days before kick-off.</p>';
- }catch(e){box.innerHTML=`<p class="note">Couldn't reach TheSportsDB (${esc(e)}). Check your key in settings.</p>`}
+  if(!$('#tv'))return;$('#tv').innerHTML=by&&by.size?tvTable(by):'<p class="note">No listing for this match yet. Listings usually appear a few days before kick-off.</p>';
+ }catch(e){if($('#tv'))$('#tv').innerHTML=`<p class="note">Couldn't reach TheSportsDB (${esc(e)}). Check your key in settings.</p>`}
 }
 
 /* ---- sheets ---- */
@@ -327,7 +333,7 @@ function drawTeams(lg){
 }
 function openSettings(){
  sheet(`<div class="sh"><h3>Settings</h3><button class="x" data-close aria-label="Close">×</button></div>
- <label class="fld">TheSportsDB Premium key (for TV channels per country)<input id="sKey" autocomplete="off" value="${esc(state.key)}" placeholder="Paste key"></label>
+ <label class="fld">Optional: TheSportsDB Premium key (exact channel per match)<input id="sKey" autocomplete="off" value="${esc(state.key)}" placeholder="Paste key"></label>
  <p class="note">Get one at <a href="https://www.thesportsdb.com/pricing" target="_blank" rel="noopener">thesportsdb.com/pricing</a>. It is stored only in this browser.</p>
  <label class="fld">Countries to list first in TV listings<input id="sPin" value="${esc(state.pin)}"></label>
  <button class="btn" id="sSave">Save</button>`);

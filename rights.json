@@ -1,0 +1,96 @@
+{
+  "_about": "Broadcast rights holders per competition and country. Edit freely: keys under 'countries' are shown as-is in the app. League ids are ESPN slugs.",
+  "eng.1": {
+    "season": "2025/26 – 2027/28",
+    "source": "https://www.premierleague.com/en/news/3703577",
+    "countries": {
+      "Belgium": ["Telenet (Play Sports)"],
+      "France": ["CANAL+"],
+      "Netherlands": ["Viaplay"],
+      "United Kingdom": ["Sky Sports", "TNT Sports", "BBC (highlights)"],
+      "Luxembourg": ["CANAL+"],
+      "Germany": ["Sky Deutschland"],
+      "Austria": ["Sky Deutschland"],
+      "Switzerland": ["CANAL+ (French)", "Sky Deutschland (German)", "Sky Italia (Italian)"],
+      "Spain": ["DAZN"],
+      "Italy": ["Sky Italia"],
+      "Portugal": ["DAZN"],
+      "Ireland": ["Sky Sports", "TNT Sports", "Premier Sports"],
+      "Israel": ["Charlton"],
+      "United States": ["NBC Sports"]
+    }
+  },
+  "uefa.champions": {
+    "season": "2026/27",
+    "source": "https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-champions-league/",
+    "countries": {
+      "Belgium": ["DPG Media", "RTL Belgium", "Proximus", "Telenet"],
+      "France": ["Canal+"],
+      "Netherlands": ["Ziggo Sport"],
+      "United Kingdom": ["TNT Sports", "Amazon Prime", "BBC (highlights)"],
+      "Luxembourg": ["DPG Media", "RTL Luxembourg", "DAZN"],
+      "Germany": ["DAZN", "Amazon Prime", "ZDF (highlights)"],
+      "Austria": ["Sky Austria", "Canal+", "ORF (highlights)", "Servus TV (highlights)"],
+      "Switzerland": ["blue", "SRG"],
+      "Spain": ["Telefonica"],
+      "Italy": ["Sky", "Amazon Prime"],
+      "Portugal": ["Sport TV", "DAZN", "LiveMode"],
+      "Ireland": ["RTE", "Premier Sports", "Virgin Media"],
+      "Israel": ["The Sports Channel"],
+      "United States": ["Paramount+", "TUDN", "DAZN"]
+    }
+  },
+  "esp.1": {
+    "season": "current listing (season not stated by source)",
+    "source": "https://en.wikipedia.org/wiki/List_of_La_Liga_broadcasters",
+    "countries": {
+      "Belgium": ["DAZN"],
+      "France": ["Disney+", "DAZN"],
+      "Netherlands": ["Ziggo Sport"],
+      "United Kingdom": ["Premier Sports", "Disney+"],
+      "Luxembourg": ["DAZN"],
+      "Germany": ["DAZN"],
+      "Austria": ["DAZN"],
+      "Switzerland": ["DAZN"],
+      "Spain": ["Movistar LaLiga", "DAZN"],
+      "Italy": ["DAZN", "Mediaset"],
+      "Portugal": ["DAZN"],
+      "Ireland": ["Premier Sports", "Disney+"],
+      "United States": ["ESPN"]
+    }
+  },
+  "ger.1": {
+    "season": "2026/27",
+    "source": "https://www.bundesliga.com/en/bundesliga/info/broadcasters",
+    "countries": {
+      "Belgium": ["Telenet / Play Sports"],
+      "France": ["beIN Sports"],
+      "Netherlands": ["Viaplay"],
+      "United Kingdom": ["Sky Sports (Saturday top match)", "Prime Video (Sunday, pay-per-view)", "BBC iPlayer (Friday, free)"],
+      "United States": ["USA Network", "Fandango (free stream)", "Telemundo / Universo / Peacock (Spanish)"]
+    }
+  },
+  "uefa.nations": {
+    "season": "2026/27",
+    "source": "https://www.uefa.com/uefanationsleague/news/02a9-219ae5c877f5-740390ccb3e5-1000--where-to-watch-the-nations-league-tv-broadcast-partners-li/",
+    "countries": {
+      "Belgium": ["VTM GO", "RTL Play & RTL Tvi", "DAZN"],
+      "France": ["la chaîne L'Équipe", "TF1+"],
+      "Netherlands": ["Ziggo Sport", "NOS"],
+      "England": ["ITV1 (England matches)", "Prime Video UK (other matches)"],
+      "Scotland": ["BBC iPlayer (Scotland matches)", "Prime Video UK (other matches)"],
+      "Wales": ["S4C (Wales matches)", "Prime Video UK (other matches)"],
+      "Northern Ireland": ["BBC iPlayer (N. Ireland matches)", "Prime Video UK (other matches)"],
+      "Luxembourg": ["RTL Luxembourg", "UEFA.tv (non-Luxembourg matches)"],
+      "Germany": ["DAZN", "Das Erste", "RTL+", "ZDF sportstudio"],
+      "Austria": ["ORF ON", "PULS 4", "DAZN"],
+      "Switzerland": ["Play RSI", "Play RTS", "Play SRF", "DAZN"],
+      "Spain": ["RTVE PLAY", "DAZN Spain"],
+      "Italy": ["RAI PLAY", "Mediaset", "Sky Italia"],
+      "Portugal": ["RTP", "Sport TV Portugal"],
+      "Ireland": ["RTÉ", "Virgin Media Ireland"],
+      "Israel": ["sport1", "The Sports Channel"],
+      "United States": ["FOX Sports", "FuboTV", "ViX"]
+    }
+  }
+}
