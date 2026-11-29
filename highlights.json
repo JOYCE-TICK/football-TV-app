@@ -1,0 +1,121 @@
+{
+"updated": "2026-11-29T19:44+00:00",
+"channels": {
+"@ChampionsLeague": null,
+"@DAZNBelgie": null,
+"@DAZNFootball": "DAZN Football",
+"@ESPNNL": "ESPN NL",
+"@Eredivisie": null,
+"@LaLiga": "LALIGA EA SPORTS",
+"@Ligue1": "Ligue 1 McDonald’s",
+"@Ligue1UberEats": null,
+"@PlaySports": "Play Sports",
+"@ProLeague": "Proleague",
+"@SkySportsPremierLeague": "Sky Sports Premier League",
+"@UEFA": "UEFA",
+"@UEFAEuropaLeague": "uefaeuropaleague",
+"@VTMGO": null,
+"@belgianreddevils": null,
+"@bundesliga": "Bundesliga",
+"@premierleague": "Premier League",
+"@seriea": "Serie A"
+},
+"found": {
+"esp.1:401882787": {
+"url": "https://www.youtube.com/watch?v=0cbK4WQ7XCE",
+"title": "VALENCIA CF 1 - 1 CA OSASUNA | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882794": {
+"url": "https://www.youtube.com/watch?v=vs2MdiqjJkM",
+"title": "RC DEPORTIVO 1 - 5 FC BARCELONA | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882795": {
+"url": "https://www.youtube.com/watch?v=-BgzTN6d42Q",
+"title": "CELTA 1 - 2 VILLARREAL CF | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882796": {
+"url": "https://www.youtube.com/watch?v=4U1IOIvERUE",
+"title": "REAL BETIS 0 - 1 RAYO VALLECANO | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882793": {
+"url": "https://www.youtube.com/watch?v=1IktJVxcz6M",
+"title": "ELCHE CF 2 - 3 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882789": {
+"url": "https://www.youtube.com/watch?v=QLSuj3IriN8",
+"title": "REAL MADRID 1 - 2 DEPORTIVO ALAVÉS | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882791": {
+"url": "https://www.youtube.com/watch?v=bpCtUyLXPuc",
+"title": "LEVANTE UD 1 - 3 R. RACING CLUB | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ger.1:401884724": {
+"url": "https://www.youtube.com/watch?v=8nyJeEVu42g",
+"title": "LAST-MINUTE EQUALIZER! | SC FREIBURG - RB LEIPZIG | Highlights | Matchday 11 – Bundesliga 2026/27",
+"channel": "Bundesliga"
+},
+"ger.1:401884725": {
+"url": "https://www.youtube.com/watch?v=DX4tBHeCMFM",
+"title": "The Augsburg Express Is Unstoppable! | HOFFENHEIM - FC AUGSBURG | Highlights | MD 11 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ger.1:401884719": {
+"url": "https://www.youtube.com/watch?v=GcSX5WUGQQU",
+"title": "8 GOALS! Paderborn Go Crazy! | SC PADERBORN - SCHALKE 04 | Highlights | Matchday 11 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ger.1:401884726": {
+"url": "https://www.youtube.com/watch?v=QOGRLUDveF4",
+"title": "Two Quick Responses! | VFB STUTTGART - EINTRACHT FRANKFURT | Highlights | Matchday 11 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ger.1:401884720": {
+"url": "https://www.youtube.com/watch?v=hPq2fZNXbuc",
+"title": "Füllkrug Does It AGAIN! | WERDER BREMEN - BORUSSIA M'GLADBACH | Highlights | MD 11 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ita.1:401875031": {
+"url": "https://www.youtube.com/watch?v=TUs4tmgXgRQ",
+"title": "Lovric Sends Udinese Back to Winning Ways | UDINESE-FIORENTINA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401874992": {
+"url": "https://www.youtube.com/watch?v=kUoMFxW18No",
+"title": "The Neroverdi End Losing Streak | SASSUOLO-NAPOLI | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401875081": {
+"url": "https://www.youtube.com/watch?v=s-9TFGqpHS8",
+"title": "Bobcek Fires Three in First Start! | FROSINONE-PARMA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401874826": {
+"url": "https://www.youtube.com/watch?v=2QVacqZb27k",
+"title": "Lazio Score Two in Two Minutes! | TORINO-LAZIO | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401874977": {
+"url": "https://www.youtube.com/watch?v=3ixBm9foRas",
+"title": "Thuram Scores Twice in Inter Haul! | INTER-GENOA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401875004": {
+"url": "https://www.youtube.com/watch?v=2EyNu576Bc0",
+"title": "The Goalies Decide It All | VENEZIA-BOLOGNA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ned.1:401875530": {
+"url": "https://www.youtube.com/watch?v=vFpb03PaOmM",
+"title": "💪 HAMACHE bewijst UITSTEKENDE VORM met GOAL & ASSIST 📈 | Samenvatting SC Cambuur - Sparta Rotterdam",
+"channel": "ESPN NL"
+}
+},
+"tried": {}
+}
