@@ -42,6 +42,16 @@ def api(path, **q):
     with urllib.request.urlopen(url, timeout=30) as r:
         return json.load(r)
 
+ERRORS = []
+
+def rfc3339(s):
+    # ESPN gives "2026-11-29T16:30Z"; YouTube wants seconds: "2026-11-29T16:30:00Z"
+    try:
+        t = dt.datetime.fromisoformat((s or '').replace('Z', '+00:00'))
+    except Exception:
+        t = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=1)
+    return t.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+
 def espn(lg, day):
     url = f'https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/scoreboard?dates={day}'
     with urllib.request.urlopen(url, timeout=30) as r:
@@ -164,7 +174,7 @@ def main():
         q = f"{m['home'].get('shortDisplayName') or m['home'].get('displayName')} {m['away'].get('shortDisplayName') or m['away'].get('displayName')}"
         try:
             r = api('search', part='snippet', q=q, type='video', regionCode=REGION, maxResults=15,
-                    publishedAfter=m['start'] or now.isoformat(), order='relevance')
+                    publishedAfter=rfc3339(m['start']), order='relevance')
             searches += 1
             tried[m['key']] = t + 1
             pool = [{'id': x['id']['videoId'], 'title': x['snippet']['title'], 'published': x['snippet']['publishedAt'],
@@ -172,7 +182,8 @@ def main():
                     if OFFICIAL_WORDS.search(x['snippet']['channelTitle'] or '')]
             picks[m['key']] = picks.get(m['key'], []) + candidates(m, pool)
         except Exception as e:
-            print('search', q, e); break
+            body = getattr(e, 'read', lambda: b'')().decode('utf-8', 'ignore')[:300]
+            print('search', q, e, body); ERRORS.append(f'search {q}: {e} {body}'); break
     check(v['id'] for vs in picks.values() for v in vs)
 
     blocked = {}
@@ -187,7 +198,7 @@ def main():
 
     state = {'updated': now.isoformat(timespec='minutes'), 'channels': resolved, 'found': found,
              'tried': {k: v for k, v in tried.items() if k not in found},
-             'blocked_in_BE': blocked,
+             'blocked_in_BE': blocked, 'errors': ERRORS,
              'unmatched_sample': {h: [v['title'][:70] for v in vs[:8]] for h, vs in uploads.items() if h in ('@premierleague', '@SkySportsPremierLeague', '@playsportsbe')}}
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump(state, f, ensure_ascii=False, indent=0)
