@@ -382,8 +382,14 @@ const teamCache=new Map();
 async function openTeams(lg){
  sheet(`<div class="sh"><h3>${esc(LG[lg].n)} teams</h3><button class="x" data-back aria-label="Back to leagues">‹</button></div><p class="note">★ puts a team's matches on top and keeps them visible. Ignore hides its matches (unless the opponent is highlighted).</p><div id="tl"><p class="note">Loading teams…</p></div>`);
  try{
-  if(!teamCache.has(lg)){const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg}/teams`);if(!r.ok)throw r.status;const j=await r.json();
-   teamCache.set(lg,(j.sports?.[0]?.leagues?.[0]?.teams||[]).map(x=>team({team:x.team})).sort((a,b)=>a.name.localeCompare(b.name)))}
+  if(!teamCache.has(lg)){
+   /* teams.json is written by the repo's TV listings job (ESPN's team endpoint blocks browsers) */
+   const all=await (window._teamsP||(window._teamsP=fetch('teams.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))));
+   let ts=all[lg];
+   if(!ts||!ts.length){ /* fallback: teams seen in fixtures already loaded */
+    const seen=new Map();for(const m of matches)if(m.lg===lg)for(const t of[m.home,m.away])seen.set(tk(t),t);
+    ts=[...seen.values()];if(!ts.length)throw 'not available yet';}
+   teamCache.set(lg,ts.map(t=>({id:t.id||'',name:t.name,short:t.short||t.name,logo:t.logo||''})).sort((a,b)=>a.name.localeCompare(b.name)))}
   drawTeams(lg);
  }catch(e){const b=$('#tl');if(b)b.innerHTML=`<p class="note">Couldn't load teams (${esc(e)}).</p>`}
 }

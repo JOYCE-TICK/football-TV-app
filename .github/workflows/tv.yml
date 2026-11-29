@@ -41,10 +41,15 @@ jobs:
       - name: Extract football broadcasts
         run: python3 epg/extract.py "$RUNNER_TEMP/guide.xml" tv.json
 
-      - name: Commit tv.json
+      - name: Team lists for the Leagues > Teams screen
+        continue-on-error: true
+        run: python3 epg/teams.py
+
+      - name: Commit tv.json and teams.json
         run: |
           git config user.name "tv-listings-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add tv.json
+          git add tv.json teams.json 2>/dev/null || git add tv.json
           git diff --cached --quiet || git commit -m "Update TV listings"
+          git pull --rebase origin main
           git push
