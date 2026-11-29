@@ -16,16 +16,16 @@ SEARCH_CAP = 5          # fallback searches per run (500 units); job runs every 
 
 # Official channels by handle. Unknown handles are skipped and listed in the output for review.
 CHANNELS = {
-    'eng.1': ['@premierleague', '@SkySportsPremierLeague', '@PlaySports'],
+    'eng.1': ['@premierleague', '@SkySportsPremierLeague', '@playsportsbe'],
     'esp.1': ['@LaLiga', '@DAZNFootball'],
     'ger.1': ['@bundesliga'],
     'fra.1': ['@Ligue1', '@Ligue1UberEats'],
     'ita.1': ['@seriea'],
-    'bel.1': ['@ProLeague', '@PlaySports', '@DAZNBelgie'],
+    'bel.1': ['@ProLeague', '@playsportsbe', '@DAZNBelgie'],
     'ned.1': ['@ESPNNL', '@Eredivisie'],
-    'uefa.champions': ['@UEFA', '@ChampionsLeague', '@VTMGO', '@PlaySports'],
-    'uefa.europa': ['@UEFA', '@UEFAEuropaLeague', '@PlaySports'],
-    'uefa.europa.conf': ['@UEFA', '@PlaySports'],
+    'uefa.champions': ['@UEFA', '@ChampionsLeague', '@VTMGO', '@playsportsbe'],
+    'uefa.europa': ['@UEFA', '@UEFAEuropaLeague', '@playsportsbe'],
+    'uefa.europa.conf': ['@UEFA', '@playsportsbe'],
     'uefa.nations': ['@UEFA', '@VTMGO', '@belgianreddevils'],
     'uefa.euroq': ['@UEFA', '@belgianreddevils'],
     'fifa.worldq.uefa': ['@UEFA', '@belgianreddevils'],
@@ -139,39 +139,42 @@ def main():
         pool = [v for h in CHANNELS[m['lg']] for v in uploads.get(h, [])]
         picks[m['key']] = candidates(m, pool)
 
-    # 3. fallback search (regionCode=BE) for matches with no channel candidate, newest first, capped
+    ok = set()
+    def check(ids):
+        ids = sorted(set(ids) - ok)
+        for i in range(0, len(ids), 50):
+            try:
+                r = api('videos', part='contentDetails,status', id=','.join(ids[i:i + 50]))
+            except Exception as e:
+                print('videos', e); continue
+            for v in r.get('items', []):
+                rr = v.get('contentDetails', {}).get('regionRestriction', {})
+                if 'allowed' in rr and REGION not in rr['allowed']: continue
+                if REGION in rr.get('blocked', []): continue
+                if v.get('status', {}).get('privacyStatus') != 'public': continue
+                ok.add(v['id'])
+    check(v['id'] for vs in picks.values() for v in vs)
+
+    # 3. fallback search limited to videos viewable in Belgium, for matches whose channel videos are missing or blocked
     searches = 0
     for m in sorted(matches, key=lambda m: m['start'] or '', reverse=True):
-        if picks.get(m['key']) or searches >= SEARCH_CAP: continue
+        if any(v['id'] in ok for v in picks.get(m['key'], [])) or searches >= SEARCH_CAP: continue
         t = tried.get(m['key'], 0)
         if t >= 2: continue
-        q = f"{m['home'].get('shortDisplayName') or m['home'].get('displayName')} {m['away'].get('shortDisplayName') or m['away'].get('displayName')} highlights"
+        q = f"{m['home'].get('shortDisplayName') or m['home'].get('displayName')} {m['away'].get('shortDisplayName') or m['away'].get('displayName')}"
         try:
-            r = api('search', part='snippet', q=q, type='video', regionCode=REGION, maxResults=10,
+            r = api('search', part='snippet', q=q, type='video', regionCode=REGION, maxResults=15,
                     publishedAfter=m['start'] or now.isoformat(), order='relevance')
             searches += 1
             tried[m['key']] = t + 1
             pool = [{'id': x['id']['videoId'], 'title': x['snippet']['title'], 'published': x['snippet']['publishedAt'],
                      'channel': x['snippet']['channelTitle']} for x in r.get('items', [])
                     if OFFICIAL_WORDS.search(x['snippet']['channelTitle'] or '')]
-            picks[m['key']] = candidates(m, pool)
+            picks[m['key']] = picks.get(m['key'], []) + candidates(m, pool)
         except Exception as e:
             print('search', q, e); break
+    check(v['id'] for vs in picks.values() for v in vs)
 
-    # 4. keep only videos viewable in Belgium
-    ids = sorted({v['id'] for vs in picks.values() for v in vs})
-    ok = set()
-    for i in range(0, len(ids), 50):
-        try:
-            r = api('videos', part='contentDetails,status', id=','.join(ids[i:i + 50]))
-        except Exception as e:
-            print('videos', e); continue
-        for v in r.get('items', []):
-            rr = v.get('contentDetails', {}).get('regionRestriction', {})
-            if 'allowed' in rr and REGION not in rr['allowed']: continue
-            if REGION in rr.get('blocked', []): continue
-            if v.get('status', {}).get('privacyStatus') != 'public': continue
-            ok.add(v['id'])
     blocked = {}
     for k, vs in picks.items():
         if vs and not any(v['id'] in ok for v in vs):
@@ -185,7 +188,7 @@ def main():
     state = {'updated': now.isoformat(timespec='minutes'), 'channels': resolved, 'found': found,
              'tried': {k: v for k, v in tried.items() if k not in found},
              'blocked_in_BE': blocked,
-             'unmatched_sample': {h: [v['title'][:70] for v in vs[:8]] for h, vs in uploads.items() if h in ('@premierleague', '@SkySportsPremierLeague', '@PlaySports')}}
+             'unmatched_sample': {h: [v['title'][:70] for v in vs[:8]] for h, vs in uploads.items() if h in ('@premierleague', '@SkySportsPremierLeague', '@playsportsbe')}}
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump(state, f, ensure_ascii=False, indent=0)
     print(f"{len(found)} matches with highlights; {searches} searches; channels: " +
