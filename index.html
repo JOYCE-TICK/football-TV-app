@@ -304,7 +304,8 @@ const pinRank=c=>{const pins=state.pin.split(',').map(s=>s.trim().toLowerCase())
 function tvInline(m){
  const r=tvMatch(m);if(!r||!r.size)return'';
  const [c,v]=[...r].sort((a,b)=>pinRank(a[0])-pinRank(b[0]))[0];if(pinRank(c)===99)return'';
- return`<div class="tvl">${esc([...new Set(v.map(x=>x.ch))].join(', '))}${v[0].conf<2?' ?':''}</div>`;
+ const tag=pinRank(c)>0?esc(c.split(/[ (\/]/)[0])+' · ':'';
+ return`<div class="tvl">${tag}${esc([...new Set(v.map(x=>x.ch))].join(', '))}${v[0].conf<2?' ?':''}</div>`;
 }
 
 /* ---- TV by country: season rights table (rights.json) + optional TheSportsDB per-match listings ---- */
