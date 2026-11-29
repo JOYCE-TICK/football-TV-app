@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="telenet.tv" site_id="2behd" lang="nl" xmltv_id="VTM2.be">VTM 2</channel>
+  <channel site="telenet.tv" site_id="11football" lang="nl" xmltv_id="DAZNElevenSports1.be">DAZN Eleven Sports 1</channel>
+  <channel site="telenet.tv" site_id="11footbetv" lang="nl" xmltv_id="DAZNElevenSports1FR.be">DAZN Eleven Sports 1 FR</channel>
+  <channel site="telenet.tv" site_id="11sports" lang="nl" xmltv_id="DAZNElevenSports2.be">DAZN Eleven Sports 2</channel>
+  <channel site="telenet.tv" site_id="11sports3" lang="nl" xmltv_id="DAZNElevenSports3.be">DAZN Eleven Sports 3</channel>
+  <channel site="telenet.tv" site_id="11sports3betv" lang="nl" xmltv_id="DAZNElevenSports3FR.be">DAZN Eleven Sports 3 FR</channel>
+  <channel site="telenet.tv" site_id="11sportsbetv" lang="nl" xmltv_id="DAZNElevenSports2FR.be">DAZN Eleven Sports 2 FR</channel>
+  <channel site="telenet.tv" site_id="acht" lang="nl" xmltv_id="VTM4.be">VTM 4</channel>
+  <channel site="telenet.tv" site_id="besport1hd" lang="fr" xmltv_id="VOOSportWorld1.be">VOO Sport World 1</channel>
+  <channel site="telenet.tv" site_id="besport2" lang="fr" xmltv_id="VOOSportWorld2.be">VOO Sport World 2</channel>
+  <channel site="telenet.tv" site_id="besport3" lang="fr" xmltv_id="VOOSportWorld3.be">VOO Sport World 3</channel>
+  <channel site="telenet.tv" site_id="clubrtlhd" lang="fr" xmltv_id="RTLclub.be">RTL club</channel>
+  <channel site="telenet.tv" site_id="eenhd" lang="nl" xmltv_id="VRT1.be">VRT 1</channel>
+  <channel site="telenet.tv" site_id="eurosport2" lang="nl" xmltv_id="Eurosport2HD.be">Eurosport 2 HD</channel>
+  <channel site="telenet.tv" site_id="eurosportfr" lang="nl" xmltv_id="EurosportFR.be">Eurosport.FR</channel>
+  <channel site="telenet.tv" site_id="eurosporthd" lang="nl" xmltv_id="EurosportHD.be">Eurosport HD</channel>
+  <channel site="telenet.tv" site_id="jplfr01" lang="nl" xmltv_id="DAZNElevenProLeague1FR.be">DAZN Eleven Pro League 1 FR</channel>
+  <channel site="telenet.tv" site_id="jplfr02" lang="nl" xmltv_id="DAZNElevenProLeague2FR.be">DAZN Eleven Pro League 2 FR</channel>
+  <channel site="telenet.tv" site_id="jplfr03" lang="nl" xmltv_id="DAZNElevenProLeague3FR.be">DAZN Eleven Pro League 3 FR</channel>
+  <channel site="telenet.tv" site_id="jplnl01" lang="nl" xmltv_id="DAZNElevenProLeague1NL.be">DAZN Eleven Pro League 1 NL</channel>
+  <channel site="telenet.tv" site_id="jplnl02" lang="nl" xmltv_id="DAZNElevenProLeague2NL.be">DAZN Eleven Pro League 2 NL</channel>
+  <channel site="telenet.tv" site_id="jplnl03" lang="nl" xmltv_id="DAZNElevenProLeague3NL.be">DAZN Eleven Pro League 3 NL</channel>
+  <channel site="telenet.tv" site_id="ketnetcanvashd" lang="nl" xmltv_id="VRTCANVAS.be">VRT CANVAS</channel>
+  <channel site="telenet.tv" site_id="ladeuxhd" lang="nl" xmltv_id="Tipik.be">Tipik</channel>
+  <channel site="telenet.tv" site_id="launehd" lang="fr" xmltv_id="LaUneHD.be">La Une HD</channel>
+  <channel site="telenet.tv" site_id="primesporthd" lang="nl" xmltv_id="PlaySportsHD1.be">Play Sports HD1</channel>
+  <channel site="telenet.tv" site_id="rexrioinfo" lang="nl" xmltv_id="PlaySportsOpen.be">Play Sports Open</channel>
+  <channel site="telenet.tv" site_id="rtltvihd" lang="fr" xmltv_id="RTLtvi.be">RTL tvi</channel>
+  <channel site="telenet.tv" site_id="sporting3" lang="nl" xmltv_id="PlaySportsHD3.be">Play Sports HD3</channel>
+  <channel site="telenet.tv" site_id="sporting4" lang="nl" xmltv_id="PlaySportsHD4.be">Play Sports HD4</channel>
+  <channel site="telenet.tv" site_id="sporting5" lang="en" xmltv_id="PlaySportsPremierLeague.be">Play Sports Premier League</channel>
+  <channel site="telenet.tv" site_id="sportinghd2" lang="nl" xmltv_id="PlaySportsHD2.be">Play Sports HD2</channel>
+  <channel site="telenet.tv" site_id="vsw4" lang="fr" xmltv_id="VOOSportWorld4.be">VOO Sport World 4</channel>
+  <channel site="telenet.tv" site_id="vtmhd" lang="nl" xmltv_id="vtmHD.be">vtm HD</channel>
+  <channel site="ziggogo.tv" site_id="NL_000108_019561" lang="nl" xmltv_id="ESPN2.nl">ESPN 2</channel>
+  <channel site="ziggogo.tv" site_id="NL_000109_019464" lang="nl" xmltv_id="ESPN3.nl">ESPN 3</channel>
+  <channel site="ziggogo.tv" site_id="NL_000110_019562" lang="nl" xmltv_id="ESPN4.nl">ESPN 4</channel>
+  <channel site="ziggogo.tv" site_id="NL_000107_019441" lang="nl" xmltv_id="ESPN.nl">ESPN</channel>
+  <channel site="ziggogo.tv" site_id="NL_000001_019401" lang="nl" xmltv_id="NPO1.nl">NPO 1</channel>
+  <channel site="ziggogo.tv" site_id="NL_000007_019181" lang="nl" xmltv_id="RTL7.nl">RTL 7</channel>
+  <channel site="ziggogo.tv" site_id="NL_000006_019130" lang="nl" xmltv_id="SBS6.nl">SBS6</channel>
+  <channel site="ziggogo.tv" site_id="NL_000008_019442" lang="nl" xmltv_id="VeronicaDisneyJr.nl">Veronica / Disney Jr.</channel>
+  <channel site="ziggogo.tv" site_id="NL_000231_000000" lang="nl" xmltv_id="ViaplayTV.nl">Viaplay TV</channel>
+  <channel site="ziggogo.tv" site_id="NL_000095_019371" lang="nl" xmltv_id="ZiggoSport2.nl">Ziggo Sport 2</channel>
+  <channel site="ziggogo.tv" site_id="NL_000096_019382" lang="nl" xmltv_id="ZiggoSport3.nl">Ziggo Sport 3</channel>
+  <channel site="ziggogo.tv" site_id="NL_000097_019370" lang="nl" xmltv_id="ZiggoSport4.nl">Ziggo Sport 4</channel>
+  <channel site="ziggogo.tv" site_id="NL_000098_019255" lang="nl" xmltv_id="ZiggoSport5.nl">Ziggo Sport 5</channel>
+  <channel site="ziggogo.tv" site_id="NL_000099_019256" lang="nl" xmltv_id="ZiggoSport6.nl">Ziggo Sport 6</channel>
+  <channel site="ziggogo.tv" site_id="NL_000014_019661" lang="nl" xmltv_id="ZiggoSport.nl">Ziggo Sport</channel>
+  <channel site="ziggogo.tv" site_id="NL_000233_000000" lang="nl" xmltv_id="ZiggoSportExtra.nl">Ziggo Sport Extra</channel>
+  <channel site="programme-tv.net" site_id="canalplus-foot-11508" lang="fr" xmltv_id="CanalFoot.fr">Canal+ Foot</channel>
+  <channel site="programme-tv.net" site_id="canalplus-ligue-1-10504" lang="fr" xmltv_id="CanalLigue1.fr">Canal+ Ligue 1</channel>
+  <channel site="programme-tv.net" site_id="canalplus-live-1-10503" lang="fr" xmltv_id="CanalLive1.fr">Canal+ Live 1</channel>
+  <channel site="programme-tv.net" site_id="canalplus-live-2-10507" lang="fr" xmltv_id="CanalLive2.fr">Canal+ Live 2</channel>
+  <channel site="programme-tv.net" site_id="canalplus-live-3-10505" lang="fr" xmltv_id="CanalLive3.fr">Canal+ Live 3</channel>
+  <channel site="programme-tv.net" site_id="canalplus-sport-360-11509" lang="fr" xmltv_id="CanalSport360.fr">Canal+ Sport 360</channel>
+  <channel site="programme-tv.net" site_id="rmc-sport-access-1-336" lang="fr" xmltv_id="RMCSportAccess1.fr">RMC Sport Access 1</channel>
+  <channel site="programme-tv.net" site_id="rmc-sport-live-3-5503" lang="fr" xmltv_id="RMCSportLive3.fr">RMC Sport Live 3</channel>
+  <channel site="programme-tv.net" site_id="rmc-sport-live-4-5501" lang="fr" xmltv_id="RMCSportLive4.fr">RMC Sport Live 4</channel>
+  <channel site="programme-tv.net" site_id="bein-sports-1-183" lang="fr" xmltv_id="beINSPORTS1.fr">beIN SPORTS 1</channel>
+  <channel site="programme-tv.net" site_id="bein-sports-2-184" lang="fr" xmltv_id="beINSPORTS2.fr">beIN SPORTS 2</channel>
+  <channel site="programme-tv.net" site_id="bein-sports-3-265" lang="fr" xmltv_id="beINSPORTS3.fr">beIN SPORTS 3</channel>
+  <channel site="programme-tv.net" site_id="bein-sports-max-4-300" lang="fr" xmltv_id="beINSPORTSMAX4.fr">beIN SPORTS MAX 4</channel>
+  <channel site="programme-tv.net" site_id="bein-sports-max-5-301" lang="fr" xmltv_id="beINSPORTSMAX5.fr">beIN SPORTS MAX 5</channel>
+  <channel site="programme-tv.net" site_id="bein-sports-max-6-302" lang="fr" xmltv_id="beINSPORTSMAX6.fr">beIN SPORTS MAX 6</channel>
+  <channel site="programme-tv.net" site_id="bein-sports-max-7-303" lang="fr" xmltv_id="beINSPORTSMAX7.fr">beIN SPORTS MAX 7</channel>
+  <channel site="programme-tv.net" site_id="bein-sports-max-8-304" lang="fr" xmltv_id="beINSPORTSMAX8.fr">beIN SPORTS MAX 8</channel>
+  <channel site="programme-tv.net" site_id="bein-sports-max-9-306" lang="fr" xmltv_id="beINSPORTSMAX9.fr">beIN SPORTS MAX 9</channel>
+  <channel site="programme-tv.net" site_id="bein-sports-max-10-305" lang="fr" xmltv_id="beINSPORTSMAX10.fr">beIN SPORTS MAX 10</channel>
+  <channel site="programme-tv.net" site_id="canalplus-2" lang="fr" xmltv_id="Canal.fr">Canal+</channel>
+  <channel site="programme-tv.net" site_id="canalplus-docs-9501" lang="fr" xmltv_id="CanalDocs.fr">Canal+ Docs</channel>
+  <channel site="programme-tv.net" site_id="canalplus-grand-ecran-11504" lang="fr" xmltv_id="CanalGrandEcran.fr">Canal+ Grand Ecran</channel>
+  <channel site="programme-tv.net" site_id="canalplus-kids-11505" lang="fr" xmltv_id="CanalKIDS.fr">Canal+ KIDS</channel>
+  <channel site="programme-tv.net" site_id="canalplus-premier-league-10506" lang="fr" xmltv_id="CanalPremierLeague.fr">Canal+ Premier League</channel>
+  <channel site="programme-tv.net" site_id="canalplus-sport-37" lang="fr" xmltv_id="CanalSport.fr">Canal+ Sport</channel>
+  <channel site="programme-tv.net" site_id="eurosport-1-5" lang="fr" xmltv_id="Eurosport1.fr">Eurosport 1</channel>
+  <channel site="programme-tv.net" site_id="eurosport-2-63" lang="fr" xmltv_id="Eurosport2.fr">Eurosport 2</channel>
+  <channel site="programme-tv.net" site_id="france-2-6" lang="fr" xmltv_id="France2.fr">France 2</channel>
+  <channel site="programme-tv.net" site_id="france-3-alpes-275" lang="fr" xmltv_id="France3Alpes.fr">France 3 Alpes</channel>
+  <channel site="programme-tv.net" site_id="france-3-alsace-276" lang="fr" xmltv_id="France3Alsace.fr">France 3 Alsace</channel>
+  <channel site="programme-tv.net" site_id="france-3-aquitaine-277" lang="fr" xmltv_id="France3Aquitaine.fr">France 3 Aquitaine</channel>
+  <channel site="programme-tv.net" site_id="france-3-auvergne-278" lang="fr" xmltv_id="France3Auvergne.fr">France 3 Auvergne</channel>
+  <channel site="programme-tv.net" site_id="france-3-basse-normandie-279" lang="fr" xmltv_id="France3BasseNormandie.fr">France 3 Basse-Normandie</channel>
+  <channel site="programme-tv.net" site_id="france-3-bourgogne-280" lang="fr" xmltv_id="France3Bourgogne.fr">France 3 Bourgogne</channel>
+  <channel site="programme-tv.net" site_id="france-3-bretagne-281" lang="fr" xmltv_id="France3Bretagne.fr">France 3 Bretagne</channel>
+  <channel site="programme-tv.net" site_id="france-3-centre-val-de-loire-282" lang="fr" xmltv_id="France3CentreValdeLoire.fr">France 3 Centre-Val de Loire</channel>
+  <channel site="programme-tv.net" site_id="france-3-champagne-ardennes-283" lang="fr" xmltv_id="France3ChampagneArdennes.fr">France 3 Champagne-Ardennes</channel>
+  <channel site="programme-tv.net" site_id="france-3-corse-via-stella-284" lang="fr" xmltv_id="France3CorseViaStella.fr">France 3 Corse Via Stella</channel>
+  <channel site="programme-tv.net" site_id="france-3-cote-dazur-285" lang="fr" xmltv_id="France3CtedAzur.fr">France 3 Côte d&#x27;Azur</channel>
+  <channel site="programme-tv.net" site_id="france-3-franche-comte-286" lang="fr" xmltv_id="France3FrancheComt.fr">France 3 Franche-Comté</channel>
+  <channel site="programme-tv.net" site_id="france-3-haute-normandie-287" lang="fr" xmltv_id="France3HauteNormandie.fr">France 3 Haute-Normandie</channel>
+  <channel site="programme-tv.net" site_id="france-3-languedoc-roussillon-288" lang="fr" xmltv_id="France3LanguedocRoussillon.fr">France 3 Languedoc-Roussillon</channel>
+  <channel site="programme-tv.net" site_id="france-3-limousin-289" lang="fr" xmltv_id="France3Limousin.fr">France 3 Limousin</channel>
+  <channel site="programme-tv.net" site_id="france-3-lorraine-290" lang="fr" xmltv_id="France3Lorraine.fr">France 3 Lorraine</channel>
+  <channel site="programme-tv.net" site_id="france-3-midi-pyrenees-291" lang="fr" xmltv_id="France3MidiPyrnes.fr">France 3 Midi-Pyrénées</channel>
+  <channel site="programme-tv.net" site_id="france-3-nord-pas-de-calais-292" lang="fr" xmltv_id="France3NordPasdeCalais.fr">France 3 Nord Pas-de-Calais</channel>
+  <channel site="programme-tv.net" site_id="france-3-paris-ile-de-france-293" lang="fr" xmltv_id="France3ParisIledeFrance.fr">France 3 Paris Ile-de-France</channel>
+  <channel site="programme-tv.net" site_id="france-3-pays-de-la-loire-294" lang="fr" xmltv_id="France3PaysdelaLoire.fr">France 3 Pays de la Loire</channel>
+  <channel site="programme-tv.net" site_id="france-3-picardie-295" lang="fr" xmltv_id="France3Picardie.fr">France 3 Picardie</channel>
+  <channel site="programme-tv.net" site_id="france-3-poitou-charentes-296" lang="fr" xmltv_id="France3PoitouCharentes.fr">France 3 Poitou-Charentes</channel>
+  <channel site="programme-tv.net" site_id="france-3-provence-alpes-297" lang="fr" xmltv_id="France3ProvenceAlpes.fr">France 3 Provence-Alpes</channel>
+  <channel site="programme-tv.net" site_id="france-3-rhone-alpes-298" lang="fr" xmltv_id="France3RhneAlpes.fr">France 3 Rhône-Alpes</channel>
+  <channel site="programme-tv.net" site_id="france-3-7" lang="fr" xmltv_id="France3.fr">France 3</channel>
+  <channel site="programme-tv.net" site_id="france-24-142" lang="fr" xmltv_id="France24.fr">France 24</channel>
+  <channel site="programme-tv.net" site_id="lequipe-204" lang="fr" xmltv_id="LEquipe.fr">L&#x27;Equipe</channel>
+  <channel site="programme-tv.net" site_id="m6-12" lang="fr" xmltv_id="M6.fr">M6</channel>
+  <channel site="programme-tv.net" site_id="rmc-sport-1-452" lang="fr" xmltv_id="RMCSport1.fr">RMC Sport 1</channel>
+  <channel site="programme-tv.net" site_id="rmc-sport-2-453" lang="fr" xmltv_id="RMCSport2.fr">RMC Sport 2</channel>
+  <channel site="programme-tv.net" site_id="tf1-19" lang="fr" xmltv_id="TF1.fr">TF1</channel>
+  <channel site="sky.com" site_id="GB#3000" lang="en" xmltv_id="BBCOneLonHD.uk">BBC One Lon HD</channel>
+  <channel site="sky.com" site_id="GB#2075" lang="en" xmltv_id="BBCTwoHD.uk">BBC Two HD</channel>
+  <channel site="sky.com" site_id="GB#1217" lang="en" xmltv_id="ITV1HD.uk">ITV1 HD</channel>
+  <channel site="sky.com" site_id="GB#2296" lang="en" xmltv_id="S4CHD.uk">S4C HD</channel>
+  <channel site="sky.com" site_id="GB#3939" lang="en" xmltv_id="SkySpFballHD.uk">SkySp F&#x27;ball HD</channel>
+  <channel site="sky.com" site_id="GB#4002" lang="en" xmltv_id="SkySpMainEvHD.uk">SkySpMainEvHD</channel>
+  <channel site="sky.com" site_id="GB#4090" lang="en" xmltv_id="SkySpMixHD.uk">SkySp Mix HD</channel>
+  <channel site="sky.com" site_id="GB#4022" lang="en" xmltv_id="SkySpActionHD.uk">SkySp ActionHD</channel>
+  <channel site="sky.com" site_id="GB#3940" lang="en" xmltv_id="SkySpHD.uk">SkySp+ HD</channel>
+  <channel site="sky.com" site_id="GB#4010" lang="en" xmltv_id="SkySpPLHD.uk">SkySp PL HD</channel>
+  <channel site="sky.com" site_id="GB#3625" lang="en" xmltv_id="TNTSports1HD.uk">TNTSports1 HD</channel>
+  <channel site="sky.com" site_id="GB#3627" lang="en" xmltv_id="TNTSports2HD.uk">TNTSports2 HD</channel>
+  <channel site="sky.com" site_id="GB#3629" lang="en" xmltv_id="TNTSports3HD.uk">TNTSports3 HD</channel>
+  <channel site="sky.com" site_id="GB#4040" lang="en" xmltv_id="TNTSports4HD.uk">TNTSports4 HD</channel>
+  <channel site="sky.com" site_id="GB#1242" lang="en" xmltv_id="TNTSports5HD.uk">TNTSports5 HD</channel>
+  <channel site="movistarplus.es" site_id="ARTHUR" lang="es" xmltv_id="MDeportes2.es">M+ Deportes 2</channel>
+  <channel site="movistarplus.es" site_id="CHAP1" lang="es" xmltv_id="MLigadeCampeones2.es">M+ Liga de Campeones 2</channel>
+  <channel site="movistarplus.es" site_id="CHAP2" lang="es" xmltv_id="MLigadeCampeones3.es">M+ Liga de Campeones 3</channel>
+  <channel site="movistarplus.es" site_id="CHAP3" lang="es" xmltv_id="MLigadeCampeones4.es">M+ Liga de Campeones 4</channel>
+  <channel site="movistarplus.es" site_id="CHAP4" lang="es" xmltv_id="MLigadeCampeones5.es">M+ Liga de Campeones 5</channel>
+  <channel site="movistarplus.es" site_id="CHAP5" lang="es" xmltv_id="MLigadeCampeones6.es">M+ Liga de Campeones 6</channel>
+  <channel site="movistarplus.es" site_id="CHAP6" lang="es" xmltv_id="MLigadeCampeones7.es">M+ Liga de Campeones 7</channel>
+  <channel site="movistarplus.es" site_id="CHAP7" lang="es" xmltv_id="MLigadeCampeones8.es">M+ Liga de Campeones 8</channel>
+  <channel site="movistarplus.es" site_id="CHAP8" lang="es" xmltv_id="MLigadeCampeones9.es">M+ Liga de Campeones 9</channel>
+  <channel site="movistarplus.es" site_id="CHAP9" lang="es" xmltv_id="MLigadeCampeones10.es">M+ Liga de Campeones 10</channel>
+  <channel site="movistarplus.es" site_id="CHAP10" lang="es" xmltv_id="MLigadeCampeones11.es">M+ Liga de Campeones 11</channel>
+  <channel site="movistarplus.es" site_id="CHAP11" lang="es" xmltv_id="MLigadeCampeones12.es">M+ Liga de Campeones 12</channel>
+  <channel site="movistarplus.es" site_id="CHAP12" lang="es" xmltv_id="MLigadeCampeones13.es">M+ Liga de Campeones 13</channel>
+  <channel site="movistarplus.es" site_id="CHAPIO" lang="es" xmltv_id="MLigadeCampeones.es">M+ Liga de Campeones</channel>
+  <channel site="movistarplus.es" site_id="CPDEP" lang="es" xmltv_id="MDeportes.es">M+ Deportes</channel>
+  <channel site="movistarplus.es" site_id="DAZN3" lang="es" xmltv_id="DAZN3.es">DAZN 3</channel>
+  <channel site="movistarplus.es" site_id="DAZN4" lang="es" xmltv_id="DAZN4.es">DAZN 4</channel>
+  <channel site="movistarplus.es" site_id="DAZNL2" lang="es" xmltv_id="DAZNLALIGA2.es">DAZN LALIGA 2</channel>
+  <channel site="movistarplus.es" site_id="DAZNLI" lang="es" xmltv_id="DAZNLALIGA.es">DAZN LALIGA</channel>
+  <channel site="movistarplus.es" site_id="GOL" lang="es" xmltv_id="GOL.es">GOL</channel>
+  <channel site="movistarplus.es" site_id="M1SD" lang="es" xmltv_id="DAZN1.es">DAZN 1</channel>
+  <channel site="movistarplus.es" site_id="M2SD" lang="es" xmltv_id="DAZN2.es">DAZN 2</channel>
+  <channel site="movistarplus.es" site_id="MELLAV" lang="es" xmltv_id="MVamos3.es">M+ Vamos 3</channel>
+  <channel site="movistarplus.es" site_id="MLIG1" lang="es" xmltv_id="MLALIGA2.es">M+ LALIGA 2</channel>
+  <channel site="movistarplus.es" site_id="MLIG2" lang="es" xmltv_id="MLALIGA3.es">M+ LALIGA 3</channel>
+  <channel site="movistarplus.es" site_id="MLIG3" lang="es" xmltv_id="MLALIGA4.es">M+ LALIGA 4</channel>
+  <channel site="movistarplus.es" site_id="MLIGA" lang="es" xmltv_id="MLALIGA.es">M+ LALIGA</channel>
+  <channel site="movistarplus.es" site_id="MLIGS" lang="es" xmltv_id="LALIGATVHYPERMOTION.es">LALIGA TV HYPERMOTION</channel>
+  <channel site="movistarplus.es" site_id="MLIGS2" lang="es" xmltv_id="LALIGATVHYPERMOTION2.es">LALIGA TV HYPERMOTION 2</channel>
+  <channel site="movistarplus.es" site_id="MLIGS3" lang="es" xmltv_id="LALIGATVHYPERMOTION3.es">LALIGA TV HYPERMOTION 3</channel>
+  <channel site="movistarplus.es" site_id="MULTI6" lang="es" xmltv_id="MDeportes7.es">M+ Deportes 7</channel>
+  <channel site="movistarplus.es" site_id="MULTI8" lang="es" xmltv_id="MDeportes6.es">M+ Deportes 6</channel>
+  <channel site="movistarplus.es" site_id="MULTI9" lang="es" xmltv_id="MDeportes8.es">M+ Deportes 8</channel>
+  <channel site="movistarplus.es" site_id="TDEP" lang="es" xmltv_id="Teledeporte.es">Teledeporte</channel>
+  <channel site="movistarplus.es" site_id="TVE" lang="es" xmltv_id="LA1.es">LA 1</channel>
+  <channel site="movistarplus.es" site_id="USOP2" lang="es" xmltv_id="MDeportes3.es">M+ Deportes 3</channel>
+  <channel site="movistarplus.es" site_id="USOP3" lang="es" xmltv_id="MDeportes4.es">M+ Deportes 4</channel>
+  <channel site="movistarplus.es" site_id="USOP11" lang="es" xmltv_id="MDeportes5.es">M+ Deportes 5</channel>
+  <channel site="movistarplus.es" site_id="VAM2SD" lang="es" xmltv_id="MVamos2.es">M+ Vamos 2</channel>
+  <channel site="movistarplus.es" site_id="VAMOSD" lang="es" xmltv_id="MVamos.es">M+ Vamos</channel>
+  <channel site="yes.co.il" site_id="CH09" lang="he" xmltv_id="Sport3HD.il">Sport 3 HD</channel>
+  <channel site="yes.co.il" site_id="CH11" lang="he" xmltv_id="Sport4HD.il">Sport 4 HD</channel>
+  <channel site="yes.co.il" site_id="CH33" lang="he" xmltv_id="Eurosport2.il">Eurosport 2</channel>
+  <channel site="yes.co.il" site_id="CH54" lang="he" xmltv_id="Sport5HD56.il">Sport 5+ HD (56)</channel>
+  <channel site="yes.co.il" site_id="CH55" lang="he" xmltv_id="Sport54K.il">Sport 5 4K</channel>
+  <channel site="yes.co.il" site_id="CH56" lang="he" xmltv_id="Sport5StarsHD59.il">Sport 5 Stars HD (59)</channel>
+  <channel site="yes.co.il" site_id="CH58" lang="he" xmltv_id="ONE2HD.il">ONE2 HD</channel>
+  <channel site="yes.co.il" site_id="CN11" lang="he" xmltv_id="SportTOGO1.il">Sport TOGO 1</channel>
+  <channel site="yes.co.il" site_id="CN12" lang="he" xmltv_id="SportTOGO2.il">Sport TOGO 2</channel>
+  <channel site="yes.co.il" site_id="MU03" lang="he" xmltv_id="Sport5Gold57.il">Sport 5 Gold (57)</channel>
+  <channel site="yes.co.il" site_id="PT22" lang="he" xmltv_id="Sport1single63.il">Sport 1 single (63)</channel>
+  <channel site="yes.co.il" site_id="PT26" lang="he" xmltv_id="Sport5HD55.il">Sport 5 HD (55)</channel>
+  <channel site="yes.co.il" site_id="PT39" lang="he" xmltv_id="EUROSPORTHD.il">EUROSPORT HD</channel>
+  <channel site="yes.co.il" site_id="PT53" lang="he" xmltv_id="Sport1HD.il">Sport 1 HD</channel>
+  <channel site="yes.co.il" site_id="PT62" lang="he" xmltv_id="Sport5LiveHD58.il">Sport 5 Live HD (58)</channel>
+  <channel site="yes.co.il" site_id="PT98" lang="he" xmltv_id="Sport2HD.il">Sport 2 HD</channel>
+  <channel site="yes.co.il" site_id="TR01" lang="he" xmltv_id="ONEHD.il">ONE HD</channel>
+  <channel site="sky.com" site_id="DE#268" lang="de" xmltv_id="SkySport1HD.de">Sky Sport 1 HD</channel>
+  <channel site="sky.com" site_id="DE#278" lang="de" xmltv_id="SkySport2HD.de">Sky Sport 2 HD</channel>
+  <channel site="sky.com" site_id="DE#267" lang="de" xmltv_id="SkySportBundesliga1HD.de">Sky Sport Bundesliga 1 HD</channel>
+  <channel site="sky.com" site_id="DE#277" lang="de" xmltv_id="SkySportBundesliga2HD.de">Sky Sport Bundesliga 2 HD</channel>
+  <channel site="sky.com" site_id="DE#287" lang="de" xmltv_id="SkySportBundesliga3HD.de">Sky Sport Bundesliga 3 HD</channel>
+  <channel site="sky.com" site_id="DE#297" lang="de" xmltv_id="SkySportBundesliga4HD.de">Sky Sport Bundesliga 4 HD</channel>
+  <channel site="sky.com" site_id="DE#307" lang="de" xmltv_id="SkySportBundesliga5HD.de">Sky Sport Bundesliga 5 HD</channel>
+  <channel site="sky.com" site_id="DE#317" lang="de" xmltv_id="SkySportBundesliga6HD.de">Sky Sport Bundesliga 6 HD</channel>
+  <channel site="sky.com" site_id="DE#327" lang="de" xmltv_id="SkySportBundesliga7HD.de">Sky Sport Bundesliga 7 HD</channel>
+  <channel site="sky.com" site_id="DE#337" lang="de" xmltv_id="SkySportBundesliga8HD.de">Sky Sport Bundesliga 8 HD</channel>
+  <channel site="sky.com" site_id="DE#257" lang="de" xmltv_id="SkySportBundesliga9HD.de">Sky Sport Bundesliga 9 HD</channel>
+  <channel site="sky.com" site_id="DE#271" lang="de" xmltv_id="SkySportBundesliga10HD.de">Sky Sport Bundesliga 10 HD</channel>
+  <channel site="sky.com" site_id="DE#145" lang="de" xmltv_id="SkySportPremierLeagueHD.de">Sky Sport Premier League HD</channel>
+  <channel site="sky.com" site_id="DE#129" lang="de" xmltv_id="SkySportTopEventHD.de">Sky Sport Top Event HD</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#7507" lang="it" xmltv_id="SkySportArena.it">Sky Sport Arena</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#8613" lang="it" xmltv_id="SkySport.it">Sky Sport</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9094" lang="it" xmltv_id="SkySport24.it">Sky Sport24</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9103" lang="it" xmltv_id="SkySportMax.it">Sky Sport Max</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9113" lang="it" xmltv_id="SkySportCalcio.it">Sky Sport Calcio</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11346" lang="it" xmltv_id="SkySportUno.it">Sky Sport Uno</channel>
+  <channel site="beinsports.com" site_id="0CB3E227-4376-4545-AB64-D6C390F644D8" lang="en" xmltv_id="beINSPORTS1AFC.int">beIN SPORTS 1 AFC</channel>
+  <channel site="beinsports.com" site_id="0F8D20A4-D46C-4B18-9242-8E7B3E978FF8" lang="en" xmltv_id="beINSPORTS8.int">beIN SPORTS 8</channel>
+  <channel site="beinsports.com" site_id="2BF668DF-1B76-4199-88CE-8691FD86AD8C" lang="en" xmltv_id="beINSPORTS6AFC.int">beIN SPORTS 6 AFC</channel>
+  <channel site="beinsports.com" site_id="2FB43094-3598-43C1-A3BA-44BFB40092E0" lang="en" xmltv_id="beINSPORTSMAX1.int">beIN SPORTS MAX 1</channel>
+  <channel site="beinsports.com" site_id="5B15611A-5F9D-4EF0-89A6-677C9CA2BD5D" lang="en" xmltv_id="beINSPORTSMAX4.int">beIN SPORTS MAX 4</channel>
+  <channel site="beinsports.com" site_id="5C08D9D3-C713-4F1F-947E-87C761428B9B" lang="en" xmltv_id="beINSPORTS9.int">beIN SPORTS 9</channel>
+  <channel site="beinsports.com" site_id="7A8040D9-7BAF-477E-B9F7-8BAB88F677E8" lang="en" xmltv_id="beINSPORTSXTRA4.int">beIN SPORTS XTRA 4</channel>
+  <channel site="beinsports.com" site_id="008F0EA9-FCD9-4E8C-849A-913979E7450A" lang="en" xmltv_id="beINSPORTSMAX2.int">beIN SPORTS MAX 2</channel>
+  <channel site="beinsports.com" site_id="8AEA2426-D451-4BA5-BF48-114A1F04B1A8" lang="en" xmltv_id="beINSPORTS3.int">beIN SPORTS 3</channel>
+  <channel site="beinsports.com" site_id="8C1EC4FC-35E6-4866-A75D-37FCFAE18839" lang="en" xmltv_id="beINSPORTSEN1.int">beIN SPORTS EN 1</channel>
+  <channel site="beinsports.com" site_id="9ABD32F9-C6D9-4DD5-B936-2C7E6546292E" lang="en" xmltv_id="beINSPORTSXTRA6.int">beIN SPORTS XTRA 6</channel>
+  <channel site="beinsports.com" site_id="9B969275-E59C-4DD1-8FCA-8B01EAE04909" lang="en" xmltv_id="beINSPORTSFR2.int">beIN SPORTS FR 2</channel>
+  <channel site="beinsports.com" site_id="10A2A142-F98C-4706-9FD0-2D3C36045D63" lang="en" xmltv_id="beINSPORTSAFC.int">beIN SPORTS AFC</channel>
+  <channel site="beinsports.com" site_id="51D28C47-7B79-4007-81A3-BFDF9BC65A3B" lang="en" xmltv_id="beINSPORTSXTRA5.int">beIN SPORTS XTRA 5</channel>
+  <channel site="beinsports.com" site_id="84F7E0C1-D47A-4444-BBA8-C50BB8D2C5A8" lang="en" xmltv_id="beINSPORTS.int">beIN SPORTS</channel>
+  <channel site="beinsports.com" site_id="846C79D6-18F8-4A4D-ACFA-2C18DCCB6398" lang="en" xmltv_id="beINSPORTSEN2.int">beIN SPORTS EN 2</channel>
+  <channel site="beinsports.com" site_id="1752F091-A114-4629-BED4-46E0BB488A24" lang="en" xmltv_id="beINSPORTSXTRA7.int">beIN SPORTS XTRA 7</channel>
+  <channel site="beinsports.com" site_id="7783DC02-4527-4094-9EE3-CDA8E093E4EB" lang="en" xmltv_id="beINSPORTSMAX3.int">beIN SPORTS MAX 3</channel>
+  <channel site="beinsports.com" site_id="7836FEA9-6B39-4A1A-8352-DC5FCB97A16C" lang="en" xmltv_id="beINSPORTS1.int">beIN SPORTS 1</channel>
+  <channel site="beinsports.com" site_id="42680C3C-580F-43DA-BDD8-02651BD10F32" lang="en" xmltv_id="beINSPORTS4AFC.int">beIN SPORTS 4 AFC</channel>
+  <channel site="beinsports.com" site_id="522050CE-EBD3-43EA-B636-42B034FDC05C" lang="en" xmltv_id="beINSPORTSXTRA9.int">beIN SPORTS XTRA 9</channel>
+  <channel site="beinsports.com" site_id="93000494-0DF8-4107-AF0E-1C99D3DBB2EC" lang="en" xmltv_id="beINSPORTSFR1.int">beIN SPORTS FR 1</channel>
+  <channel site="beinsports.com" site_id="27E67022-B943-4913-9AF3-AFD3DAC9854B" lang="en" xmltv_id="beINSPORTSXTRA2.int">beIN SPORTS XTRA 2</channel>
+  <channel site="beinsports.com" site_id="964E6246-CA95-410B-82C4-EA75DD979435" lang="en" xmltv_id="beINSPORTS5.int">beIN SPORTS 5</channel>
+  <channel site="beinsports.com" site_id="A2D36A21-00D5-4001-A443-81CF2C06553F" lang="en" xmltv_id="beINSPORTS3AFC.int">beIN SPORTS 3 AFC</channel>
+  <channel site="beinsports.com" site_id="A892063B-A5D9-4199-95AC-6A214515FA6B" lang="en" xmltv_id="beINSPORTS7.int">beIN SPORTS 7</channel>
+  <channel site="beinsports.com" site_id="B0DBD19A-9F44-4197-BD09-2B6A5F315F3B" lang="en" xmltv_id="beINSPORTS5AFC.int">beIN SPORTS 5 AFC</channel>
+  <channel site="beinsports.com" site_id="CD634732-20D1-4137-94E7-939DE93D056D" lang="en" xmltv_id="beINSPORTSXTRA8.int">beIN SPORTS XTRA 8</channel>
+  <channel site="beinsports.com" site_id="CDF1A4C8-26DD-4C33-A239-F729A3B09295" lang="en" xmltv_id="beINSPORTSXTRA3.int">beIN SPORTS XTRA 3</channel>
+  <channel site="beinsports.com" site_id="DB9361E8-B3EB-4D6F-9A82-75B5F09E2F92" lang="en" xmltv_id="beINSPORTS4.int">beIN SPORTS 4</channel>
+  <channel site="beinsports.com" site_id="DC04009D-7E18-4D1C-BA7F-7269B8F8D065" lang="en" xmltv_id="beINSPORTSMAX6.int">beIN SPORTS MAX 6</channel>
+  <channel site="beinsports.com" site_id="E3B37FA0-E582-45B2-BB8E-516E1A714EF6" lang="en" xmltv_id="beINSPORTSXTRA1.int">beIN SPORTS XTRA 1</channel>
+  <channel site="beinsports.com" site_id="E24D9C11-A8B4-4C7F-AD3E-B3364FB6D5A2" lang="en" xmltv_id="beINSPORTS6.int">beIN SPORTS 6</channel>
+  <channel site="beinsports.com" site_id="EEB3E4E8-0F9D-4735-943C-AEA3E39C87DE" lang="en" xmltv_id="beINSPORTS2AFC.int">beIN SPORTS 2 AFC</channel>
+  <channel site="beinsports.com" site_id="F7215920-CCF9-4DBB-8B9D-152E232FA549" lang="en" xmltv_id="beINSPORTSMAX5.int">beIN SPORTS MAX 5</channel>
+  <channel site="beinsports.com" site_id="FD1DD7DD-1E7B-4AA2-8682-BFA17338E653" lang="en" xmltv_id="beINSPORTS2.int">beIN SPORTS 2</channel>
+  <channel site="beinsports.com" site_id="1ACADCF1-DFAC-480B-872C-53D51FE1B45D" lang="en" xmltv_id="beINSPORTSXTRA.us">beIN SPORTS XTRA</channel>
+  <channel site="beinsports.com" site_id="5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375" lang="en" xmltv_id="BEINC.us">BEINC</channel>
+  <channel site="beinsports.com" site_id="9A424246-EC89-43C3-9239-AA3A40540F94" lang="en" xmltv_id="beINSPORTS8.us">beIN SPORTS 8</channel>
+  <channel site="beinsports.com" site_id="520D107A-71D4-4CB7-B141-1C6B089A7FFC" lang="en" xmltv_id="BEINS8C.us">BEINS8C</channel>
+  <channel site="beinsports.com" site_id="5824C394-7211-4004-AC46-35BD58B9D1EE" lang="en" xmltv_id="BEINSSC.us">BEINSSC</channel>
+  <channel site="beinsports.com" site_id="831591C8-DA65-4528-B837-0E5A147887FB" lang="en" xmltv_id="beINSPORTS7.us">beIN SPORTS 7</channel>
+  <channel site="beinsports.com" site_id="4083661E-F588-4700-943C-8FDF65F1B5EB" lang="en" xmltv_id="beINSPORTSEspaol.us">beIN SPORTS Español</channel>
+  <channel site="beinsports.com" site_id="5223E3D7-FB4E-4155-885A-9165996B22FA" lang="en" xmltv_id="beINSPORTSXTRA2.us">beIN SPORTS XTRA ñ</channel>
+  <channel site="beinsports.com" site_id="90E69FC7-AA8C-40F2-B35F-EBD174495F76" lang="en" xmltv_id="beINSPORTS3.us">beIN SPORTS 3</channel>
+  <channel site="beinsports.com" site_id="A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830" lang="en" xmltv_id="beINSPORTS5.us">beIN SPORTS 5</channel>
+  <channel site="beinsports.com" site_id="C244C48D-3B54-406A-94C9-D63B16318267" lang="en" xmltv_id="beINSPORTS.us">beIN SPORTS</channel>
+  <channel site="beinsports.com" site_id="D0546ED7-9DB2-4924-9E32-C4F077E7BFC7" lang="en" xmltv_id="beINSPORTS4.us">beIN SPORTS 4</channel>
+  <channel site="beinsports.com" site_id="E56B0905-F99F-4DB1-931E-E6002B530867" lang="en" xmltv_id="beINSPORTS6.us">beIN SPORTS 6</channel>
+</channels>

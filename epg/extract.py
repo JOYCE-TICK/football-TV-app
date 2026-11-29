@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""Turn the grabbed XMLTV guide into a compact tv.json for the app.
+
+Keeps programmes that look like a match broadcast: a title or subtitle with two
+sides ("A - B", "A v B", "A vs B", "A x B"), or a 90-200 minute slot on these
+sports channels (catches listings titled only with the competition, and Hebrew
+titles). The app does the matching against fixtures.
+"""
+import json, re, sys, datetime as dt
+import xml.etree.ElementTree as ET
+
+COUNTRY = {
+    'be': 'Belgium', 'nl': 'Netherlands', 'fr': 'France', 'uk': 'United Kingdom',
+    'es': 'Spain', 'il': 'Israel', 'de': 'Germany / Austria (Sky)', 'it': 'Italy (Sky)',
+    'int': 'beIN Sports (MENA)', 'us': 'beIN Sports (USA)',
+}
+SIDES = re.compile(r'\S\s+(-|–|—|v|vs\.?|x|contre|gegen|tegen)\s+\S', re.I)
+
+def ts(s):
+    s = s.strip()
+    t = dt.datetime.strptime(s[:14], '%Y%m%d%H%M%S')
+    off = s[14:].strip()
+    if off:
+        sign = 1 if off[0] == '+' else -1
+        t -= sign * dt.timedelta(hours=int(off[1:3]), minutes=int(off[3:5]))
+    return t.replace(tzinfo=dt.timezone.utc)
+
+def main(src, dst):
+    now = dt.datetime.now(dt.timezone.utc)
+    lo, hi = now - dt.timedelta(days=2), now + dt.timedelta(days=9)
+    chans, progs = {}, []
+    for _, el in ET.iterparse(src, events=('end',)):
+        if el.tag == 'channel':
+            cid = el.get('id', '')
+            cc = cid.rsplit('.', 1)[-1]
+            name = (el.findtext('display-name') or cid).strip()
+            chans[cid] = [COUNTRY.get(cc, cc), name]
+            el.clear()
+        elif el.tag == 'programme':
+            try:
+                a, b = ts(el.get('start')), ts(el.get('stop') or el.get('start'))
+            except Exception:
+                el.clear(); continue
+            if b < lo or a > hi:
+                el.clear(); continue
+            title = (el.findtext('title') or '').strip()
+            sub = (el.findtext('sub-title') or '').strip()
+            desc = (el.findtext('desc') or '').strip()
+            mins = (b - a).total_seconds() / 60
+            two_sides = SIDES.search(title) or SIDES.search(sub)
+            if two_sides or 90 <= mins <= 200:
+                extra = sub if sub else ('' if two_sides else desc[:160])
+                progs.append([el.get('channel'), int(a.timestamp() // 60), int(b.timestamp() // 60), title, extra])
+            el.clear()
+    used = {p[0] for p in progs}
+    out = {
+        'updated': now.isoformat(timespec='minutes'),
+        'channels': {k: v for k, v in chans.items() if k in used},
+        'p': sorted(progs, key=lambda p: (p[1], p[0])),
+    }
+    with open(dst, 'w', encoding='utf-8') as f:
+        json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
+    print(f'{len(progs)} programmes on {len(used)} channels -> {dst}')
+
+if __name__ == '__main__':
+    main(sys.argv[1], sys.argv[2])

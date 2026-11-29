@@ -87,6 +87,7 @@ h4{font:700 16px "Barlow Condensed",sans-serif;margin:16px 0 6px;color:var(--mut
 .tb{border:1px solid var(--line);background:none;border-radius:999px;min-height:40px;padding:0 12px;font-size:14px;font-weight:600}
 .tb.on{background:var(--pitch);border-color:var(--pitch);color:var(--chalk)}
 .chk label{display:flex;align-items:center;gap:10px;flex:1;min-height:44px}.trow img{width:24px;height:24px}
+.tvl{font-size:13px;color:var(--win);font-weight:600;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.q{color:var(--mute);font-size:13px}
 .grp{margin-bottom:14px}.grp .gh{display:flex;justify-content:space-between;align-items:center}
 .grp .gh button{border:0;background:none;color:var(--win);font-weight:600;min-height:40px;padding:0 6px}
 .chk{display:flex;align-items:center;gap:10px;padding:6px 2px;min-height:44px;border-top:1px solid var(--line)}
@@ -224,7 +225,7 @@ const img=(src,cls='')=>src?`<img class="${cls}" src="${esc(src)}" alt="" loadin
 function rowDay(m){
  const sc=m.state!=='pre',l=m.state==='in'?' live':'';
  return`<button class="m${starred(m)?' star':''}${hiddenM(m)?' dim':''}" data-id="${esc(m.id)}">${timeCell(m)}
- <div class="teams"><div class="${m.home.win?'w':''}">${img(m.home.logo)}${esc(m.home.name)}${tState(m.home)==='star'?' ★':''}</div><div class="${m.away.win?'w':''}">${img(m.away.logo)}${esc(m.away.name)}${tState(m.away)==='star'?' ★':''}</div></div>
+ <div class="teams"><div class="${m.home.win?'w':''}">${img(m.home.logo)}${esc(m.home.name)}${tState(m.home)==='star'?' ★':''}</div><div class="${m.away.win?'w':''}">${img(m.away.logo)}${esc(m.away.name)}${tState(m.away)==='star'?' ★':''}</div>${tvInline(m)}</div>
  <div class="sc${l}">${sc?`${esc(m.home.score)}<br>${esc(m.away.score)}`:''}</div></button>`;
 }
 function renderDay(){
@@ -262,6 +263,50 @@ function render(){
  if(state.view==='week'){const t=document.querySelector('.day.today');if(t)t.scrollIntoView({inline:'start',block:'nearest'})}
 }
 
+
+/* ---- exact channel per match from TV guides (tv.json, refreshed by the GitHub "TV listings" job) ---- */
+let tvj=null;
+fetch('tv.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.p){tvj=j;render()}}).catch(()=>{});
+const ALIAS={munchen:'munich',monaco:'monaco',milano:'milan',napoli:'naples',roma:'rome',lisboa:'lisbon',sevilla:'seville',koln:'cologne',torino:'turin',
+ brugge:'bruges',antwerpen:'antwerp',anvers:'antwerp',gand:'gent',ghent:'gent',luik:'liege',praha:'prague',kobenhavn:'copenhagen',bergamo:'atalanta',
+ psg:'paris',athenes:'athens',belgie:'belgium',belgique:'belgium'};
+const GENERIC=new Set('united city real sporting club athletic atletico town county rovers wanderers albion saint olympique racing stade union deportivo fc cf afc sc ac as fk sk kv krc rsc rc cd ud ssc sv vfl vfb tsg the and de la le el del di du der of royal'.split(' '));
+const words=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^\p{L}\p{N} ]/gu,' ').split(/\s+/).filter(Boolean).map(w=>ALIAS[w]||w);
+const NAT={england:['engeland','angleterre','inglaterra','inghilterra','אנגליה'],scotland:['schotland','ecosse','escocia','scozia','schottland','סקוטלנד'],
+ wales:['pays de galles','gales','galles','ויילס'],'northern ireland':['noord ierland','irlande du nord','irlanda del norte','nordirland','צפון אירלנד'],
+ 'republic of ireland':['ireland','ierland','irlande','irlanda','irland','אירלנד']};
+try{const L=['en','nl','fr','es','de','it','he'].map(l=>new Intl.DisplayNames([l],{type:'region'}));const A='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+ for(const a of A)for(const b of A){const c=a+b;let en;try{en=L[0].of(c)}catch{continue}if(!en||en===c)continue;
+  NAT[en.toLowerCase()]=(NAT[en.toLowerCase()]||[]).concat(L.slice(1).map(d=>d.of(c)).filter(Boolean))}}catch{}
+function sideKeys(t){
+ const ks=new Set();
+ for(const n of [t.name,t.short]){const w=words(n).filter(x=>!GENERIC.has(x)&&x.length>2);w.forEach(x=>ks.add(x));
+  for(const alt of NAT[String(n).toLowerCase()]||[])ks.add(words(alt).join(' '))}
+ return[...ks].filter(Boolean);
+}
+function hasSide(t,text){const k=sideKeys(t);return k.some(x=>(' '+text+' ').includes(' '+x+' '))}
+function tvMatch(m){
+ if(!tvj)return null;
+ const T=Math.floor(m.t.getTime()/60000),res=new Map();
+ for(const p of tvj.p){
+  if(p[1]<T-45)continue;if(p[1]>T+20)break;if(p[2]<T+45)continue;
+  const ch=tvj.channels[p[0]];if(!ch)continue;
+  const text=words(p[3]+' '+p[4]).join(' ');const h=hasSide(m.home,text),a=hasSide(m.away,text);
+  let conf=h&&a?2:(h||a)?1:0;
+  if(!conf&&/[֐-׿]/.test(p[3])&&p[2]-p[1]>=90)conf=-1; /* Hebrew listing at kickoff: shown for you to judge */
+  if(!conf)continue;
+  if(!res.has(ch[0]))res.set(ch[0],[]);res.get(ch[0]).push({ch:ch[1],title:p[3],conf});
+ }
+ for(const[k,v]of res){const best=Math.max(...v.map(x=>x.conf));res.set(k,best===2?v.filter(x=>x.conf===2):v)}
+ return res;
+}
+const pinRank=c=>{const pins=state.pin.split(',').map(s=>s.trim().toLowerCase()).filter(Boolean);const i=pins.findIndex(p=>c.toLowerCase().startsWith(p));return i<0?99:i};
+function tvInline(m){
+ const r=tvMatch(m);if(!r||!r.size)return'';
+ const [c,v]=[...r].sort((a,b)=>pinRank(a[0])-pinRank(b[0]))[0];if(pinRank(c)===99)return'';
+ return`<div class="tvl">${esc([...new Set(v.map(x=>x.ch))].join(', '))}${v[0].conf<2?' ?':''}</div>`;
+}
+
 /* ---- TV by country: season rights table (rights.json) + optional TheSportsDB per-match listings ---- */
 let rightsP=null;
 const rights=()=>rightsP||(rightsP=fetch('rights.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({})));
@@ -286,6 +331,14 @@ function tvTable(by){
  return`<table class="tv">${[...by].sort((a,b)=>rank(a[0])-rank(b[0])||a[0].localeCompare(b[0])).map(([c,ch])=>`<tr><td>${esc(c)}</td><td>${[...ch].map(esc).join(', ')}</td></tr>`).join('')}</table>`;
 }
 let cur=null;
+function epgHtml(m){
+ if(!tvj)return'<p class="note">TV guides not loaded yet. They are refreshed every 6 hours by the "TV listings" job in the repo.</p>';
+ const r=tvMatch(m);
+ if(!r||!r.size)return`<p class="note">${Math.abs(m.t-Date.now())>6*864e5?'TV guides only cover the coming 6 days.':'Not found in the TV guides of the covered countries.'}</p>`;
+ const rows=[...r].sort((a,b)=>pinRank(a[0])-pinRank(b[0])||a[0].localeCompare(b[0]));
+ return`<table class="tv">${rows.map(([c,v])=>`<tr><td>${esc(c)}</td><td>${v.map(x=>`${esc(x.ch)}${x.conf<2?` <span class="q">(${esc(x.title)})</span>`:''}`).join('<br>')}</td></tr>`).join('')}</table>
+ <p class="note">From TV guides, updated ${esc(new Date(tvj.updated).toLocaleString([], {weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}))}. Entries with a programme title in brackets are a likely match, not a certain one.</p>`;
+}
 async function openMatch(id){
  const m=byId.get(id);if(!m)return;cur=m;
  const sc=m.state!=='pre',q=encodeURIComponent(`${m.home.name} vs ${m.away.name} TV channel`);
@@ -295,7 +348,8 @@ async function openMatch(id){
  <div>${img(m.away.logo)}<div class="n">${esc(m.away.name)}</div></div></div>
  <div class="meta">${esc(m.t.toLocaleDateString([], {weekday:'long',day:'numeric',month:'long'}))} · ${hm(m.t)}${m.detail?' · '+esc(m.detail):''}${m.venue?`<br>${esc(m.venue)}${m.city?', '+esc(m.city):''}`:''}</div>
  <div class="tbar">${[m.home,m.away].map((t,i)=>`<div><button class="tb${tState(t)==='star'?' on':''}" data-team="${i}" data-s="star">★ ${tState(t)==='star'?'Highlighted':'Highlight'}</button><button class="tb${tState(t)==='hide'?' on':''}" data-team="${i}" data-s="hide">${tState(t)==='hide'?'Ignored':'Ignore'}</button></div>`).join('')}</div>
- <h4>Where to watch</h4><div id="rights"><p class="note">Loading…</p></div>
+ <h4>On TV for this match</h4><div id="epg">${epgHtml(m)}</div>
+ <h4>Rights holders this season</h4><div id="rights"><p class="note">Loading…</p></div>
  ${state.key?'<h4>This match (TheSportsDB)</h4><div id="tv"><p class="note">Looking up channels…</p></div>':''}
  ${m.bc.length?`<h4>US listing (ESPN)</h4>${tvTable(new Map(m.bc.map(b=>[b.where,new Set([b.n])])))}`:''}
  <p class="note" style="margin-top:16px"><a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Search the web for channels</a>${m.link?` · <a href="${esc(m.link)}" target="_blank" rel="noopener">Match page on ESPN</a>`:''}</p>`);

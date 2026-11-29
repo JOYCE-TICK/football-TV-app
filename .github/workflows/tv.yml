@@ -1,0 +1,50 @@
+name: TV listings
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'   # every 6 hours
+  workflow_dispatch:          # "Run workflow" button in the Actions tab / GitHub app
+  push:
+    paths:
+      - 'epg/**'
+      - '.github/workflows/tv.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tv-listings
+  cancel-in-progress: false
+
+jobs:
+  grab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install the iptv-org EPG grabber
+        run: |
+          git clone --depth 1 https://github.com/iptv-org/epg.git "$RUNNER_TEMP/iptv"
+          cd "$RUNNER_TEMP/iptv" && npm ci --no-audit --no-fund
+
+      - name: Grab TV guides for the selected channels
+        continue-on-error: true
+        run: |
+          cd "$RUNNER_TEMP/iptv"
+          npm run grab --- --channels="$GITHUB_WORKSPACE/epg/channels.xml" --output="$RUNNER_TEMP/guide.xml" --days=6 --maxConnections=5 --timeout=30000
+
+      - name: Extract football broadcasts
+        run: python3 epg/extract.py "$RUNNER_TEMP/guide.xml" tv.json
+
+      - name: Commit tv.json
+        run: |
+          git config user.name "tv-listings-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add tv.json
+          git diff --cached --quiet || git commit -m "Update TV listings"
+          git push
