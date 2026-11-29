@@ -172,6 +172,10 @@ def main():
             if REGION in rr.get('blocked', []): continue
             if v.get('status', {}).get('privacyStatus') != 'public': continue
             ok.add(v['id'])
+    blocked = {}
+    for k, vs in picks.items():
+        if vs and not any(v['id'] in ok for v in vs):
+            blocked[k] = [f"{v['channel']}: {v['title'][:60]}" for v in vs[:3]]
     for k, vs in picks.items():
         good = [v for v in vs if v['id'] in ok]
         if good:
@@ -179,7 +183,9 @@ def main():
             found[k] = {'url': f"https://www.youtube.com/watch?v={v['id']}", 'title': v['title'], 'channel': v['channel']}
 
     state = {'updated': now.isoformat(timespec='minutes'), 'channels': resolved, 'found': found,
-             'tried': {k: v for k, v in tried.items() if k not in found}}
+             'tried': {k: v for k, v in tried.items() if k not in found},
+             'blocked_in_BE': blocked,
+             'unmatched_sample': {h: [v['title'][:70] for v in vs[:8]] for h, vs in uploads.items() if h in ('@premierleague', '@SkySportsPremierLeague', '@PlaySports')}}
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump(state, f, ensure_ascii=False, indent=0)
     print(f"{len(found)} matches with highlights; {searches} searches; channels: " +
