@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T19:44+00:00",
+"updated": "2026-11-29T19:46+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -115,7 +115,89 @@
 "url": "https://www.youtube.com/watch?v=vFpb03PaOmM",
 "title": "💪 HAMACHE bewijst UITSTEKENDE VORM met GOAL & ASSIST 📈 | Samenvatting SC Cambuur - Sparta Rotterdam",
 "channel": "ESPN NL"
+},
+"ita.1:401874769": {
+"url": "https://www.youtube.com/watch?v=XcHrMAeOiTo",
+"title": "Another Haul for the Giallorossi! | ROMA-MONZA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
 }
 },
-"tried": {}
+"tried": {},
+"blocked_in_BE": {
+"eng.1:401879229": [
+"Sky Sports Premier League: Frimpong own goal gives Toffees derby point! | Everton 1-1 L"
+],
+"eng.1:401879231": [
+"Sky Sports Premier League: Newcastle end Brighton's unbeaten home run! 🔥 | Brighton 0-1"
+],
+"eng.1:401879230": [
+"Sky Sports Premier League: Eagles lose FIFTH PL match in a row! | Crystal Palace 2-3 Hu"
+],
+"eng.1:401879228": [
+"Sky Sports Premier League: Kluivert winner AND red card! 🟥 | Fulham 1-2 Bournemouth | P"
+],
+"eng.1:401879224": [
+"Sky Sports Premier League: Maddison scores direct from corner! 🎯 | Sunderland 0-2 Spurs"
+],
+"eng.1:401878753": [
+"Sky Sports Premier League: LATE CONTROVERSY in incident-packed affair! 😡 | Arsenal 2-2 "
+],
+"eng.1:401879227": [
+"Sky Sports Premier League: Longstaff brace as Leeds climb to sixth! 🆙 | Leeds 3-0 Coven"
+],
+"eng.1:401879226": [
+"Sky Sports Premier League: Bees demolish Man Utd in Pochettino's home debut | Man Utd 0"
+],
+"eng.1:401878752": [
+"Sky Sports Premier League: Ipswich come from behind twice to earn point! | Ipswich 2-2 "
+],
+"eng.1:401879225": [
+"Sky Sports Premier League: Gibbs-White at the double in big Forest win 🔴 | N. Forest 3-"
+],
+"ned.1:401875538": [
+"ESPN NL: NORDIN AMRABAT met een HEERLIJKE RUSH vanaf de MIDDENLIJN 💨 "
+],
+"ned.1:401875535": [
+"ESPN NL: VROEGE GOALS, GEMISTE PENALTY & CRUCIALE FOUT in DE KLASSIEK"
+],
+"ned.1:401875534": [
+"ESPN NL: 😱 FORTUNA GEEFT WEDSTRIJD IN 1️⃣ MINUUT UIT HANDEN 👋 | Samen"
+],
+"ned.1:401875537": [
+"ESPN NL: Beslist Aymen SLITI met RAKE KOPBAL de wedstrijd?! 👀 | Samen"
+],
+"ned.1:401875531": [
+"ESPN NL: 🧤 Matej Kovar in BLOEDVORM & Sam Lammers MAAKT PSV-RENTREE 🔙"
+],
+"ned.1:401875536": [
+"ESPN NL: CALVIN TWIGT met een FRAAIE GOAL & VERMAKELIJKE SLOTFASE 🍿 |"
+]
+},
+"unmatched_sample": {
+"@PlaySports": [
+"Internacional 1x0 The Strongest - Melhores Momentos / Libertadores 201",
+"Danubio 1 x 2 São Paulo - Libertadores 2015 - Jogo Completo 15/04/2015",
+"Huracán 3x1 Cruzeiro Libertadores 2015 - Melhores Momentos"
+],
+"@SkySportsPremierLeague": [
+"Mikel Arteta full post-match interview as Arsenal draw 2-2 with Man Ci",
+"Enzo Maresca FULL reaction to Manchester City's controversial 2-2 draw",
+"Roy Keane, Ian Wright & Micah Richards ANALYSE Arsenal 2-2 Man City",
+"Jurrien Timber FULL post-match interview after Arsenal 2-2 Man City",
+"LATE CONTROVERSY in incident-packed affair! 😡 | Arsenal 2-2 Man City |",
+"Elliot Anderson reflects on Man City's late penalty shout and draw aga",
+"Full-time scenes & immediate reaction after Man City denied late penal",
+"'Home of the champions' 🔴"
+],
+"@premierleague": [
+"From Defence To Attack... In Seconds! ⏰",
+"This Fan Tried To Help Ipswich Defend! 😅🤝",
+"Brentford STUN Man Utd At Old Trafford 😱",
+"How Creative Is Wirtz? 🎨",
+"Yakubu Was TOO Strong 💪",
+"Igor Jesus Scores An Amazing Volley 😱",
+"Incredible Passes That Set Up An Assist",
+"FPL Deadline Countdown | Last-Minute Advice | GW12"
+]
+}
 }
