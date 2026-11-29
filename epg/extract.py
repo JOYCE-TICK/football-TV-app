@@ -2,9 +2,8 @@
 """Turn the grabbed XMLTV guide into a compact tv.json for the app.
 
 Keeps programmes that look like a match broadcast: a title or subtitle with two
-sides ("A - B", "A v B", "A vs B", "A x B"), or a 90-200 minute slot on these
-sports channels (catches listings titled only with the competition, and Hebrew
-titles). The app does the matching against fixtures.
+sides ("A - B", "A v B", "A vs B", "A x B"), or a 90-200 minute slot (listings titled
+only with the competition carry the teams in the description). The app does the matching against fixtures.
 """
 import json, re, sys, datetime as dt
 import xml.etree.ElementTree as ET
@@ -48,8 +47,10 @@ def main(src, dst):
             desc = (el.findtext('desc') or '').strip()
             mins = (b - a).total_seconds() / 60
             two_sides = SIDES.search(title) or SIDES.search(sub)
-            if two_sides or 90 <= mins <= 200:
-                extra = sub if sub else ('' if two_sides else desc[:160])
+            # Listings titled only with the competition ("Premier League") carry the teams in the description.
+            desc_sides = not two_sides and 90 <= mins <= 200
+            if two_sides or desc_sides:
+                extra = sub if sub else ('' if two_sides else desc[:120])
                 progs.append([el.get('channel'), int(a.timestamp() // 60), int(b.timestamp() // 60), title, extra])
             el.clear()
     used = {p[0] for p in progs}

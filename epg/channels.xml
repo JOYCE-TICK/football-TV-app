@@ -70,40 +70,12 @@
   <channel site="programme-tv.net" site_id="bein-sports-max-9-306" lang="fr" xmltv_id="beINSPORTSMAX9.fr">beIN SPORTS MAX 9</channel>
   <channel site="programme-tv.net" site_id="bein-sports-max-10-305" lang="fr" xmltv_id="beINSPORTSMAX10.fr">beIN SPORTS MAX 10</channel>
   <channel site="programme-tv.net" site_id="canalplus-2" lang="fr" xmltv_id="Canal.fr">Canal+</channel>
-  <channel site="programme-tv.net" site_id="canalplus-docs-9501" lang="fr" xmltv_id="CanalDocs.fr">Canal+ Docs</channel>
-  <channel site="programme-tv.net" site_id="canalplus-grand-ecran-11504" lang="fr" xmltv_id="CanalGrandEcran.fr">Canal+ Grand Ecran</channel>
-  <channel site="programme-tv.net" site_id="canalplus-kids-11505" lang="fr" xmltv_id="CanalKIDS.fr">Canal+ KIDS</channel>
   <channel site="programme-tv.net" site_id="canalplus-premier-league-10506" lang="fr" xmltv_id="CanalPremierLeague.fr">Canal+ Premier League</channel>
   <channel site="programme-tv.net" site_id="canalplus-sport-37" lang="fr" xmltv_id="CanalSport.fr">Canal+ Sport</channel>
   <channel site="programme-tv.net" site_id="eurosport-1-5" lang="fr" xmltv_id="Eurosport1.fr">Eurosport 1</channel>
   <channel site="programme-tv.net" site_id="eurosport-2-63" lang="fr" xmltv_id="Eurosport2.fr">Eurosport 2</channel>
   <channel site="programme-tv.net" site_id="france-2-6" lang="fr" xmltv_id="France2.fr">France 2</channel>
-  <channel site="programme-tv.net" site_id="france-3-alpes-275" lang="fr" xmltv_id="France3Alpes.fr">France 3 Alpes</channel>
-  <channel site="programme-tv.net" site_id="france-3-alsace-276" lang="fr" xmltv_id="France3Alsace.fr">France 3 Alsace</channel>
-  <channel site="programme-tv.net" site_id="france-3-aquitaine-277" lang="fr" xmltv_id="France3Aquitaine.fr">France 3 Aquitaine</channel>
-  <channel site="programme-tv.net" site_id="france-3-auvergne-278" lang="fr" xmltv_id="France3Auvergne.fr">France 3 Auvergne</channel>
-  <channel site="programme-tv.net" site_id="france-3-basse-normandie-279" lang="fr" xmltv_id="France3BasseNormandie.fr">France 3 Basse-Normandie</channel>
-  <channel site="programme-tv.net" site_id="france-3-bourgogne-280" lang="fr" xmltv_id="France3Bourgogne.fr">France 3 Bourgogne</channel>
-  <channel site="programme-tv.net" site_id="france-3-bretagne-281" lang="fr" xmltv_id="France3Bretagne.fr">France 3 Bretagne</channel>
-  <channel site="programme-tv.net" site_id="france-3-centre-val-de-loire-282" lang="fr" xmltv_id="France3CentreValdeLoire.fr">France 3 Centre-Val de Loire</channel>
-  <channel site="programme-tv.net" site_id="france-3-champagne-ardennes-283" lang="fr" xmltv_id="France3ChampagneArdennes.fr">France 3 Champagne-Ardennes</channel>
-  <channel site="programme-tv.net" site_id="france-3-corse-via-stella-284" lang="fr" xmltv_id="France3CorseViaStella.fr">France 3 Corse Via Stella</channel>
-  <channel site="programme-tv.net" site_id="france-3-cote-dazur-285" lang="fr" xmltv_id="France3CtedAzur.fr">France 3 Côte d&#x27;Azur</channel>
-  <channel site="programme-tv.net" site_id="france-3-franche-comte-286" lang="fr" xmltv_id="France3FrancheComt.fr">France 3 Franche-Comté</channel>
-  <channel site="programme-tv.net" site_id="france-3-haute-normandie-287" lang="fr" xmltv_id="France3HauteNormandie.fr">France 3 Haute-Normandie</channel>
-  <channel site="programme-tv.net" site_id="france-3-languedoc-roussillon-288" lang="fr" xmltv_id="France3LanguedocRoussillon.fr">France 3 Languedoc-Roussillon</channel>
-  <channel site="programme-tv.net" site_id="france-3-limousin-289" lang="fr" xmltv_id="France3Limousin.fr">France 3 Limousin</channel>
-  <channel site="programme-tv.net" site_id="france-3-lorraine-290" lang="fr" xmltv_id="France3Lorraine.fr">France 3 Lorraine</channel>
-  <channel site="programme-tv.net" site_id="france-3-midi-pyrenees-291" lang="fr" xmltv_id="France3MidiPyrnes.fr">France 3 Midi-Pyrénées</channel>
-  <channel site="programme-tv.net" site_id="france-3-nord-pas-de-calais-292" lang="fr" xmltv_id="France3NordPasdeCalais.fr">France 3 Nord Pas-de-Calais</channel>
-  <channel site="programme-tv.net" site_id="france-3-paris-ile-de-france-293" lang="fr" xmltv_id="France3ParisIledeFrance.fr">France 3 Paris Ile-de-France</channel>
-  <channel site="programme-tv.net" site_id="france-3-pays-de-la-loire-294" lang="fr" xmltv_id="France3PaysdelaLoire.fr">France 3 Pays de la Loire</channel>
-  <channel site="programme-tv.net" site_id="france-3-picardie-295" lang="fr" xmltv_id="France3Picardie.fr">France 3 Picardie</channel>
-  <channel site="programme-tv.net" site_id="france-3-poitou-charentes-296" lang="fr" xmltv_id="France3PoitouCharentes.fr">France 3 Poitou-Charentes</channel>
-  <channel site="programme-tv.net" site_id="france-3-provence-alpes-297" lang="fr" xmltv_id="France3ProvenceAlpes.fr">France 3 Provence-Alpes</channel>
-  <channel site="programme-tv.net" site_id="france-3-rhone-alpes-298" lang="fr" xmltv_id="France3RhneAlpes.fr">France 3 Rhône-Alpes</channel>
   <channel site="programme-tv.net" site_id="france-3-7" lang="fr" xmltv_id="France3.fr">France 3</channel>
-  <channel site="programme-tv.net" site_id="france-24-142" lang="fr" xmltv_id="France24.fr">France 24</channel>
   <channel site="programme-tv.net" site_id="lequipe-204" lang="fr" xmltv_id="LEquipe.fr">L&#x27;Equipe</channel>
   <channel site="programme-tv.net" site_id="m6-12" lang="fr" xmltv_id="M6.fr">M6</channel>
   <channel site="programme-tv.net" site_id="rmc-sport-1-452" lang="fr" xmltv_id="RMCSport1.fr">RMC Sport 1</channel>

@@ -293,7 +293,7 @@ function tvMatch(m){
   const ch=tvj.channels[p[0]];if(!ch)continue;
   const text=words(p[3]+' '+p[4]).join(' ');const h=hasSide(m.home,text),a=hasSide(m.away,text);
   let conf=h&&a?2:(h||a)?1:0;
-  if(!conf&&/[֐-׿]/.test(p[3])&&p[2]-p[1]>=90)conf=-1; /* Hebrew listing at kickoff: shown for you to judge */
+  if(!conf&&/[֐-׿]/.test(p[3])&&/\s[-–]\s/.test(p[3]))conf=-1; /* Hebrew listing at kickoff: shown for you to judge */
   if(!conf)continue;
   if(!res.has(ch[0]))res.set(ch[0],[]);res.get(ch[0]).push({ch:ch[1],title:p[3],conf});
  }
