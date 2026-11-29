@@ -229,7 +229,7 @@ const img=(src,cls='')=>src?`<img class="${cls}" src="${esc(src)}" alt="" loadin
 function rowDay(m){
  const sc=m.state!=='pre',l=m.state==='in'?' live':'';
  return`<button class="m${starred(m)?' star':''}${hiddenM(m)?' dim':''}" data-id="${esc(m.id)}">${timeCell(m)}
- <div class="teams"><div class="${m.home.win?'w':''}">${img(m.home.logo)}${esc(m.home.name)}${tState(m.home)==='star'?' ★':''}</div><div class="${m.away.win?'w':''}">${img(m.away.logo)}${esc(m.away.name)}${tState(m.away)==='star'?' ★':''}</div>${tvInline(m)}</div>
+ <div class="teams"><div class="${m.home.win?'w':''}">${img(m.home.logo)}${esc(m.home.name)}${tState(m.home)==='star'?' ★':''}</div><div class="${m.away.win?'w':''}">${img(m.away.logo)}${esc(m.away.name)}${tState(m.away)==='star'?' ★':''}</div></div>
  <div class="sc${l}">${sc?`${esc(m.home.score)}<br>${esc(m.away.score)}`:''}</div></button>`;
 }
 function renderDay(){
@@ -273,9 +273,9 @@ let tvj=null;
 fetch('tv.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.p){tvj=j;render()}}).catch(()=>{});
 const ALIAS={munchen:'munich',monaco:'monaco',milano:'milan',napoli:'naples',roma:'rome',lisboa:'lisbon',sevilla:'seville',koln:'cologne',torino:'turin',
  brugge:'bruges',antwerpen:'antwerp',anvers:'antwerp',gand:'gent',ghent:'gent',luik:'liege',praha:'prague',kobenhavn:'copenhagen',bergamo:'atalanta',
- psg:'paris',athenes:'athens',belgie:'belgium',belgique:'belgium'};
+ psg:'paris',spurs:'tottenham',man:'manchester',utd:'united',nottm:'nottingham',wolves:'wolverhampton',bham:'birmingham',mboro:'middlesbrough',boro:'middlesbrough',palace:'palace',athenes:'athens',belgie:'belgium',belgique:'belgium'};
 const GENERIC=new Set('united city real sporting club athletic atletico town county rovers wanderers albion saint olympique racing stade union deportivo fc cf afc sc ac as fk sk kv krc rsc rc cd ud ssc sv vfl vfb tsg the and de la le el del di du der of royal'.split(' '));
-const words=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^\p{L}\p{N} ]/gu,' ').split(/\s+/).filter(Boolean).map(w=>ALIAS[w]||w);
+const words=s=>String(s||'').replace(/['’]/g,'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^\p{L}\p{N} ]/gu,' ').split(/\s+/).filter(Boolean).map(w=>ALIAS[w]||w);
 const NAT={england:['engeland','angleterre','inglaterra','inghilterra','אנגליה'],scotland:['schotland','ecosse','escocia','scozia','schottland','סקוטלנד'],
  wales:['pays de galles','gales','galles','ויילס'],'northern ireland':['noord ierland','irlande du nord','irlanda del norte','nordirland','צפון אירלנד'],
  'republic of ireland':['ireland','ierland','irlande','irlanda','irland','אירלנד']};
@@ -293,10 +293,11 @@ function tvMatch(m){
  if(!tvj)return null;
  const T=Math.floor(m.t.getTime()/60000),res=new Map();
  for(const p of tvj.p){
-  if(p[1]<T-45)continue;if(p[1]>T+20)break;if(p[2]<T+45)continue;
+  if(p[1]<T-150)continue;if(p[1]>T+20)break;if(p[2]<T+45)continue;
   const ch=tvj.channels[p[0]];if(!ch)continue;
   const text=words(p[3]+' '+p[4]).join(' ');const h=hasSide(m.home,text),a=hasSide(m.away,text);
   let conf=h&&a?2:(h||a)?1:0;
+  if(p[1]<T-45&&conf<2)continue; /* long build-up shows (e.g. UK 'Live PL' from 90 min before) only when both teams are named */
   if(!conf&&/[֐-׿]/.test(p[3])&&/\s[-–]\s/.test(p[3]))conf=-1; /* Hebrew listing at kickoff: shown for you to judge */
   if(!conf)continue;
   if(!res.has(ch[0]))res.set(ch[0],[]);res.get(ch[0]).push({ch:ch[1],title:p[3],conf});
