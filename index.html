@@ -179,24 +179,33 @@ function norm(e,lg){
   detail:st.shortDetail||st.detail||'',clock:e.status?.displayClock||'',venue:c.venue?.fullName||'',
   city:[c.venue?.address?.city,c.venue?.address?.country].filter(Boolean).join(', '),bc,link:e.links?.[0]?.href||''}
 }
-async function fetchLeague(lg,from,to){
- const k=`${lg}|${from}|${to}`,hit=cache.get(k);
- const past=to<espnD(addDays(new Date(),-1));
+async function fetchDay(lg,day){
+ const k=`${lg}|${day}`,hit=cache.get(k);
+ const past=day<espnD(addDays(new Date(),-1));
  if(hit&&(past||Date.now()-hit.at<60000))return hit.data;
- const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg}/scoreboard?dates=${from}-${to}&limit=500`);
+ const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg}/scoreboard?dates=${day}`);
  if(!r.ok)throw new Error(r.status);
  const j=await r.json(),data=(j.events||[]).map(e=>norm(e,lg));
  cache.set(k,{at:Date.now(),data});return data;
 }
+async function fetchLeague(lg,days){
+ const res=await Promise.allSettled(days.map(d=>fetchDay(lg,d)));
+ if(res.every(r=>r.status==='rejected'))throw res[0].reason;
+ const seen=new Map();
+ for(const r of res)if(r.status==='fulfilled')for(const m of r.value)seen.set(m.id,m);
+ return[...seen.values()];
+}
+/* ESPN days are US Eastern; a local day D can hold matches from ESPN days D-1 and D */
 function range(){
- if(state.view==='day')return[addDays(state.date,-1),addDays(state.date,1)];
- const m=monday(state.date);return[addDays(m,-1),addDays(m,7)];
+ const a=state.view==='day'?state.date:monday(state.date),n=state.view==='day'?1:7,out=[];
+ for(let i=-1;i<n;i++)out.push(espnD(addDays(a,i)));
+ return out;
 }
 async function load(quiet){
- const seq=++loadSeq,[a,b]=range(),from=espnD(a),to=espnD(b);
+ const seq=++loadSeq,days=range();
  if(!quiet)$('#main').innerHTML='<p class="msg">Loading fixtures…</p>';
  const ids=[...state.sel];
- const res=await Promise.allSettled(ids.map(id=>fetchLeague(id,from,to)));
+ const res=await Promise.allSettled(ids.map(id=>fetchLeague(id,days)));
  if(seq!==loadSeq)return;
  matches=[];errors=[];
  res.forEach((r,i)=>r.status==='fulfilled'?matches.push(...r.value):errors.push(LG[ids[i]]?.n||ids[i]));
@@ -371,7 +380,7 @@ $('#main').addEventListener('touchend',e=>{
  if(Math.abs(dx)>70&&Math.abs(dy)<40)go(dx<0?1:-1);
 },{passive:true});
 /* refresh every minute while today is on screen */
-setInterval(()=>{const[a,b]=range(),n=new Date();if(n>=a&&n<=addDays(b,1)&&!$('#ov').classList.contains('open'))load(true)},60000);
+setInterval(()=>{if(range().includes(espnD(new Date()))&&!$('#ov').classList.contains('open'))load(true)},60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load(true)});
 load();
 }
