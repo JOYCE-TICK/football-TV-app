@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T19:46+00:00",
+"updated": "2026-11-29T19:49+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -9,7 +9,6 @@
 "@LaLiga": "LALIGA EA SPORTS",
 "@Ligue1": "Ligue 1 McDonald’s",
 "@Ligue1UberEats": null,
-"@PlaySports": "Play Sports",
 "@ProLeague": "Proleague",
 "@SkySportsPremierLeague": "Sky Sports Premier League",
 "@UEFA": "UEFA",
@@ -17,6 +16,7 @@
 "@VTMGO": null,
 "@belgianreddevils": null,
 "@bundesliga": "Bundesliga",
+"@playsportsbe": null,
 "@premierleague": "Premier League",
 "@seriea": "Serie A"
 },
@@ -174,11 +174,6 @@
 ]
 },
 "unmatched_sample": {
-"@PlaySports": [
-"Internacional 1x0 The Strongest - Melhores Momentos / Libertadores 201",
-"Danubio 1 x 2 São Paulo - Libertadores 2015 - Jogo Completo 15/04/2015",
-"Huracán 3x1 Cruzeiro Libertadores 2015 - Melhores Momentos"
-],
 "@SkySportsPremierLeague": [
 "Mikel Arteta full post-match interview as Arsenal draw 2-2 with Man Ci",
 "Enzo Maresca FULL reaction to Manchester City's controversial 2-2 draw",
