@@ -1,0 +1,37 @@
+name: Highlights
+
+on:
+  schedule:
+    - cron: '41 */2 * * *'   # every 2 hours (keeps YouTube quota well under 10,000/day)
+  workflow_dispatch:
+  push:
+    paths:
+      - 'epg/highlights.py'
+      - '.github/workflows/highlights.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: highlights
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find official highlights viewable in Belgium
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 epg/highlights.py
+      - name: Commit highlights.json
+        run: |
+          git config user.name "highlights-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add highlights.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Update highlights"
+          git pull --rebase origin main
+          git push

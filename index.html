@@ -92,6 +92,8 @@ h4{font:700 16px "Barlow Condensed",sans-serif;margin:16px 0 6px;color:var(--mut
 .tb.on{background:var(--pitch);border-color:var(--pitch);color:var(--chalk)}
 .chk label{display:flex;align-items:center;gap:10px;flex:1;min-height:44px}.trow img{width:24px;height:24px}
 .tvl{font-size:13px;color:var(--win);font-weight:600;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.q{color:var(--mute);font-size:13px}
+.mw{display:flex;align-items:center;border-top:1px solid var(--line)}.mw:first-child{border-top:0}.mw .m{border-top:0;flex:1}
+.hlb{flex:none;display:grid;place-items:center;width:40px;height:40px;margin-right:10px;border-radius:50%;background:var(--live);color:#fff;text-decoration:none;font-size:15px;padding-left:2px}
 .grp{margin-bottom:14px}.grp .gh{display:flex;justify-content:space-between;align-items:center}
 .grp .gh button{border:0;background:none;color:var(--win);font-weight:600;min-height:40px;padding:0 6px}
 .chk{display:flex;align-items:center;gap:10px;padding:6px 2px;min-height:44px;border-top:1px solid var(--line)}
@@ -161,7 +163,7 @@ const sameDay=(a,b)=>ymd(a)===ymd(b);
 const hm=d=>d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 
 const state={view:store.get('view','day'),date:startOfDay(new Date()),sel:new Set(store.get('sel',DEFAULT)),key:store.get('key',''),
- pin:store.get('pin','Belgium, France, Netherlands, United Kingdom, England'),teams:store.get('teams',{}),showHidden:false};
+ pin:store.get('pin','Belgium, France, Netherlands, United Kingdom, England'),teams:store.get('teams',{}),showHidden:false,ytpkg:store.get('ytpkg','com.vanced.android.youtube')};
 const tk=t=>t.id||t.name;
 const tState=t=>state.teams[tk(t)]?.s||'';
 const starred=m=>tState(m.home)==='star'||tState(m.away)==='star';
@@ -228,9 +230,9 @@ function timeCell(m){
 const img=(src,cls='')=>src?`<img class="${cls}" src="${esc(src)}" alt="" loading="lazy">`:`<span class="crest"></span>`;
 function rowDay(m){
  const sc=m.state!=='pre',l=m.state==='in'?' live':'';
- return`<button class="m${starred(m)?' star':''}${hiddenM(m)?' dim':''}" data-id="${esc(m.id)}">${timeCell(m)}
+ return`<div class="mw"><button class="m${starred(m)?' star':''}${hiddenM(m)?' dim':''}" data-id="${esc(m.id)}">${timeCell(m)}
  <div class="teams"><div class="${m.home.win?'w':''}">${img(m.home.logo)}${esc(m.home.name)}${tState(m.home)==='star'?' ★':''}</div><div class="${m.away.win?'w':''}">${img(m.away.logo)}${esc(m.away.name)}${tState(m.away)==='star'?' ★':''}</div></div>
- <div class="sc${l}">${sc?`${esc(m.home.score)}<br>${esc(m.away.score)}`:''}</div></button>`;
+ <div class="sc${l}">${sc?`${esc(m.home.score)}<br>${esc(m.away.score)}`:''}</div></button>${hlBtn(m)}</div>`;
 }
 function renderDay(){
  const all=matches.filter(m=>sameDay(m.t,state.date)),day=visible(all),nh=all.length-day.length;
@@ -313,6 +315,19 @@ function tvInline(m){
  return`<div class="tvl">${tag}${esc([...new Set(v.map(x=>x.ch))].join(', '))}${v[0].conf<2?' ?':''}</div>`;
 }
 
+/* ---- official highlights (highlights.json, written by the repo's Highlights job; only videos viewable in Belgium) ---- */
+let hlj={};
+fetch('highlights.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.found){hlj=j.found;render()}}).catch(()=>{});
+const hl=m=>m.state==='post'?hlj[m.id]:null;
+/* On Android, open the video directly in the YouTube app set in Settings (default Vanced), falling back to youtube.com */
+function ytHref(url){
+ const id=(url.match(/[?&]v=([\w-]{6,})/)||[])[1];
+ if(!id||!/Android/i.test(navigator.userAgent)||!state.ytpkg)return url;
+ return`intent://www.youtube.com/watch?v=${id}#Intent;scheme=https;package=${state.ytpkg};S.browser_fallback_url=${encodeURIComponent(url)};end`;
+}
+const ytTarget=()=>/Android/i.test(navigator.userAgent)&&state.ytpkg?'':' target="_blank" rel="noopener"';
+const hlBtn=m=>{const h=hl(m);return h?`<a class="hlb" href="${esc(ytHref(h.url))}"${ytTarget()} aria-label="Highlights on YouTube (${esc(h.channel)})">▶</a>`:''};
+
 /* ---- TV by country: season rights table (rights.json) + optional TheSportsDB per-match listings ---- */
 let rightsP=null;
 const rights=()=>rightsP||(rightsP=fetch('rights.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({})));
@@ -353,6 +368,7 @@ async function openMatch(id){
  <div class="big">${sc?`${esc(m.home.score)}–${esc(m.away.score)}`:hm(m.t)}</div>
  <div>${img(m.away.logo)}<div class="n">${esc(m.away.name)}</div></div></div>
  <div class="meta">${esc(m.t.toLocaleDateString([], {weekday:'long',day:'numeric',month:'long'}))} · ${hm(m.t)}${m.detail?' · '+esc(m.detail):''}${m.venue?`<br>${esc(m.venue)}${m.city?', '+esc(m.city):''}`:''}</div>
+ ${hl(m)?`<p style="text-align:center;margin:-6px 0 14px"><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="${esc(ytHref(hl(m).url))}"${ytTarget()}>▶ Highlights · ${esc(hl(m).channel)}</a></p>`:''}
  <div class="tbar">${[m.home,m.away].map((t,i)=>`<div><button class="tb${tState(t)==='star'?' on':''}" data-team="${i}" data-s="star">★ ${tState(t)==='star'?'Highlighted':'Highlight'}</button><button class="tb${tState(t)==='hide'?' on':''}" data-team="${i}" data-s="hide">${tState(t)==='hide'?'Ignored':'Ignore'}</button></div>`).join('')}</div>
  <h4>On TV for this match</h4><div id="epg">${epgHtml(m)}</div>
  <h4>Rights holders this season</h4><div id="rights"><p class="note">Loading…</p></div>
@@ -402,6 +418,8 @@ function openSettings(){
  <label class="fld">Optional: TheSportsDB Premium key (exact channel per match)<input id="sKey" autocomplete="off" value="${esc(state.key)}" placeholder="Paste key"></label>
  <p class="note">Get one at <a href="https://www.thesportsdb.com/pricing" target="_blank" rel="noopener">thesportsdb.com/pricing</a>. It is stored only in this browser.</p>
  <label class="fld">Countries to list first in TV listings<input id="sPin" value="${esc(state.pin)}"></label>
+ <label class="fld">YouTube app for highlights (Android app ID)<input id="sYt" value="${esc(state.ytpkg)}" placeholder="com.vanced.android.youtube"></label>
+ <p class="note">Vanced: com.vanced.android.youtube · ReVanced: app.revanced.android.youtube · official app: com.google.android.youtube. Leave empty to open in the browser.</p>
  <button class="btn" id="sSave">Save</button>`);
 }
 
@@ -432,7 +450,7 @@ document.addEventListener('click',e=>{
  if('close' in t.dataset)return closeSheet();
  if('settings' in t.dataset){e.preventDefault();return openSettings()}
  if(t.id==='openL'){e.preventDefault();return openLeagues()}
- if(t.id==='sSave'){state.key=$('#sKey').value.trim();state.pin=$('#sPin').value;store.set('key',state.key);store.set('pin',state.pin);tvCache.clear();return closeSheet()}
+ if(t.id==='sSave'){state.key=$('#sKey').value.trim();state.pin=$('#sPin').value;state.ytpkg=$('#sYt').value.trim();store.set('ytpkg',state.ytpkg);store.set('key',state.key);store.set('pin',state.pin);render();tvCache.clear();return closeSheet()}
  const g=t.dataset.all||t.dataset.none,on=!!t.dataset.all;
  LEAGUES.filter(l=>l.g===g).forEach(l=>on?state.sel.add(l.id):state.sel.delete(l.id));
  $('#sheet').querySelectorAll('input[type=checkbox]').forEach(c=>c.checked=state.sel.has(c.value));
