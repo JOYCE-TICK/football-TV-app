@@ -30,10 +30,11 @@ h1{font:700 26px/1 "Barlow Condensed",sans-serif;margin:0;letter-spacing:.01em;f
 .seg button{border:0;background:none;color:var(--chalk);padding:8px 14px;border-radius:8px;min-height:40px;font-weight:600}
 .seg button[aria-pressed=true]{background:var(--chalk);color:var(--pitch)}
 .ib{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:var(--chalk);border-radius:10px;min-height:44px;min-width:44px;padding:0 12px;font-weight:600}
-.nav{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
-.nav .when{flex:1;text-align:left;font:700 22px/1.1 "Barlow Condensed",sans-serif;border:0;background:none;color:var(--chalk);padding:0;min-height:44px;min-width:9em}
-.arrows{display:flex;gap:4px}.arrows .ib{padding:0 10px;font-size:15px;white-space:nowrap}
-@media(max-width:600px){.arrows{width:100%}.arrows .ib{flex:1;padding:0 4px}}
+.nav{margin-top:10px}
+.arrows{display:flex;align-items:center;gap:4px;max-width:640px;margin:0 auto}
+.arrows .ib{padding:0 10px;font-size:15px;white-space:nowrap;flex:none}
+.nav .when{flex:1;text-align:center;font:700 21px/1.1 "Barlow Condensed",sans-serif;border:0;background:none;color:var(--chalk);padding:0 4px;min-height:44px;white-space:nowrap}
+@media(max-width:600px){.arrows .ib{padding:0 6px;font-size:13px;min-width:0}.nav .when{font-size:17px}.nav .when small{font-size:11px}}
 .nav .when small{display:block;font:500 13px Barlow,sans-serif;opacity:.75}
 .nav input[type=date]{position:absolute;opacity:0;pointer-events:none;width:1px}
 main{padding:14px max(4vw,12px) 80px;max-width:1240px;margin:0 auto}
@@ -110,10 +111,11 @@ h4{font:700 16px "Barlow Condensed",sans-serif;margin:16px 0 6px;color:var(--mut
   <button class="ib" id="bSet" aria-label="Settings">⚙</button>
  </div>
  <div class="nav">
-  <button class="when" id="when"><span id="whenT"></span><small id="whenS"></small></button>
   <input type="date" id="pick" aria-label="Jump to date">
   <div class="arrows" role="group" aria-label="Change date">
-   <button class="ib" id="pW">« Week</button><button class="ib" id="pD">‹ Day</button><button class="ib" id="nD">Day ›</button><button class="ib" id="nW">Week »</button>
+   <button class="ib" id="pW">« Week</button><button class="ib" id="pD">‹ Day</button>
+   <button class="when" id="when"><span id="whenT"></span><small id="whenS"></small></button>
+   <button class="ib" id="nD">Day ›</button><button class="ib" id="nW">Week »</button>
   </div>
  </div>
 </header>
@@ -252,7 +254,7 @@ function header(){
   $('#whenT').textContent=`${m.toLocaleDateString([], {day:'numeric',month:'short'})} – ${e.toLocaleDateString([], {day:'numeric',month:'short'})}`;
   $('#whenS').textContent=sameDay(monday(today),m)?'This week':'Tap for this week';
  }else{
-  $('#whenT').textContent=d.toLocaleDateString([], {weekday:'short',day:'numeric',month:'short'});
+  $('#whenT').textContent=d.toLocaleDateString([], {weekday:'short',day:'numeric',month:'short'}).replace(',','');
   $('#whenS').textContent=diff===0?'Today':diff===1?'Tomorrow':diff===-1?'Yesterday':'Tap for today';
  }
  $('#pD').hidden=wk;$('#nD').hidden=wk;
