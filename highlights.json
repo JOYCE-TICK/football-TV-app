@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T19:49+00:00",
+"updated": "2026-11-29T19:53+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -122,7 +122,13 @@
 "channel": "Serie A"
 }
 },
-"tried": {},
+"tried": {
+"bel.1:401878927": 1,
+"eng.1:401878753": 1,
+"fra.1:401876386": 1,
+"ned.1:401875532": 1,
+"bel.1:401878928": 1
+},
 "blocked_in_BE": {
 "eng.1:401879229": [
 "Sky Sports Premier League: Frimpong own goal gives Toffees derby point! | Everton 1-1 L"
@@ -173,6 +179,7 @@
 "ESPN NL: CALVIN TWIGT met een FRAAIE GOAL & VERMAKELIJKE SLOTFASE 🍿 |"
 ]
 },
+"errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
 "Mikel Arteta full post-match interview as Arsenal draw 2-2 with Man Ci",
