@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T02:12+00:00",
+"updated": "2026-11-30T12:18+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -154,12 +154,12 @@
 },
 "tried": {
 "bel.1:401878927": 2,
-"fra.1:401876386": 1,
-"ned.1:401875532": 1,
+"fra.1:401876386": 2,
+"ned.1:401875532": 2,
 "bel.1:401878928": 1,
-"fra.1:401876389": 1,
-"ned.1:401875533": 1,
-"bel.1:401878925": 1
+"fra.1:401876389": 2,
+"ned.1:401875533": 2,
+"bel.1:401878925": 2
 },
 "blocked_in_BE": {
 "eng.1:401879229": [
@@ -211,24 +211,24 @@
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"Erling Haaland finds his favourite camera op again! 😅🎥",
 "Title race drama, Man Utd laps of honour and Man City issue statement ",
 "Who is to blame for Manchester United's poor season so far? | Keane an",
 "\"Arsenal will win the league at a canter\" 🏆 | Carra, Keane and Wright ",
 "Mikel Arteta's honest verdict after Arsenal drop points to rivals Man ",
 "Enzo Maresca FULL reaction to Manchester City's controversial 2-2 draw",
 "Roy Keane, Ian Wright & Micah Richards ANALYSE Arsenal 2-2 Man City",
-"Jurrien Timber FULL post-match interview after Arsenal 2-2 Man City",
-"LATE CONTROVERSY in incident-packed affair! 😡 | Arsenal 2-2 Man City |"
+"Jurrien Timber FULL post-match interview after Arsenal 2-2 Man City"
 ],
 "@premierleague": [
+"Bournemouth Goalmouth Scramble CHAOS! 🤪",
 "Gvardiol Makes It Look So Easy ✨",
 "EVERY Goal In Matchweek 12 | 2026/27 Premier League Highlights",
 "James Maddison Direct From A Corner! 😲 🎯",
-"From Defence To Attack... In Seconds! ⏰",
+"Brentford's Counter Took HOW MANY Seconds? ⏰",
 "This Fan Tried To Help Ipswich Defend! 😅🤝",
 "Brentford STUN Man Utd At Old Trafford 😱",
-"How Creative Is Wirtz? 🎨",
-"Yakubu Was TOO Strong 💪"
+"How Creative Is Wirtz? 🎨"
 ]
 }
 }
