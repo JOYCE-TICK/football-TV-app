@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T19:53+00:00",
+"updated": "2026-11-30T02:12+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -120,14 +120,46 @@
 "url": "https://www.youtube.com/watch?v=XcHrMAeOiTo",
 "title": "Another Haul for the Giallorossi! | ROMA-MONZA | HIGHLIGHTS | Serie A 2026/27",
 "channel": "Serie A"
+},
+"eng.1:401878753": {
+"url": "https://www.youtube.com/watch?v=qbEaLET6VSA",
+"title": "Arsenal en Man. City houden elkaar in evenwicht – Samenvatting: Arsenal - Man. City",
+"channel": "Play Sports"
+},
+"esp.1:401882788": {
+"url": "https://www.youtube.com/watch?v=rr2jU3wKMsA",
+"title": "REAL SOCIEDAD 2 - 4 SEVILLA FC | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ger.1:401884727": {
+"url": "https://www.youtube.com/watch?v=o3RiaLXHCbs",
+"title": "Game Turned Upside Down! | BORUSSIA DORTMUND - BAYER 04 LEVERKUSEN | Highlights | MD 11 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ger.1:401884721": {
+"url": "https://www.youtube.com/watch?v=kPYmdPIVjc8",
+"title": "FIVE GOALS, HAT-TRICK AND A BRACE! | 1. FC KÖLN - SV ELVERSBERG | Highlights | MD 11 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ger.1:401884723": {
+"url": "https://www.youtube.com/watch?v=gOwCDEkdALo",
+"title": "Comeback In Stoppage Time! | MAINZ 05 - UNION BERLIN | Highlights | Matchday 11 – Bundesliga 2026/27",
+"channel": "Bundesliga"
+},
+"ita.1:401874994": {
+"url": "https://www.youtube.com/watch?v=2anjAgq_ajE",
+"title": "Paz and Douvikas Sink Juve | COMO-JUVENTUS | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
 }
 },
 "tried": {
-"bel.1:401878927": 1,
-"eng.1:401878753": 1,
+"bel.1:401878927": 2,
 "fra.1:401876386": 1,
 "ned.1:401875532": 1,
-"bel.1:401878928": 1
+"bel.1:401878928": 1,
+"fra.1:401876389": 1,
+"ned.1:401875533": 1,
+"bel.1:401878925": 1
 },
 "blocked_in_BE": {
 "eng.1:401879229": [
@@ -144,9 +176,6 @@
 ],
 "eng.1:401879224": [
 "Sky Sports Premier League: Maddison scores direct from corner! 🎯 | Sunderland 0-2 Spurs"
-],
-"eng.1:401878753": [
-"Sky Sports Premier League: LATE CONTROVERSY in incident-packed affair! 😡 | Arsenal 2-2 "
 ],
 "eng.1:401879227": [
 "Sky Sports Premier League: Longstaff brace as Leeds climb to sixth! 🆙 | Leeds 3-0 Coven"
@@ -182,24 +211,24 @@
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
-"Mikel Arteta full post-match interview as Arsenal draw 2-2 with Man Ci",
+"Title race drama, Man Utd laps of honour and Man City issue statement ",
+"Who is to blame for Manchester United's poor season so far? | Keane an",
+"\"Arsenal will win the league at a canter\" 🏆 | Carra, Keane and Wright ",
+"Mikel Arteta's honest verdict after Arsenal drop points to rivals Man ",
 "Enzo Maresca FULL reaction to Manchester City's controversial 2-2 draw",
 "Roy Keane, Ian Wright & Micah Richards ANALYSE Arsenal 2-2 Man City",
 "Jurrien Timber FULL post-match interview after Arsenal 2-2 Man City",
-"LATE CONTROVERSY in incident-packed affair! 😡 | Arsenal 2-2 Man City |",
-"Elliot Anderson reflects on Man City's late penalty shout and draw aga",
-"Full-time scenes & immediate reaction after Man City denied late penal",
-"'Home of the champions' 🔴"
+"LATE CONTROVERSY in incident-packed affair! 😡 | Arsenal 2-2 Man City |"
 ],
 "@premierleague": [
+"Gvardiol Makes It Look So Easy ✨",
+"EVERY Goal In Matchweek 12 | 2026/27 Premier League Highlights",
+"James Maddison Direct From A Corner! 😲 🎯",
 "From Defence To Attack... In Seconds! ⏰",
 "This Fan Tried To Help Ipswich Defend! 😅🤝",
 "Brentford STUN Man Utd At Old Trafford 😱",
 "How Creative Is Wirtz? 🎨",
-"Yakubu Was TOO Strong 💪",
-"Igor Jesus Scores An Amazing Volley 😱",
-"Incredible Passes That Set Up An Assist",
-"FPL Deadline Countdown | Last-Minute Advice | GW12"
+"Yakubu Was TOO Strong 💪"
 ]
 }
 }
