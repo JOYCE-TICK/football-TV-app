@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T12:18+00:00",
+"updated": "2026-12-01T03:10+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -150,16 +150,39 @@
 "url": "https://www.youtube.com/watch?v=2anjAgq_ajE",
 "title": "Paz and Douvikas Sink Juve | COMO-JUVENTUS | HIGHLIGHTS | Serie A 2026/27",
 "channel": "Serie A"
+},
+"esp.1:401882792": {
+"url": "https://www.youtube.com/watch?v=r7LqscBwV0Y",
+"title": "RCD ESPANYOL 0 - 0 GETAFE CF | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ita.1:401875095": {
+"url": "https://www.youtube.com/watch?v=sK6hDsrDAyY",
+"title": "Crazy Start at the Via del Mare | LECCE-ATALANTA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401875019": {
+"url": "https://www.youtube.com/watch?v=qu1Am4dtc5k",
+"title": "Early Winner in Sardinia | CAGLIARI-MILAN | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"bel.1:401878928": {
+"url": "https://www.youtube.com/watch?v=EPPyjmVPOws",
+"title": "Samenvatting | Antwerp - RSC Anderlecht - 2026-2027",
+"channel": "Pro League"
 }
 },
 "tried": {
 "bel.1:401878927": 2,
 "fra.1:401876386": 2,
 "ned.1:401875532": 2,
-"bel.1:401878928": 1,
 "fra.1:401876389": 2,
 "ned.1:401875533": 2,
-"bel.1:401878925": 2
+"bel.1:401878925": 2,
+"eng.1:401879231": 1,
+"eng.1:401879230": 1,
+"eng.1:401879228": 1,
+"eng.1:401879224": 1
 },
 "blocked_in_BE": {
 "eng.1:401879229": [
@@ -211,24 +234,24 @@
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"Are Man Utd in a relegation fight? | Mauricio Pochettino addresses con",
+"\"It's a real shocker!\" 😬 | Carragher and Neville debate Man City being",
+"Were Man City denied 'obvious' penalty for Viktor Gyökeres handball? |",
+"\"VAR is TAKING OVER football!\" 😳 | FULL post-match analysis from Arsen",
 "Erling Haaland finds his favourite camera op again! 😅🎥",
 "Title race drama, Man Utd laps of honour and Man City issue statement ",
 "Who is to blame for Manchester United's poor season so far? | Keane an",
-"\"Arsenal will win the league at a canter\" 🏆 | Carra, Keane and Wright ",
-"Mikel Arteta's honest verdict after Arsenal drop points to rivals Man ",
-"Enzo Maresca FULL reaction to Manchester City's controversial 2-2 draw",
-"Roy Keane, Ian Wright & Micah Richards ANALYSE Arsenal 2-2 Man City",
-"Jurrien Timber FULL post-match interview after Arsenal 2-2 Man City"
+"\"Arsenal will win the league at a canter\" 🏆 | Carra, Keane and Wright "
 ],
 "@premierleague": [
+"Ayyoub Bouaddi Is Magic! 🪄",
+"Targeting Liverpool assets over festive fixtures | FPL Podcast 2026/27",
+"FPL Deadline Countdown | Last-Minute Advice | GW13",
+"Jeremy Jacquet Said Not Today ⛔️",
 "Bournemouth Goalmouth Scramble CHAOS! 🤪",
 "Gvardiol Makes It Look So Easy ✨",
 "EVERY Goal In Matchweek 12 | 2026/27 Premier League Highlights",
-"James Maddison Direct From A Corner! 😲 🎯",
-"Brentford's Counter Took HOW MANY Seconds? ⏰",
-"This Fan Tried To Help Ipswich Defend! 😅🤝",
-"Brentford STUN Man Utd At Old Trafford 😱",
-"How Creative Is Wirtz? 🎨"
+"James Maddison Direct From A Corner! 😲 🎯"
 ]
 }
 }
