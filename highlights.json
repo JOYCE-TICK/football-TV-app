@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T23:10+00:00",
+"updated": "2026-12-02T22:02+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -175,6 +175,11 @@
 "url": "https://www.youtube.com/watch?v=M8W1WFc9Uwk",
 "title": "Tottenham profiteert van rode kaart Meunier - Samenvatting: Sunderland - Tottenham",
 "channel": "Play Sports"
+},
+"esp.1:401882698": {
+"url": "https://www.youtube.com/watch?v=11YDVphjAog",
+"title": "REAL SOCIEDAD 0 - 4 REAL MADRID | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
 }
 },
 "tried": {
@@ -187,9 +192,16 @@
 "eng.1:401879231": 2,
 "eng.1:401879230": 2,
 "eng.1:401879228": 2,
-"eng.1:401879221": 1
+"eng.1:401879221": 2,
+"eng.1:401879222": 1,
+"eng.1:401879220": 1,
+"eng.1:401879219": 1,
+"eng.1:401879218": 1
 },
 "blocked_in_BE": {
+"eng.1:401879222": [
+"Sky Sports Premier League: Blues score LATE goals in comeback win! 🤯 | Chelsea 2-1 Crys"
+],
 "eng.1:401879221": [
 "Sky Sports Premier League: Thomas-Asante bags brace in Sky Blues win! 💥 | Coventry 2-0 "
 ],
@@ -200,7 +212,7 @@
 "Sky Sports Premier League: Newcastle end Brighton's unbeaten home run! 🔥 | Brighton 0-1"
 ],
 "eng.1:401879230": [
-"Sky Sports Premier League: Eagles lose FIFTH PL match in a row! | Crystal Palace 2-3 Hu"
+"Sky Sports Premier League: Tigers win back-to-back matches! | Crystal Palace 2-3 Hull C"
 ],
 "eng.1:401879228": [
 "Sky Sports Premier League: Kluivert winner AND red card! 🟥 | Fulham 1-2 Bournemouth | P"
@@ -213,9 +225,6 @@
 ],
 "eng.1:401878752": [
 "Sky Sports Premier League: Ipswich come from behind twice to earn point! | Ipswich 2-2 "
-],
-"eng.1:401879225": [
-"Sky Sports Premier League: Gibbs-White at the double in big Forest win 🔴 | N. Forest 3-"
 ],
 "ned.1:401875538": [
 "ESPN NL: NORDIN AMRABAT met een HEERLIJKE RUSH vanaf de MIDDENLIJN 💨 "
@@ -231,32 +240,29 @@
 ],
 "ned.1:401875531": [
 "ESPN NL: 🧤 Matej Kovar in BLOEDVORM & Sam Lammers MAAKT PSV-RENTREE 🔙"
-],
-"ned.1:401875536": [
-"ESPN NL: CALVIN TWIGT met een FRAAIE GOAL & VERMAKELIJKE SLOTFASE 🍿 |"
 ]
 },
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
-"\"I want to build from here\" 👏 | Brandon Thomas-Asante on scoring his f",
-"Thomas-Asante bags brace in Sky Blues win! 💥 | Coventry 2-0 Ipswich | ",
-"The January transfers who can SAVE Man Utd's season! 💰 | The Football ",
-"Are Man Utd in a relegation fight? | Mauricio Pochettino addresses con",
-"\"It's a real shocker!\" 😬 | Carragher and Neville debate Man City being",
-"Were Man City denied 'obvious' penalty for Viktor Gyökeres handball? |",
-"\"VAR is TAKING OVER football!\" 😳 | FULL post-match analysis from Arsen",
-"Erling Haaland finds his favourite camera op again! 😅🎥"
+"Blues score LATE goals in comeback win! 🤯 | Chelsea 2-1 Crystal Palace",
+"Haaland & Fernandez end City's winless run! | Man City 2-0 Leeds | Pre",
+"Gary Neville reacts to Jason Wilcox leaving Man Utd, Pochettino's tact",
+"How Iraola's Liverpool tactics have unlocked Florian Wirtz! | The Foot",
+"\"My obsession is the team\" | Xabi Alonso reveals how Chelsea will boun",
+"Ezri Konsa on chaotic draw vs Man City, his move to Arsenal, Mikel Art",
+"Brandon spoke about his drive to improve after scoring his first PL go",
+"Brandon Thomas-Asante's wholesome reaction to scoring first Premier Le"
 ],
 "@premierleague": [
+"Elliot Anderson Was One Step Ahead 🔥",
+"Eberechi Eze Haunts Spurs Again! | Tottenham Hotspur v Arsenal 2025/26",
+"Fluid Football From Manchester United! 😮‍💨",
+"Twinkle Toes From Iliman Ndiaye ✨",
+"Newcastle United v Sunderland: A Rivalry Beyond Football",
+"When You Dance Past The Defender 🕺",
 "THIS Florian Wirtz Chest Control! 🫨",
-"Sol Campbell Reacts To Messages From Premier League Legends | Hall of ",
-"David Raya Makes Arsenal Fan's Day! 🧤🥹",
-"FPL Deadline Countdown | Last-Minute Advice | GW13",
-"Just Rayan Cherki Being Rayan Cherki 😂",
-"EVERY Direct Corner Goal in Premier League History!",
-"Ayyoub Bouaddi Is Magic! 🪄",
-"Targeting Liverpool assets over festive fixtures | FPL Podcast 2026/27"
+"Sol Campbell Reacts To Messages From Premier League Legends | Hall of "
 ]
 }
 }
