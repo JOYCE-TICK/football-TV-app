@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T21:48+00:00",
+"updated": "2026-12-04T11:16+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -195,6 +195,11 @@
 "url": "https://www.youtube.com/watch?v=PdN0apYhzys",
 "title": "FC BARCELONA 2 - 1 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS",
 "channel": "LALIGA EA SPORTS"
+},
+"eng.1:401879219": {
+"url": "https://www.youtube.com/watch?v=5cQLmdrMwho",
+"title": "Bradley Barcola redt de Reds - Samenvatting: Liverpool - Sunderland",
+"channel": "Play Sports"
 }
 },
 "tried": {
@@ -209,21 +214,21 @@
 "eng.1:401879228": 2,
 "eng.1:401879221": 2,
 "eng.1:401879222": 2,
-"eng.1:401879220": 1,
-"eng.1:401879219": 1,
+"eng.1:401879220": 2,
 "eng.1:401879218": 1,
-"eng.1:401879223": 1,
-"eng.1:401878751": 1
+"eng.1:401879223": 2,
+"eng.1:401878751": 2,
+"eng.1:401878749": 1
 },
 "blocked_in_BE": {
+"eng.1:401878749": [
+"Sky Sports Premier League: Bergvall leveller after controversial disallowed goal | Spur"
+],
 "eng.1:401879222": [
 "Sky Sports Premier League: Blues score LATE goals in comeback win! 🤯 | Chelsea 2-1 Crys"
 ],
 "eng.1:401879220": [
 "Sky Sports Premier League: McBurnie earns Hull hard-fought point! 💪 | Hull 1-1 Nottingh"
-],
-"eng.1:401879219": [
-"Sky Sports Premier League: Barcola scores 95th-minute WINNER for Reds! 💥 | Liverpool 2-"
 ],
 "eng.1:401879218": [
 "Sky Sports Premier League: Haaland & Fernandez end City's winless run! | Man City 2-0 L"
@@ -236,50 +241,29 @@
 ],
 "eng.1:401879221": [
 "Sky Sports Premier League: Thomas-Asante bags brace in Sky Blues win! 💥 | Coventry 2-0 "
-],
-"eng.1:401879229": [
-"Sky Sports Premier League: Frimpong own goal gives Toffees derby point! | Everton 1-1 L"
-],
-"eng.1:401879231": [
-"Sky Sports Premier League: Newcastle end Brighton's unbeaten home run! 🔥 | Brighton 0-1"
-],
-"eng.1:401879230": [
-"Sky Sports Premier League: Tigers win back-to-back matches! | Crystal Palace 2-3 Hull C"
-],
-"eng.1:401879228": [
-"Sky Sports Premier League: Kluivert winner AND red card! 🟥 | Fulham 1-2 Bournemouth | P"
-],
-"ned.1:401875538": [
-"ESPN NL: NORDIN AMRABAT met een HEERLIJKE RUSH vanaf de MIDDENLIJN 💨 "
-],
-"ned.1:401875535": [
-"ESPN NL: VROEGE GOALS, GEMISTE PENALTY & CRUCIALE FOUT in DE KLASSIEK"
-],
-"ned.1:401875534": [
-"ESPN NL: 😱 FORTUNA GEEFT WEDSTRIJD IN 1️⃣ MINUUT UIT HANDEN 👋 | Samen"
 ]
 },
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"Bergvall leveller after controversial disallowed goal | Spurs 1-1 Fulh",
 "GUESS THE FOOTBALLER with Hull City's Regan Slater & Ryan Giles | Pick",
 "Mauricio Pochettino says that always conceding first makes games hard ",
 "\"It's a desperate situation\" | Gary Neville reacts to a third straight",
 "Jamie Carragher & Micah Richards damning assessment of Man Utd after N",
 "Mauricio Pochettino on Man Utd's defensive issues, Jason Wilcox's depa",
 "These two 😂🎥",
-"Barnes brace condemns Man Utd to another defeat | Newcastle 2-1 Man Ut",
-"Madjo scores backheel winner! 😮 | Aston Villa 2-1 Everton | Premier Le"
+"Barnes brace condemns Man Utd to another defeat | Newcastle 2-1 Man Ut"
 ],
 "@premierleague": [
+"Cesc Fàbregas Reacts To His Best Premier League Moments! | Hall of Fam",
+"FPL Deadline Countdown | Last-Minute Advice | GW14",
+"EVERY Goal from Matchweek 13 | 2026/27 Premier League Highlights",
 "Why you need to use your chips now! | FPL 2026/27",
 "Erling Haaland UNLEASHED 🏎️💨",
 "Pure ART from Man City 🤌",
 "Why Nobody Can Stop England’s Most Dangerous Player",
-"Bradley's Barcola's FIRST Premier League goal 🤩",
-"You Won't Believe This Chelsea Comeback 🤯",
-"Elliot Anderson Was One Step Ahead 🔥",
-"Eberechi Eze Haunts Spurs Again! | Tottenham Hotspur v Arsenal 2025/26"
+"Bradley's Barcola's FIRST Premier League goal 🤩"
 ]
 }
 }
