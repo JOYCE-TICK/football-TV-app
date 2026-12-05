@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T21:11+00:00",
+"updated": "2026-12-05T03:49+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -205,6 +205,21 @@
 "url": "https://www.youtube.com/watch?v=cnpYrH_mhjE",
 "title": "Een makkelijke avond voor Haaland en co - Samenvatting: Man. City - Leeds",
 "channel": "Play Sports"
+},
+"esp.1:401882786": {
+"url": "https://www.youtube.com/watch?v=DDOks7bVRQ4",
+"title": "DEPORTIVO ALAVÉS 2 - 2 RCD ESPANYOL | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ger.1:401884718": {
+"url": "https://www.youtube.com/watch?v=rW5-5y7SI6w",
+"title": "Goalie Saves The Day! | FC BAYERN - SC PADERBORN | Highlights | Matchday 12 – Bundesliga 2026/27",
+"channel": "Bundesliga"
+},
+"ita.1:401874984": {
+"url": "https://www.youtube.com/watch?v=6VWihE-oauc",
+"title": "Pobega Shocks Roma | BOLOGNA-ROMA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
 }
 },
 "tried": {
@@ -223,7 +238,8 @@
 "eng.1:401879223": 2,
 "eng.1:401878751": 2,
 "eng.1:401878749": 2,
-"ned.1:401875522": 1
+"ned.1:401875522": 2,
+"fra.1:401876378": 1
 },
 "blocked_in_BE": {
 "eng.1:401878749": [
@@ -243,6 +259,9 @@
 ],
 "eng.1:401879221": [
 "Sky Sports Premier League: Thomas-Asante bags brace in Sky Blues win! 💥 | Coventry 2-0 "
+],
+"ned.1:401875522": [
+"ESPN NL: ⚽️ UITGEREKEND RUI MENDES scoort tegen OUDE WERKGEVER 👀 | Sa"
 ]
 },
 "errors": [],
