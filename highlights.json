@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T13:44+00:00",
+"updated": "2026-12-05T22:00+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -220,6 +220,36 @@
 "url": "https://www.youtube.com/watch?v=6VWihE-oauc",
 "title": "Pobega Shocks Roma | BOLOGNA-ROMA | HIGHLIGHTS | Serie A 2026/27",
 "channel": "Serie A"
+},
+"esp.1:401882780": {
+"url": "https://www.youtube.com/watch?v=Mih4pstpJcw",
+"title": "R. RACING CLUB 1 - 2 RC DEPORTIVO | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882779": {
+"url": "https://www.youtube.com/watch?v=nVIz5gIplm0",
+"title": "RAYO VALLECANO 2 - 1 LEVANTE UD | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882777": {
+"url": "https://www.youtube.com/watch?v=WeOwVQOG8Os",
+"title": "VILLARREAL CF 3 - 1 REAL SOCIEDAD | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ger.1:401884714": {
+"url": "https://www.youtube.com/watch?v=YZradnSYexs",
+"title": "Comeback! Another WIN! | EINTRACHT FRANKFURT - WERDER BREMEN | Highlights | Matchday 12 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ita.1:401874975": {
+"url": "https://www.youtube.com/watch?v=XgGqDoamSvw",
+"title": "Como Stunned By Underdogs | MONZA-COMO | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401875023": {
+"url": "https://www.youtube.com/watch?v=GaV9B0TDtwc",
+"title": "Another Crazy Inter Comeback! | FROSINONE-INTER | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
 }
 },
 "tried": {
@@ -239,9 +269,32 @@
 "eng.1:401878751": 2,
 "eng.1:401878749": 2,
 "ned.1:401875522": 2,
-"fra.1:401876378": 2
+"fra.1:401876378": 2,
+"eng.1:401879214": 1,
+"ned.1:401875526": 1,
+"fra.1:401876382": 1,
+"fra.1:401876385": 1,
+"fra.1:401876381": 1
 },
 "blocked_in_BE": {
+"eng.1:401879213": [
+"Sky Sports Premier League: Blues push aside 10-player Liverpool! 🔵 | Chelsea 3-0 Liverp"
+],
+"eng.1:401879216": [
+"Sky Sports Premier League: Tigers end Cherries' 12-match unbeaten run! | Bournemouth 0-"
+],
+"eng.1:401879215": [
+"Sky Sports Premier League: Mbaye seals STUNNING comeback point! | Aston Villa 3-3 Cryst"
+],
+"eng.1:401879211": [
+"Sky Sports Premier League: Calvert-Lewin scores dramatic added-time winner! | Leeds 2-1"
+],
+"eng.1:401879210": [
+"Sky Sports Premier League: Man Utd win FIRST PL match since August | Manchester United "
+],
+"eng.1:401878747": [
+"Sky Sports Premier League: Seagulls go four PL games without goal! | Nottingham Forest "
+],
 "eng.1:401878749": [
 "Sky Sports Premier League: Bergvall leveller after controversial disallowed goal | Spur"
 ],
@@ -267,14 +320,14 @@
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
-"Protesters outside Man Utd's Carrington training ground in an attempt ",
-"Mikel Arteta looks ahead to a HUGE North London Derby 🔥",
-"How many current Arsenal players would get into Spurs' all-time XI? ⚪️",
-"HIT ✅ OR MISS ❌: Assessing The BIGGEST Man Utd January Transfer Rumour",
-"Declan Rice fired up for North London Derby 👀",
-"Morgan Gibbs-White answers the internet’s most asked questions... | Fa",
-"Recreating ICONIC goals by Premier League Barclaysmen! ft. Okocha, Gil",
-"Dejan Kulusevski's emotional reaction after 526 days out through injur"
+"Jamie Redknapp reflects on Man Utd's 'monumental' 3-1 win vs Coventry ",
+"Mauricio Pochettino reflects on his conversation with Man Utd fans",
+"Seagulls go four PL games without goal! | Nottingham Forest 0-0 Bright",
+"Man Utd win FIRST PL match since August | Manchester United 3-1 Covent",
+"Full-time scenes & reaction as Man Utd win first Premier League game s",
+"Jamie Redknapp analyses ELECTRIC Man Utd start vs Coventry after fan p",
+"Tigers end Cherries' 12-match unbeaten run! | Bournemouth 0-2 Hull | P",
+"Mbaye seals STUNNING comeback point! | Aston Villa 3-3 Crystal Palace "
 ],
 "@premierleague": [
 "Estaevo Comes In Clutch 💪",
