@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T13:56+00:00",
+"updated": "2026-12-06T22:03+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -260,6 +260,41 @@
 "url": "https://www.youtube.com/watch?v=h3hgH7RGK20",
 "title": "Napoli Stunned At Home! | NAPOLI-LECCE | HIGHLIGHTS | Serie A 2026/27",
 "channel": "Serie A"
+},
+"esp.1:401882781": {
+"url": "https://www.youtube.com/watch?v=tcI4UI7dmR8",
+"title": "CA OSASUNA 2 - 0 ELCHE CF | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882782": {
+"url": "https://www.youtube.com/watch?v=46oGugXahrY",
+"title": "GETAFE CF 0 - 3 VALENCIA CF | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ger.1:401884711": {
+"url": "https://www.youtube.com/watch?v=_jrb7N98y_M",
+"title": "Guirassy Goal Wins The REVIERDERBY! | SCHALKE 04 - BORUSSIA DORTMUND | Highlights | Bundesliga",
+"channel": "Bundesliga"
+},
+"ger.1:401884710": {
+"url": "https://www.youtube.com/watch?v=6uzznwsFAYw",
+"title": "Absolute MADNESS! | SV ELVERSBERG - VFB STUTTGART | Highlights | Matchday 12 – Bundesliga 2026/27",
+"channel": "Bundesliga"
+},
+"ita.1:401875017": {
+"url": "https://www.youtube.com/watch?v=RAaNvVeRAl0",
+"title": "Pellegri The Last-Minute Hero! | GENOA-TORINO | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401875029": {
+"url": "https://www.youtube.com/watch?v=2FHvtfojbZw",
+"title": "Four-Goal Thriller At The Olimpico! | LAZIO-ATALANTA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401875006": {
+"url": "https://www.youtube.com/watch?v=pWBcuGe6e0E",
+"title": "Woltemade Scores Again In Juve Goal-Fest | JUVENTUS-UDINESE | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
 }
 },
 "tried": {
@@ -285,13 +320,26 @@
 "fra.1:401876382": 2,
 "fra.1:401876385": 2,
 "fra.1:401876381": 2,
-"ita.1:401875017": 1,
 "ned.1:401875524": 1,
 "fra.1:401876379": 1,
 "ned.1:401875527": 1,
-"ned.1:401875523": 1
+"ned.1:401875523": 1,
+"esp.1:401882784": 1,
+"fra.1:401876383": 1,
+"ita.1:401874995": 1,
+"eng.1:401879209": 1,
+"fra.1:401876380": 1
 },
 "blocked_in_BE": {
+"eng.1:401879212": [
+"Sky Sports Premier League: Late Tete header earns Fulham point! 💪 | Everton 2-2 Fulham "
+],
+"eng.1:401878748": [
+"Sky Sports Premier League: Hume wins HEATED derby as Dedic sees red! 🔥 | Newcastle 0-1 "
+],
+"eng.1:401879209": [
+"Sky Sports Premier League: Gabriel header cancels out Kudus super strike | Spurs 1-1 Ar"
+],
 "eng.1:401879213": [
 "Sky Sports Premier League: Blues push aside 10-player Liverpool! | Chelsea 3-0 Liverpoo"
 ],
@@ -328,6 +376,15 @@
 "eng.1:401878751": [
 "Sky Sports Premier League: Madjo scores backheel winner! 😮 | Aston Villa 2-1 Everton | "
 ],
+"ned.1:401875524": [
+"ESPN NL: Henk DE JONG in UITVAK na STAKING, DERBY LAAT beslist 🥵⏱️ | "
+],
+"ned.1:401875528": [
+"ESPN NL: ⚡️TOLU AROKODARE is NIET TE STOPPEN, HEERLIJKE stift RAYANE "
+],
+"ned.1:401875525": [
+"ESPN NL: 🦅 VICTOR EDVARDSEN trefzeker in HEERLIJK duel ⚔️🔥 | Samenvat"
+],
 "ned.1:401875521": [
 "ESPN NL: FEYENOORD 9️⃣ WEDSTRIJDEN ZONDER ZEGE 😳 | Samenvatting Wille"
 ],
@@ -341,24 +398,24 @@
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
-"\"The fans are very passionate\" Avram Glazer disappointed to see Man Ut",
-"Bees sting City with late Thiago leveller | Brentford 1-1 Man City | P",
-"Jamie Redknapp reflects on Man Utd's 'monumental' 3-1 win vs Coventry ",
-"What did Mauricio Pochettino say to Man Utd fans before Coventry match",
-"Seagulls go four PL games without goal! | Nottingham Forest 0-0 Bright",
-"Man Utd win first PL match since August | Manchester United 3-1 Covent",
-"Full-time scenes & reaction as Man Utd win first Premier League game s",
-"Jamie Redknapp analyses ELECTRIC Man Utd start vs Coventry after fan p"
+"Gary Neville reacts to Manchester United protests | \"Those scenes will",
+"Are Arsenal still going to win the league at 'a canter'? 🏆",
+"Redknapp and Ferdinand analyse Spurs' Luca Williams-Barnett's performa",
+"Mikel Arteta on Arsenal's winless run after north London derby draw",
+"Ian Wright says Arsenal need to take a chance in the January transfer ",
+"How did Spurs cause Arsenal problems? | Ian Wright, Jamie Redknapp, Le",
+"Declan Rice reflects on Arsenal's FIFTH draw in a row in north London ",
+"Gabriel header cancels out Kudus super strike | Spurs 1-1 Arsenal | Pr"
 ],
 "@premierleague": [
+"EVERY ANGLE Of Kudus' Goal v Arsenal 😱",
+"EVERY Goal from Matchweek 14 | 2026/27 Premier League Highlights",
 "Harry Kane Scored From THIS Angle 😳",
 "Unai Emery Is The Aura King 😎",
 "Estevao = VIBES 🎶",
 "Xabi Alonso LOVED Moises Caicedo's Header! 💥",
 "Estaevo Comes In Clutch 💪",
-"FPL Deadline Countdown | Last-Minute Advice | GW14",
-"That Is RIDICULOUS Nicolas Jackson 🤩",
-"Premier League Legends Pick Their All-Time PL Squad 😮‍💨"
+"FPL Deadline Countdown | Last-Minute Advice | GW14"
 ]
 }
 }
