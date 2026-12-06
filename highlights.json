@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T22:00+00:00",
+"updated": "2026-12-06T03:28+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -250,6 +250,16 @@
 "url": "https://www.youtube.com/watch?v=GaV9B0TDtwc",
 "title": "Another Crazy Inter Comeback! | FROSINONE-INTER | HIGHLIGHTS | Serie A 2026/27",
 "channel": "Serie A"
+},
+"esp.1:401882783": {
+"url": "https://www.youtube.com/watch?v=xNidC3u8yLw",
+"title": "FC BARCELONA 4 - 1 CELTA | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ita.1:401874788": {
+"url": "https://www.youtube.com/watch?v=h3hgH7RGK20",
+"title": "Napoli Stunned At Home! | NAPOLI-LECCE | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
 }
 },
 "tried": {
@@ -270,11 +280,11 @@
 "eng.1:401878749": 2,
 "ned.1:401875522": 2,
 "fra.1:401876378": 2,
-"eng.1:401879214": 1,
-"ned.1:401875526": 1,
-"fra.1:401876382": 1,
-"fra.1:401876385": 1,
-"fra.1:401876381": 1
+"eng.1:401879214": 2,
+"ned.1:401875526": 2,
+"fra.1:401876382": 2,
+"fra.1:401876385": 2,
+"fra.1:401876381": 2
 },
 "blocked_in_BE": {
 "eng.1:401879213": [
@@ -295,6 +305,9 @@
 "eng.1:401878747": [
 "Sky Sports Premier League: Seagulls go four PL games without goal! | Nottingham Forest "
 ],
+"eng.1:401879214": [
+"Sky Sports Premier League: Bees sting City with late Thiago leveller 🐝 | Brentford 1-1 "
+],
 "eng.1:401878749": [
 "Sky Sports Premier League: Bergvall leveller after controversial disallowed goal | Spur"
 ],
@@ -310,8 +323,11 @@
 "eng.1:401878751": [
 "Sky Sports Premier League: Madjo scores backheel winner! 😮 | Aston Villa 2-1 Everton | "
 ],
-"eng.1:401879221": [
-"Sky Sports Premier League: Thomas-Asante bags brace in Sky Blues win! 💥 | Coventry 2-0 "
+"ned.1:401875521": [
+"ESPN NL: FEYENOORD 9️⃣ WEDSTRIJDEN ZONDER ZEGE 😳 | Samenvatting Wille"
+],
+"ned.1:401875526": [
+"ESPN NL: Houdt PEC ZWOLLE STIJGENDE LIJN vast in SITTARD? 📈 | Samenva"
 ],
 "ned.1:401875522": [
 "ESPN NL: ⚽️ UITGEREKEND RUI MENDES scoort tegen OUDE WERKGEVER 👀 | Sa"
@@ -320,24 +336,24 @@
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"Bees sting City with late Thiago leveller 🐝 | Brentford 1-1 Man City |",
 "Jamie Redknapp reflects on Man Utd's 'monumental' 3-1 win vs Coventry ",
 "Mauricio Pochettino reflects on his conversation with Man Utd fans",
 "Seagulls go four PL games without goal! | Nottingham Forest 0-0 Bright",
 "Man Utd win FIRST PL match since August | Manchester United 3-1 Covent",
 "Full-time scenes & reaction as Man Utd win first Premier League game s",
 "Jamie Redknapp analyses ELECTRIC Man Utd start vs Coventry after fan p",
-"Tigers end Cherries' 12-match unbeaten run! | Bournemouth 0-2 Hull | P",
-"Mbaye seals STUNNING comeback point! | Aston Villa 3-3 Crystal Palace "
+"Tigers end Cherries' 12-match unbeaten run! | Bournemouth 0-2 Hull | P"
 ],
 "@premierleague": [
+"Estevao = VIBES 🎶",
+"Xabi Alonso LOVED Moises Caicedo's Header! 💥",
 "Estaevo Comes In Clutch 💪",
 "FPL Deadline Countdown | Last-Minute Advice | GW14",
 "That Is RIDICULOUS Nicolas Jackson 🤩",
 "'THEY HAD EVERYTHING!' 😮‍💨 Van der Vaart, Okocha & Gilberto Silva Pick",
 "How Does Hull City Create Chances With Low Possession? 🤨",
-"UNBELIEVABLE Save From Antonin Kinsky! 🧤",
-"Cesc Fabregas Reacts To His BEST Premier League Moments! | Hall of Fam",
-"EVERY Goal from Matchweek 13 | 2026/27 Premier League Highlights"
+"UNBELIEVABLE Save From Antonin Kinsky! 🧤"
 ]
 }
 }
