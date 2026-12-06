@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T03:28+00:00",
+"updated": "2026-12-06T13:56+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -284,11 +284,16 @@
 "ned.1:401875526": 2,
 "fra.1:401876382": 2,
 "fra.1:401876385": 2,
-"fra.1:401876381": 2
+"fra.1:401876381": 2,
+"ita.1:401875017": 1,
+"ned.1:401875524": 1,
+"fra.1:401876379": 1,
+"ned.1:401875527": 1,
+"ned.1:401875523": 1
 },
 "blocked_in_BE": {
 "eng.1:401879213": [
-"Sky Sports Premier League: Blues push aside 10-player Liverpool! 🔵 | Chelsea 3-0 Liverp"
+"Sky Sports Premier League: Blues push aside 10-player Liverpool! | Chelsea 3-0 Liverpoo"
 ],
 "eng.1:401879216": [
 "Sky Sports Premier League: Tigers end Cherries' 12-match unbeaten run! | Bournemouth 0-"
@@ -300,13 +305,13 @@
 "Sky Sports Premier League: Calvert-Lewin scores dramatic added-time winner! | Leeds 2-1"
 ],
 "eng.1:401879210": [
-"Sky Sports Premier League: Man Utd win FIRST PL match since August | Manchester United "
+"Sky Sports Premier League: Man Utd win first PL match since August | Manchester United "
 ],
 "eng.1:401878747": [
 "Sky Sports Premier League: Seagulls go four PL games without goal! | Nottingham Forest "
 ],
 "eng.1:401879214": [
-"Sky Sports Premier League: Bees sting City with late Thiago leveller 🐝 | Brentford 1-1 "
+"Sky Sports Premier League: Bees sting City with late Thiago leveller | Brentford 1-1 Ma"
 ],
 "eng.1:401878749": [
 "Sky Sports Premier League: Bergvall leveller after controversial disallowed goal | Spur"
@@ -336,24 +341,24 @@
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
-"Bees sting City with late Thiago leveller 🐝 | Brentford 1-1 Man City |",
+"\"The fans are very passionate\" Avram Glazer disappointed to see Man Ut",
+"Bees sting City with late Thiago leveller | Brentford 1-1 Man City | P",
 "Jamie Redknapp reflects on Man Utd's 'monumental' 3-1 win vs Coventry ",
-"Mauricio Pochettino reflects on his conversation with Man Utd fans",
+"What did Mauricio Pochettino say to Man Utd fans before Coventry match",
 "Seagulls go four PL games without goal! | Nottingham Forest 0-0 Bright",
-"Man Utd win FIRST PL match since August | Manchester United 3-1 Covent",
+"Man Utd win first PL match since August | Manchester United 3-1 Covent",
 "Full-time scenes & reaction as Man Utd win first Premier League game s",
-"Jamie Redknapp analyses ELECTRIC Man Utd start vs Coventry after fan p",
-"Tigers end Cherries' 12-match unbeaten run! | Bournemouth 0-2 Hull | P"
+"Jamie Redknapp analyses ELECTRIC Man Utd start vs Coventry after fan p"
 ],
 "@premierleague": [
+"Harry Kane Scored From THIS Angle 😳",
+"Unai Emery Is The Aura King 😎",
 "Estevao = VIBES 🎶",
 "Xabi Alonso LOVED Moises Caicedo's Header! 💥",
 "Estaevo Comes In Clutch 💪",
 "FPL Deadline Countdown | Last-Minute Advice | GW14",
 "That Is RIDICULOUS Nicolas Jackson 🤩",
-"'THEY HAD EVERYTHING!' 😮‍💨 Van der Vaart, Okocha & Gilberto Silva Pick",
-"How Does Hull City Create Chances With Low Possession? 🤨",
-"UNBELIEVABLE Save From Antonin Kinsky! 🧤"
+"Premier League Legends Pick Their All-Time PL Squad 😮‍💨"
 ]
 }
 }
