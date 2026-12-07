@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T03:48+00:00",
+"updated": "2026-12-07T16:15+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -325,6 +325,16 @@
 "url": "https://www.youtube.com/watch?v=GsGTtHWwaqc",
 "title": "Jashari Wins It For The Rossoneri! | MILAN-PARMA | HIGHLIGHTS | Serie A 2026/27",
 "channel": "Serie A"
+},
+"eng.1:401879212": {
+"url": "https://www.youtube.com/watch?v=KdfigH--zbE",
+"title": "Fulham pakt een punt op Everton - Samenvatting: Everton - Fulham",
+"channel": "Play Sports"
+},
+"eng.1:401878748": {
+"url": "https://www.youtube.com/watch?v=WiWwbH2KNq4",
+"title": "Sunderland wint beladen derby – Samenvatting: Newcastle - Sunderland",
+"channel": "Play Sports"
 }
 },
 "tried": {
@@ -356,16 +366,11 @@
 "ned.1:401875523": 1,
 "fra.1:401876383": 2,
 "fra.1:401876380": 2,
-"ned.1:401875529": 1,
-"esp.1:401882785": 1
+"ned.1:401875529": 2,
+"esp.1:401882785": 2,
+"fra.1:401876377": 1
 },
 "blocked_in_BE": {
-"eng.1:401879212": [
-"Sky Sports Premier League: Late Tete header earns Fulham point! 💪 | Everton 2-2 Fulham "
-],
-"eng.1:401878748": [
-"Sky Sports Premier League: Hume wins HEATED derby as Dedic sees red! 🔥 | Newcastle 0-1 "
-],
 "eng.1:401879213": [
 "Sky Sports Premier League: Blues push aside 10-player Liverpool! | Chelsea 3-0 Liverpoo"
 ],
@@ -412,24 +417,24 @@
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"Marcus Rashford back in Man Utd training",
+"An apology from Roberto De Zerbi after celebrating in front of Mikel A",
+"\"Arsenal seem like they're stuck\" | Ian Wright, Jamie Redknapp & Les F",
 "Gary Neville reacts to Manchester United protests | \"Those scenes will",
 "Are Arsenal still going to walk away with the league? 🏆",
 "Redknapp and Ferdinand analyse Spurs' Luca Williams-Barnett's performa",
 "Mikel Arteta on Arsenal's winless run after north London derby draw",
-"Ian Wright says Arsenal need to take a chance in the January transfer ",
-"How did Spurs cause Arsenal problems? | Ian Wright, Jamie Redknapp, Le",
-"Declan Rice reflects on Arsenal's FIFTH draw in a row in north London ",
-"Gabriel header cancels out Kudus super strike | Spurs 1-1 Arsenal | Pr"
+"Ian Wright says Arsenal need to take a chance in the January transfer "
 ],
 "@premierleague": [
+"Palestra Really Left Szoboszlai On The Floor 😮",
+"THIS Is What Derby Day Means 😤",
+"Arsene Wenger Welcomes Cesc Fabregas to the Hall of Fame",
 "Mikel Arteta LOVED Gabriel's Goal Against Spurs 🤩",
-"One Of The Best North London Derby Goals? 😱",
+"Is This The BEST North London Derby Goal? 😱",
 "EVERY Goal from Matchweek 14 | 2026/27 Premier League Highlights",
-"Harry Kane Scored From THIS Angle 😳",
-"Unai Emery Is The Aura King 😎",
-"Estevao = VIBES 🎶",
-"Xabi Alonso LOVED Moises Caicedo's Header! 💥",
-"Estevao Comes In Clutch 💪"
+"How Did Harry Kane Score From THIS Angle? 😳",
+"Unai Emery Is The Aura King 😎"
 ]
 }
 }
