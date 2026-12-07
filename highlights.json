@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T22:03+00:00",
+"updated": "2026-12-07T03:48+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -295,6 +295,36 @@
 "url": "https://www.youtube.com/watch?v=pWBcuGe6e0E",
 "title": "Woltemade Scores Again In Juve Goal-Fest | JUVENTUS-UDINESE | HIGHLIGHTS | Serie A 2026/27",
 "channel": "Serie A"
+},
+"eng.1:401879209": {
+"url": "https://www.youtube.com/watch?v=7H_c6jYwkMs",
+"title": "Puntendeling in Noord-Londen - Samenvatting: Tottenham - Arsenal",
+"channel": "Play Sports"
+},
+"esp.1:401882784": {
+"url": "https://www.youtube.com/watch?v=z1Uoo9P8qxE",
+"title": "ATLÉTICO DE MADRID 5 - 6 REAL BETIS | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ger.1:401884713": {
+"url": "https://www.youtube.com/watch?v=DF1EvW2VOXE",
+"title": "Kömür Seals The Deal! | FC AUGSBURG - 1. FC KÖLN | Highlights | Matchday 12 – Bundesliga 2026/27",
+"channel": "Bundesliga"
+},
+"ger.1:401884717": {
+"url": "https://www.youtube.com/watch?v=fKyVEVvDZFw",
+"title": "Mainz Comeback After BACKHEEL Brilliance! | RB LEIPZIG - MAINZ 05 | Highlights | MD 12 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ger.1:401884715": {
+"url": "https://www.youtube.com/watch?v=uUB0whtzjoE",
+"title": "DAGHIM Scores Historic Goal! | SC FREIBURG - HOFFENHEIM | Highlights | Matchday 12 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ita.1:401874995": {
+"url": "https://www.youtube.com/watch?v=GsGTtHWwaqc",
+"title": "Jashari Wins It For The Rossoneri! | MILAN-PARMA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
 }
 },
 "tried": {
@@ -324,11 +354,10 @@
 "fra.1:401876379": 1,
 "ned.1:401875527": 1,
 "ned.1:401875523": 1,
-"esp.1:401882784": 1,
-"fra.1:401876383": 1,
-"ita.1:401874995": 1,
-"eng.1:401879209": 1,
-"fra.1:401876380": 1
+"fra.1:401876383": 2,
+"fra.1:401876380": 2,
+"ned.1:401875529": 1,
+"esp.1:401882785": 1
 },
 "blocked_in_BE": {
 "eng.1:401879212": [
@@ -336,9 +365,6 @@
 ],
 "eng.1:401878748": [
 "Sky Sports Premier League: Hume wins HEATED derby as Dedic sees red! 🔥 | Newcastle 0-1 "
-],
-"eng.1:401879209": [
-"Sky Sports Premier League: Gabriel header cancels out Kudus super strike | Spurs 1-1 Ar"
 ],
 "eng.1:401879213": [
 "Sky Sports Premier League: Blues push aside 10-player Liverpool! | Chelsea 3-0 Liverpoo"
@@ -364,18 +390,6 @@
 "eng.1:401878749": [
 "Sky Sports Premier League: Bergvall leveller after controversial disallowed goal | Spur"
 ],
-"eng.1:401879222": [
-"Sky Sports Premier League: Blues score LATE goals in comeback win! 🤯 | Chelsea 2-1 Crys"
-],
-"eng.1:401879220": [
-"Sky Sports Premier League: McBurnie earns Hull hard-fought point! 💪 | Hull 1-1 Nottingh"
-],
-"eng.1:401879223": [
-"Sky Sports Premier League: Cherries’ winning streak ended by Seagulls! ❌ | Bournemouth "
-],
-"eng.1:401878751": [
-"Sky Sports Premier League: Madjo scores backheel winner! 😮 | Aston Villa 2-1 Everton | "
-],
 "ned.1:401875524": [
 "ESPN NL: Henk DE JONG in UITVAK na STAKING, DERBY LAAT beslist 🥵⏱️ | "
 ],
@@ -399,7 +413,7 @@
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
 "Gary Neville reacts to Manchester United protests | \"Those scenes will",
-"Are Arsenal still going to win the league at 'a canter'? 🏆",
+"Are Arsenal still going to walk away with the league? 🏆",
 "Redknapp and Ferdinand analyse Spurs' Luca Williams-Barnett's performa",
 "Mikel Arteta on Arsenal's winless run after north London derby draw",
 "Ian Wright says Arsenal need to take a chance in the January transfer ",
@@ -408,14 +422,14 @@
 "Gabriel header cancels out Kudus super strike | Spurs 1-1 Arsenal | Pr"
 ],
 "@premierleague": [
-"EVERY ANGLE Of Kudus' Goal v Arsenal 😱",
+"Mikel Arteta LOVED Gabriel's Goal Against Spurs 🤩",
+"One Of The Best North London Derby Goals? 😱",
 "EVERY Goal from Matchweek 14 | 2026/27 Premier League Highlights",
 "Harry Kane Scored From THIS Angle 😳",
 "Unai Emery Is The Aura King 😎",
 "Estevao = VIBES 🎶",
 "Xabi Alonso LOVED Moises Caicedo's Header! 💥",
-"Estaevo Comes In Clutch 💪",
-"FPL Deadline Countdown | Last-Minute Advice | GW14"
+"Estevao Comes In Clutch 💪"
 ]
 }
 }
