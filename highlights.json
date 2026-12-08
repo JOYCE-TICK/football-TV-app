@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T05:26+00:00",
+"updated": "2026-12-08T19:03+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -355,6 +355,11 @@
 "url": "https://www.youtube.com/watch?v=N62CqM3ltOE",
 "title": "Ajax wint overtuigend van Utrecht – Samenvatting: Ajax - FC Utrecht",
 "channel": "Play Sports"
+},
+"eng.1:401879210": {
+"url": "https://www.youtube.com/watch?v=t9WsLeox9jA",
+"title": "Man. United kan nog eens proeven van winst - Samenvatting: Man. United - Coventry",
+"channel": "Play Sports"
 }
 },
 "tried": {
@@ -382,14 +387,15 @@
 "fra.1:401876381": 2,
 "ned.1:401875524": 2,
 "fra.1:401876379": 2,
-"ned.1:401875527": 1,
-"ned.1:401875523": 1,
+"ned.1:401875527": 2,
+"ned.1:401875523": 2,
 "fra.1:401876383": 2,
 "fra.1:401876380": 2,
 "ned.1:401875529": 2,
 "esp.1:401882785": 2,
 "fra.1:401876377": 2,
-"ned.1:401875525": 1
+"ned.1:401875525": 2,
+"eng.1:401878747": 1
 },
 "blocked_in_BE": {
 "eng.1:401879213": [
@@ -403,9 +409,6 @@
 ],
 "eng.1:401879211": [
 "Sky Sports Premier League: Calvert-Lewin scores dramatic added-time winner! | Leeds 2-1"
-],
-"eng.1:401879210": [
-"Sky Sports Premier League: Man Utd win first PL match since August | Manchester United "
 ],
 "eng.1:401878747": [
 "Sky Sports Premier League: Seagulls go four PL games without goal! | Nottingham Forest "
@@ -432,24 +435,24 @@
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"A change of haircut for Morgan Rogers! 💇‍♂️",
+"How Roberto De Zerbi's tactics are UNLOCKING Spurs! | The Football Dat",
 "Marcus Rashford back in Man Utd training",
 "An apology from Roberto De Zerbi after celebrating in front of Mikel A",
 "\"Arsenal seem like they're stuck\" | Ian Wright, Jamie Redknapp & Les F",
 "Gary Neville reacts to Manchester United protests | \"Those scenes will",
 "Are Arsenal still going to walk away with the league? 🏆",
-"Redknapp and Ferdinand analyse Spurs' Luca Williams-Barnett's performa",
-"Mikel Arteta on Arsenal's winless run after north London derby draw",
-"Ian Wright says Arsenal need to take a chance in the January transfer "
+"Redknapp and Ferdinand analyse Spurs' Luca Williams-Barnett's performa"
 ],
 "@premierleague": [
-"Jean-Philippe Mateta Made Villa Park His Catwalk 🚶‍♂️",
-"Palestra Really Left Szoboszlai On The Floor 😮",
-"THIS Is What Derby Day Means 😤",
-"Arsene Wenger Welcomes Cesc Fabregas to the Hall of Fame",
-"Mikel Arteta LOVED Gabriel's Goal Against Spurs 🤩",
-"Is This The BEST North London Derby Goal? 😱",
-"EVERY Goal from Matchweek 14 | 2026/27 Premier League Highlights",
-"How Did Harry Kane Score From THIS Angle? 😳"
+"Sol Campbell Reacts To His BEST Premier League Moments! | Hall of Fame",
+"Moises Caicedo Midfield MASTERCLASS! 🇪🇨",
+"Mauricio Pochettino LOVED Matheus Cunha's goal! 🏄",
+"Why Nobody Could Stop Cesc Fabregas",
+"Emmanuel Emegha Was READY 😤",
+"Jean-Philippe Mateta Walks The Talk...🚶‍♂️",
+"Palestra Really Left Szoboszlai On The Floor! 😮",
+"THIS Is What Derby Day Means 😤"
 ]
 }
 }
