@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T16:15+00:00",
+"updated": "2026-12-08T05:26+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -335,6 +335,26 @@
 "url": "https://www.youtube.com/watch?v=WiWwbH2KNq4",
 "title": "Sunderland wint beladen derby – Samenvatting: Newcastle - Sunderland",
 "channel": "Play Sports"
+},
+"esp.1:401882778": {
+"url": "https://www.youtube.com/watch?v=c4ziVOyzkeU",
+"title": "SEVILLA FC 6 - 1 MÁLAGA CF | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ita.1:401875011": {
+"url": "https://www.youtube.com/watch?v=MpTPWGuoWnk",
+"title": "Adorante Turns It Around! | VENEZIA-SASSUOLO | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401875107": {
+"url": "https://www.youtube.com/watch?v=v40Llh_RziQ",
+"title": "La Viola End Winless Run | FIORENTINA-CAGLIARI | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ned.1:401875528": {
+"url": "https://www.youtube.com/watch?v=N62CqM3ltOE",
+"title": "Ajax wint overtuigend van Utrecht – Samenvatting: Ajax - FC Utrecht",
+"channel": "Play Sports"
 }
 },
 "tried": {
@@ -360,15 +380,16 @@
 "fra.1:401876382": 2,
 "fra.1:401876385": 2,
 "fra.1:401876381": 2,
-"ned.1:401875524": 1,
-"fra.1:401876379": 1,
+"ned.1:401875524": 2,
+"fra.1:401876379": 2,
 "ned.1:401875527": 1,
 "ned.1:401875523": 1,
 "fra.1:401876383": 2,
 "fra.1:401876380": 2,
 "ned.1:401875529": 2,
 "esp.1:401882785": 2,
-"fra.1:401876377": 1
+"fra.1:401876377": 2,
+"ned.1:401875525": 1
 },
 "blocked_in_BE": {
 "eng.1:401879213": [
@@ -392,14 +413,8 @@
 "eng.1:401879214": [
 "Sky Sports Premier League: Bees sting City with late Thiago leveller | Brentford 1-1 Ma"
 ],
-"eng.1:401878749": [
-"Sky Sports Premier League: Bergvall leveller after controversial disallowed goal | Spur"
-],
 "ned.1:401875524": [
 "ESPN NL: Henk DE JONG in UITVAK na STAKING, DERBY LAAT beslist 🥵⏱️ | "
-],
-"ned.1:401875528": [
-"ESPN NL: ⚡️TOLU AROKODARE is NIET TE STOPPEN, HEERLIJKE stift RAYANE "
 ],
 "ned.1:401875525": [
 "ESPN NL: 🦅 VICTOR EDVARDSEN trefzeker in HEERLIJK duel ⚔️🔥 | Samenvat"
@@ -427,14 +442,14 @@
 "Ian Wright says Arsenal need to take a chance in the January transfer "
 ],
 "@premierleague": [
+"Jean-Philippe Mateta Made Villa Park His Catwalk 🚶‍♂️",
 "Palestra Really Left Szoboszlai On The Floor 😮",
 "THIS Is What Derby Day Means 😤",
 "Arsene Wenger Welcomes Cesc Fabregas to the Hall of Fame",
 "Mikel Arteta LOVED Gabriel's Goal Against Spurs 🤩",
 "Is This The BEST North London Derby Goal? 😱",
 "EVERY Goal from Matchweek 14 | 2026/27 Premier League Highlights",
-"How Did Harry Kane Score From THIS Angle? 😳",
-"Unai Emery Is The Aura King 😎"
+"How Did Harry Kane Score From THIS Angle? 😳"
 ]
 }
 }
