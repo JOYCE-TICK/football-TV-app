@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T19:03+00:00",
+"updated": "2026-12-09T05:02+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -395,7 +395,12 @@
 "esp.1:401882785": 2,
 "fra.1:401876377": 2,
 "ned.1:401875525": 2,
-"eng.1:401878747": 1
+"eng.1:401878747": 1,
+"uefa.champions:401915289": 1,
+"uefa.champions:401915288": 1,
+"uefa.champions:401915286": 1,
+"uefa.champions:401915285": 1,
+"uefa.champions:401915284": 1
 },
 "blocked_in_BE": {
 "eng.1:401879213": [
@@ -427,9 +432,6 @@
 ],
 "ned.1:401875526": [
 "ESPN NL: Houdt PEC ZWOLLE STIJGENDE LIJN vast in SITTARD? 📈 | Samenva"
-],
-"ned.1:401875522": [
-"ESPN NL: ⚽️ UITGEREKEND RUI MENDES scoort tegen OUDE WERKGEVER 👀 | Sa"
 ]
 },
 "errors": [],
