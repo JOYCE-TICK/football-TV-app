@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T05:02+00:00",
+"updated": "2026-12-09T21:42+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -360,6 +360,11 @@
 "url": "https://www.youtube.com/watch?v=t9WsLeox9jA",
 "title": "Man. United kan nog eens proeven van winst - Samenvatting: Man. United - Coventry",
 "channel": "Play Sports"
+},
+"uefa.champions:401915284": {
+"url": "https://www.youtube.com/watch?v=gyGGnODAc88",
+"title": "Highlights of Slavia Praha’s win over Bayern München",
+"channel": "UEFA"
 }
 },
 "tried": {
@@ -396,11 +401,13 @@
 "fra.1:401876377": 2,
 "ned.1:401875525": 2,
 "eng.1:401878747": 1,
-"uefa.champions:401915289": 1,
-"uefa.champions:401915288": 1,
+"uefa.champions:401915289": 2,
+"uefa.champions:401915288": 2,
 "uefa.champions:401915286": 1,
 "uefa.champions:401915285": 1,
-"uefa.champions:401915284": 1
+"esp.1:401882849": 1,
+"uefa.champions:401915283": 1,
+"uefa.champions:401915282": 1
 },
 "blocked_in_BE": {
 "eng.1:401879213": [
@@ -437,24 +444,24 @@
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"The January signings that will FIX Arsenal's attack! | The Football Da",
 "A change of haircut for Morgan Rogers! 💇‍♂️",
 "How Roberto De Zerbi's tactics are UNLOCKING Spurs! | The Football Dat",
 "Marcus Rashford back in Man Utd training",
 "An apology from Roberto De Zerbi after celebrating in front of Mikel A",
 "\"Arsenal seem like they're stuck\" | Ian Wright, Jamie Redknapp & Les F",
 "Gary Neville reacts to Manchester United protests | \"Those scenes will",
-"Are Arsenal still going to walk away with the league? 🏆",
-"Redknapp and Ferdinand analyse Spurs' Luca Williams-Barnett's performa"
+"Are Arsenal still going to walk away with the league? 🏆"
 ],
 "@premierleague": [
+"Ultimate PL Teammate?! 🤯🔥 Gerrard, Henry, Ferdinand, Shearer",
+"De Ligt LAST DITCH Tackle! 🛑",
 "Sol Campbell Reacts To His BEST Premier League Moments! | Hall of Fame",
 "Moises Caicedo Midfield MASTERCLASS! 🇪🇨",
 "Mauricio Pochettino LOVED Matheus Cunha's goal! 🏄",
 "Why Nobody Could Stop Cesc Fabregas",
 "Emmanuel Emegha Was READY 😤",
-"Jean-Philippe Mateta Walks The Talk...🚶‍♂️",
-"Palestra Really Left Szoboszlai On The Floor! 😮",
-"THIS Is What Derby Day Means 😤"
+"Jean-Philippe Mateta Walks The Talk...🚶‍♂️"
 ]
 }
 }
