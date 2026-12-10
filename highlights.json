@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T21:42+00:00",
+"updated": "2026-12-10T10:49+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -407,38 +407,19 @@
 "uefa.champions:401915285": 1,
 "esp.1:401882849": 1,
 "uefa.champions:401915283": 1,
-"uefa.champions:401915282": 1
+"uefa.champions:401915282": 1,
+"fifa.friendly:401936213": 1,
+"uefa.champions:401915367": 1,
+"uefa.champions:401915368": 1,
+"uefa.champions:401915281": 1,
+"uefa.champions:401915370": 1
 },
 "blocked_in_BE": {
-"eng.1:401879213": [
-"Sky Sports Premier League: Blues push aside 10-player Liverpool! | Chelsea 3-0 Liverpoo"
-],
-"eng.1:401879216": [
-"Sky Sports Premier League: Tigers end Cherries' 12-match unbeaten run! | Bournemouth 0-"
-],
-"eng.1:401879215": [
-"Sky Sports Premier League: Mbaye seals STUNNING comeback point! | Aston Villa 3-3 Cryst"
-],
-"eng.1:401879211": [
-"Sky Sports Premier League: Calvert-Lewin scores dramatic added-time winner! | Leeds 2-1"
-],
-"eng.1:401878747": [
-"Sky Sports Premier League: Seagulls go four PL games without goal! | Nottingham Forest "
-],
-"eng.1:401879214": [
-"Sky Sports Premier League: Bees sting City with late Thiago leveller | Brentford 1-1 Ma"
-],
 "ned.1:401875524": [
 "ESPN NL: Henk DE JONG in UITVAK na STAKING, DERBY LAAT beslist 🥵⏱️ | "
 ],
 "ned.1:401875525": [
 "ESPN NL: 🦅 VICTOR EDVARDSEN trefzeker in HEERLIJK duel ⚔️🔥 | Samenvat"
-],
-"ned.1:401875521": [
-"ESPN NL: FEYENOORD 9️⃣ WEDSTRIJDEN ZONDER ZEGE 😳 | Samenvatting Wille"
-],
-"ned.1:401875526": [
-"ESPN NL: Houdt PEC ZWOLLE STIJGENDE LIJN vast in SITTARD? 📈 | Samenva"
 ]
 },
 "errors": [],
@@ -454,14 +435,14 @@
 "Are Arsenal still going to walk away with the league? 🏆"
 ],
 "@premierleague": [
+"Nordi Mukiele PERFECTED The Landing! 🤸‍♂️",
 "Ultimate PL Teammate?! 🤯🔥 Gerrard, Henry, Ferdinand, Shearer",
 "De Ligt LAST DITCH Tackle! 🛑",
 "Sol Campbell Reacts To His BEST Premier League Moments! | Hall of Fame",
 "Moises Caicedo Midfield MASTERCLASS! 🇪🇨",
 "Mauricio Pochettino LOVED Matheus Cunha's goal! 🏄",
 "Why Nobody Could Stop Cesc Fabregas",
-"Emmanuel Emegha Was READY 😤",
-"Jean-Philippe Mateta Walks The Talk...🚶‍♂️"
+"Emmanuel Emegha Was READY 😤"
 ]
 }
 }
