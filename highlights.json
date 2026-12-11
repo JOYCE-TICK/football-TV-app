@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T10:49+00:00",
+"updated": "2026-12-11T06:09+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -412,37 +412,35 @@
 "uefa.champions:401915367": 1,
 "uefa.champions:401915368": 1,
 "uefa.champions:401915281": 1,
-"uefa.champions:401915370": 1
+"uefa.champions:401915370": 1,
+"uefa.europa:401915493": 1,
+"uefa.europa:401915488": 1,
+"uefa.europa:401915492": 1,
+"uefa.europa:401915491": 1,
+"uefa.europa:401915486": 1
 },
-"blocked_in_BE": {
-"ned.1:401875524": [
-"ESPN NL: Henk DE JONG in UITVAK na STAKING, DERBY LAAT beslist 🥵⏱️ | "
-],
-"ned.1:401875525": [
-"ESPN NL: 🦅 VICTOR EDVARDSEN trefzeker in HEERLIJK duel ⚔️🔥 | Samenvat"
-]
-},
+"blocked_in_BE": {},
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"The story behind Rafa Benítez’s infamous press conference",
+"Former Premier League stars built a 5-a-side team from players they pl",
 "The January signings that will FIX Arsenal's attack! | The Football Da",
 "A change of haircut for Morgan Rogers! 💇‍♂️",
 "How Roberto De Zerbi's tactics are UNLOCKING Spurs! | The Football Dat",
 "Marcus Rashford back in Man Utd training",
 "An apology from Roberto De Zerbi after celebrating in front of Mikel A",
-"\"Arsenal seem like they're stuck\" | Ian Wright, Jamie Redknapp & Les F",
-"Gary Neville reacts to Manchester United protests | \"Those scenes will",
-"Are Arsenal still going to walk away with the league? 🏆"
+"\"Arsenal seem like they're stuck\" | Ian Wright, Jamie Redknapp & Les F"
 ],
 "@premierleague": [
-"Nordi Mukiele PERFECTED The Landing! 🤸‍♂️",
+"POV: Bruno Fernandes Scoring For Man United 🔴",
+"Fixture Swing Incoming? | FPL 2026/27",
+"Hudson-Odoi vs Yates: Who knows The MOST About Their Teammates?",
+"Even The Commentator Was Shocked 😳🎙️",
+"How This Team That DOESN'T Pass Keeps Winning",
+"Header And CARTWHEEL?! 🤸‍♂️",
 "Ultimate PL Teammate?! 🤯🔥 Gerrard, Henry, Ferdinand, Shearer",
-"De Ligt LAST DITCH Tackle! 🛑",
-"Sol Campbell Reacts To His BEST Premier League Moments! | Hall of Fame",
-"Moises Caicedo Midfield MASTERCLASS! 🇪🇨",
-"Mauricio Pochettino LOVED Matheus Cunha's goal! 🏄",
-"Why Nobody Could Stop Cesc Fabregas",
-"Emmanuel Emegha Was READY 😤"
+"De Ligt LAST DITCH Tackle! 🛑"
 ]
 }
 }
