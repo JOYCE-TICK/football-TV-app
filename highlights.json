@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T15:04+00:00",
+"updated": "2026-12-13T06:38+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -380,6 +380,61 @@
 "url": "https://www.youtube.com/watch?v=iGmH-8mkRUc",
 "title": "Schalke 04 neemt drie broodnodige punten mee naar huis - Samenvatting: Hamburg - Schalke 04",
 "channel": "Play Sports"
+},
+"esp.1:401882771": {
+"url": "https://www.youtube.com/watch?v=9KgD1qUmIrs",
+"title": "LEVANTE UD 3 - 3 DEPORTIVO ALAVÉS | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882767": {
+"url": "https://www.youtube.com/watch?v=2uSy7GLnBSg",
+"title": "VILLARREAL CF 2 - 0 RAYO VALLECANO | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882770": {
+"url": "https://www.youtube.com/watch?v=6kxiTQhYCzk",
+"title": "MÁLAGA CF 0 - 6 FC BARCELONA | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882775": {
+"url": "https://www.youtube.com/watch?v=SoC323BTYkA",
+"title": "REAL BETIS 1 - 1 R. RACING CLUB | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ger.1:401884709": {
+"url": "https://www.youtube.com/watch?v=IO8AQt8GMF0",
+"title": "INSANE First Half! | BORUSSIA DORTMUND - FC AUGSBURG | Highlights | Matchday 13 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ger.1:401884705": {
+"url": "https://www.youtube.com/watch?v=7RBRmlnKu3I",
+"title": "Twice Down, Never Out! | BORUSSIA M'GLADBACH - EINTRACHT FRANKFURT | Highlights | MD 13 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ita.1:401874820": {
+"url": "https://www.youtube.com/watch?v=3-T5MZHQrdg",
+"title": "Superb Stankovic Performance! | CAGLIARI-VENEZIA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401874982": {
+"url": "https://www.youtube.com/watch?v=B4tcXvn7CPk",
+"title": "Thorstvedt Ends Three-Month Winless Run | LECCE-SASSUOLO | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401874821": {
+"url": "https://www.youtube.com/watch?v=n10tAy9dYR0",
+"title": "Como Defenders Turn It Around | COMO-BOLOGNA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ned.1:401875516": {
+"url": "https://www.youtube.com/watch?v=seI8CtgyJ4U",
+"title": "CATHLINE OP DREEF & AFGEKEURDE PEGEL DAVY VAN DEN BERG 💥 | Samenvatting FC Utrecht - Fortuna Sittard",
+"channel": "ESPN NL"
+},
+"ned.1:401875515": {
+"url": "https://www.youtube.com/watch?v=vDtOZm86wXo",
+"title": "Weet UITGEZIEKT EXCELSIOR WINSTREEKS DOOR te TREKKEN? 🦠 | Samenvatting PEC Zwolle - Excelsior",
+"channel": "ESPN NL"
 }
 },
 "tried": {
@@ -434,30 +489,51 @@
 "uefa.europa:401915491": 2,
 "uefa.europa:401915486": 1,
 "fra.1:401876375": 2,
-"bel.1:401878924": 2
+"bel.1:401878924": 2,
+"fra.1:401876376": 1,
+"fra.1:401876374": 1,
+"fra.1:401876373": 1,
+"fra.1:401876371": 1,
+"bel.1:401878921": 1
 },
-"blocked_in_BE": {},
+"blocked_in_BE": {
+"eng.1:401879206": [
+"Sky Sports Premier League: Bees cruise to victory in west London derby! 💪| Fulham 0-2 B"
+],
+"eng.1:401878744": [
+"Sky Sports Premier League: Fernandez-Pardo BEAUTY and brace! 🤩 | Ipswich 0-3 Newcastle "
+],
+"eng.1:401878743": [
+"Sky Sports Premier League: Lillywhites hold Reds to Anfield stalemate! 🤝 | Liverpool 0-"
+],
+"eng.1:401878742": [
+"Sky Sports Premier League: Chaotic six-goal thriller at the Etihad! 🔥 | Man City 3-3 Ch"
+],
+"ned.1:401875513": [
+"ESPN NL: RIVERA EINDSTATION VAN PRACHTIGE AANVAL HEERENVEEN 🤩 | Samen"
+]
+},
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
-"\"Winning the league is on my list \" 🏆 | Emi Martinez on comeback from ",
-"Picking The BEST Premier League Wonderkid in EACH Position! 🔥 | Saturd",
-"Predicting The 10 BIGGEST January Transfers! 💰 | Saturday Social",
-"“I don’t regret anything” | Enzo Fernandez on Man City move, World Cup",
-"Johan Manzambi answers the internet’s most asked questions... | Fan Q&",
-"Leeds United's Sean Longstaff vs James Trafford darts challenge!",
-"“I am talking about FACTS!” | The story behind Rafa Benítez’s infamous",
-"Former Premier League stars built a 5-a-side team from players they pl"
+"\"Chelsea should finish in the top four\" | Gary Neville reflects on Man",
+"\"Chaotic but they can perform\" | Sturridge and Richards discuss Chelse",
+"Morgan Rogers reacts to Chelsea's 3-3 draw at Manchester City",
+"\"Ridiculous!\" | Micah Richards & Daniel Sturridge analyse Man City 3-3",
+"Chaotic six-goal thriller at the Etihad! 🔥 | Man City 3-3 Chelsea | Pr",
+"Assemble to watch the festive football on Sky 🎄",
+"Lillywhites hold Reds to Anfield stalemate! 🤝 | Liverpool 0-0 Leeds | ",
+"Bees cruise to victory in west London derby! 💪| Fulham 0-2 Brentford |"
 ],
 "@premierleague": [
+"Amazing James Trafford Double Save! 😱",
+"Late Drama Between Man City And Chelsea! 🍿",
 "FPL Deadline Countdown | Last-Minute Advice | GW15",
 "\"I Don't Care About Goalies!\" 😅🧤",
 "Aston Villa Fans Experience Gameday As Chicago Bears! | Discovering Fo",
 "THIS Brentford Player Is Making Things Happen! 👏",
 "HILARIOUS Yaya Toure and Eden Hazard Moment 😂",
-"Do Players Have Ball Knowledge? | On The Spot",
-"POV: Bruno Fernandes Scoring For Man United 🔴",
-"Get READY For Festive Fixtures 🎄 | FPL 2026/27"
+"Do Players Have Ball Knowledge? | On The Spot"
 ]
 }
 }
