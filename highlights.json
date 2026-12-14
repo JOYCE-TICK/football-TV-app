@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T22:17+00:00",
+"updated": "2026-12-14T10:13+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -485,6 +485,26 @@
 "url": "https://www.youtube.com/watch?v=OdfkeVvxTnM",
 "title": "Elphege Wins It With a Header | PARMA-FIORENTINA | HIGHLIGHTS | Serie A 2026/27",
 "channel": "Serie A"
+},
+"ger.1:401884703": {
+"url": "https://www.youtube.com/watch?v=jgGjM1gYg5I",
+"title": "Moore Scores TWICE! | 1. FC KÖLN - RB LEIPZIG | Highlights | Matchday 13 – Bundesliga 2026/27",
+"channel": "Bundesliga"
+},
+"ger.1:401884701": {
+"url": "https://www.youtube.com/watch?v=nbFpyigAoxY",
+"title": "Elversberg win BIG again! | SC PADERBORN - SV ELVERSBERG | Highlights | Matchday 13 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ger.1:401884708": {
+"url": "https://www.youtube.com/watch?v=DdXBz6ev0Jo",
+"title": "Crucial Win Against 10 Men! | VFB STUTTGART - UNION BERLIN | Highlights | Matchday 13 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ita.1:401875028": {
+"url": "https://www.youtube.com/watch?v=mXslB7tABoE",
+"title": "Pulisic and McTominay Share the Glory | NAPOLI-MILAN | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
 }
 },
 "tried": {
@@ -545,11 +565,11 @@
 "fra.1:401876373": 1,
 "fra.1:401876371": 1,
 "bel.1:401878921": 1,
-"fra.1:401876368": 1,
-"ita.1:401875028": 1,
-"eng.1:401879207": 1,
-"ned.1:401875520": 1,
-"bel.1:401878917": 1
+"fra.1:401876368": 2,
+"eng.1:401879207": 2,
+"ned.1:401875520": 2,
+"bel.1:401878917": 2,
+"fifa.friendly:401930977": 1
 },
 "blocked_in_BE": {
 "eng.1:401878746": [
@@ -588,6 +608,9 @@
 "ned.1:401875512": [
 "ESPN NL: WIE SLAAT zijn SLAG in DEGRADATIEKRAKER? ⚔️ | Samenvatting W"
 ],
+"ned.1:401875520": [
+"ESPN NL: BRANDT RONDT AF na FRAAIE COMBINATIE met ASSISTKONING GLOUKH"
+],
 "ned.1:401875513": [
 "ESPN NL: RIVERA EINDSTATION VAN PRACHTIGE AANVAL HEERENVEEN 🤩 | Samen"
 ]
@@ -605,14 +628,14 @@
 "\"Chelsea should finish in the top four\" | Gary Neville reflects on Man"
 ],
 "@premierleague": [
+"You NEED To See This Save 🤯",
+"EVERY Goal From The Weekend’s Matches | 2026/27 Premier League Highlig",
+"Martin Odegaard At His Brilliant Best ✨",
+"Thomas Frank LOVED Palace's Goals Against Man Utd 👏",
 "CLUTCH From Ronald Araujo ⏰",
 "Amazing James Trafford Double Save! 😱",
 "Can You Believe This Didn't Go In? 🍿",
-"FPL Deadline Countdown | Last-Minute Advice | GW15",
-"\"I Don't Care About Goalies!\" 😅🧤",
-"Aston Villa Fans Experience Gameday As Chicago Bears! | Discovering Fo",
-"THIS Brentford Player Is Making Things Happen! 👏",
-"HILARIOUS Yaya Toure and Eden Hazard Moment 😂"
+"FPL Deadline Countdown | Last-Minute Advice | GW15"
 ]
 }
 }
