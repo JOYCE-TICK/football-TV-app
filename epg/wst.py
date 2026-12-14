@@ -105,8 +105,11 @@ def parse_card(c):
     return p1 or 'TBD', p2 or 'TBD', s1, s2, st, 0
 
 def nice(s):
-    # WST writes headings in capitals
-    return s.title().replace('Betvictor', 'BetVictor') if s.isupper() else s
+    # WST writes headings and names in capitals
+    if not s.isupper():
+        return s
+    t = re.sub(r"\b(Mc|Mac)([a-z])", lambda m: m.group(1) + m.group(2).upper(), s.title())
+    return t.replace('Betvictor', 'BetVictor').replace("'S ", "'s ")
 
 def pid(name):
     return re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-') or 'tbd'
@@ -163,6 +166,7 @@ def main():
                 if not t or not (lo <= t <= hi):
                     continue
                 p1, p2, s1, s2, st, bo = parse_card(c)
+                p1, p2 = nice(p1), nice(p2)
                 i1, i2 = pid(p1), pid(p2)
                 players[i1] = {'n': p1, 's': p1}; players[i2] = {'n': p2, 's': p2}
                 w = (i1 if s1 > s2 else i2) if st == 'post' and s1 is not None and s1 != s2 else 0
@@ -175,6 +179,9 @@ def main():
 
     if not matches and not old.get('matches'):
         raise SystemExit('No matches read from wst.tv; the page layout may have changed.')
+    bos = {(m['e'], m['r']): m['bo'] for m in matches.values() if m['bo']}   # same length for a whole round
+    for m in matches.values():
+        m['bo'] = m['bo'] or bos.get((m['e'], m['r']), 0)
     used = {m['e'] for m in matches.values()}
     who = {m[k] for m in matches.values() for k in ('p1', 'p2')}
     players = {k: v for k, v in players.items() if k in who}
