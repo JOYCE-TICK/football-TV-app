@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T10:13+00:00",
+"updated": "2026-12-14T21:01+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -9,13 +9,18 @@
 "@LaLiga": "LALIGA EA SPORTS",
 "@Ligue1": "Ligue 1 McDonald’s",
 "@Ligue1UberEats": null,
+"@NBA": "NBA",
 "@ProLeague": "Proleague",
 "@SkySportsPremierLeague": "Sky Sports Premier League",
+"@TennisTV": "Tennis TV",
 "@UEFA": "UEFA",
 "@UEFAEuropaLeague": "uefaeuropaleague",
 "@VTMGO": null,
+"@WTA": "WTA",
+"@WorldSnookerTour": "WST",
 "@belgianreddevils": null,
 "@bundesliga": "Bundesliga",
+"@eurosport": null,
 "@playsportsbe": null,
 "@premierleague": "Premier League",
 "@seriea": "Serie A"
@@ -505,6 +510,36 @@
 "url": "https://www.youtube.com/watch?v=mXslB7tABoE",
 "title": "Pulisic and McTominay Share the Glory | NAPOLI-MILAN | HIGHLIGHTS | Serie A 2026/27",
 "channel": "Serie A"
+},
+"ita.1:401875032": {
+"url": "https://www.youtube.com/watch?v=HMmq3-IwRtE",
+"title": "La Dea End Winless Run At Home | ATALANTA-GENOA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"atp:187758": {
+"url": "https://www.youtube.com/watch?v=Fqj7-Ywalrs",
+"title": "Moise Kouame Saves EIGHT Match Points vs Pierluigi Basile! | Next Gen ATP Finals 2026 Highlights",
+"channel": "Tennis TV"
+},
+"atp:187751": {
+"url": "https://www.youtube.com/watch?v=WXtZsAuV2fg",
+"title": "Landaluce Takes On Blanch For The Title 🔥🏆 | Next Gen ATP Finals Final Highlights",
+"channel": "Tennis TV"
+},
+"atp:187761": {
+"url": "https://www.youtube.com/watch?v=BnrlkfMD-LY",
+"title": "Record Breaking 43-Minute Match 😱 | Kumstat vs Basile Match Highlights",
+"channel": "Tennis TV"
+},
+"atp:187755": {
+"url": "https://www.youtube.com/watch?v=V24SOdFlxTw",
+"title": "VAR Drama In Tense Blanch vs Schwaerzler Match 👀 | Next Gen ATP Finals Match Highlights",
+"channel": "Tennis TV"
+},
+"atp:187768": {
+"url": "https://www.youtube.com/watch?v=WXtZsAuV2fg",
+"title": "Landaluce Takes On Blanch For The Title 🔥🏆 | Next Gen ATP Finals Final Highlights",
+"channel": "Tennis TV"
 }
 },
 "tried": {
@@ -613,29 +648,79 @@
 ],
 "ned.1:401875513": [
 "ESPN NL: RIVERA EINDSTATION VAN PRACHTIGE AANVAL HEERENVEEN 🤩 | Samen"
+],
+"nba:401910098": [
+"NBA: CELTICS at NETS | FULL GAME HIGHLIGHTS | December 13, 2026"
+],
+"nba:401910099": [
+"NBA: RAPTORS at THUNDER | FULL GAME HIGHLIGHTS | December 13, 202"
+],
+"nba:401910100": [
+"NBA: PISTONS at PACERS | FULL GAME HIGHLIGHTS | December 13, 2026"
+],
+"nba:401910101": [
+"NBA: ROCKETS at BULLS | FULL GAME HIGHLIGHTS | December 13, 2026"
+],
+"nba:401910102": [
+"NBA: EXTENDED: CLIPPERS at SPURS | FULL GAME HIGHLIGHTS | Decembe",
+"NBA: CLIPPERS at SPURS | FULL GAME HIGHLIGHTS | December 13, 2026"
+],
+"nba:401910103": [
+"NBA: PELICANS at KINGS | FULL GAME HIGHLIGHTS | December 13, 2026"
+],
+"nba:401910090": [
+"NBA: BUCKS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 12, 202"
+],
+"nba:401910091": [
+"NBA: HORNETS at WIZARDS | FULL GAME HIGHLIGHTS | December 12, 202"
+],
+"nba:401910092": [
+"NBA: MAGIC at 76ERS | FULL GAME HIGHLIGHTS | December 12, 2026"
+],
+"nba:401910093": [
+"NBA: WARRIORS at CAVALIERS | FULL GAME HIGHLIGHTS | December 12, "
+],
+"nba:401910094": [
+"NBA: EXTENDED: KNICKS at HEAT | FULL GAME HIGHLIGHTS | December 1",
+"NBA: KNICKS at HEAT | FULL GAME HIGHLIGHTS | December 12, 2026"
+],
+"nba:401910095": [
+"NBA: TIMBERWOLVES at SUNS | FULL GAME HIGHLIGHTS | December 12, 2"
+],
+"nba:401910096": [
+"NBA: NUGGETS at JAZZ | FULL GAME HIGHLIGHTS | December 12, 2026"
+],
+"nba:401910097": [
+"NBA: HAWKS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 12,"
+],
+"nba:401909456": [
+"NBA: EXTENDED: SPURS vs CELTICS | EMIRATES NBA CUP CHAMPIONSHIP 🏆",
+"NBA: SPURS vs CELTICS | EMIRATES NBA CUP CHAMPIONSHIP 🏆 | FULL GA"
 ]
 },
-"errors": [],
+"errors": [
+"search TBD TBD: HTTP Error 400: Bad Request {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Request contains an invalid argument.\",\n    \"errors\": [\n      {\n        \"message\": \"Request contains an invalid argument.\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"\"Man Utd have got worse\" 📉 | Carra and Mason discuss Man Utd's form, P",
+"Ryan Mason's expert analysis on Hull City’s press and defensive shape!",
+"EXCLUSIVE! Jamie Carragher meets Roberto De Zerbi | Boss | Episode 4",
 "Palace pile more misery on Pochettino! | Crystal Palace 2-1 Man Utd | ",
 "\"It is just starting to gel\" 🤝 | How far can Aston Villa go this seaso",
 "Jackson hat-trick as Villa CRUSH Coventry 🔥 | Coventry 0-6 Aston Villa",
 "\"Such a good win!\" 😁 | Martin Ødegaard delighted as Arsenal top the ta",
-"Seagulls hold on despite Toffees fight back 💪 | Brighton 2-1 Everton |",
-"Gunners top the table at Christmas! 🎄| Arsenal 4-1 Bournemouth | Premi",
-"O’Nien first PL goal denies Forest comeback win | Sunderland 2-2 Fores",
-"\"Chelsea should finish in the top four\" | Gary Neville reflects on Man"
+"Seagulls hold on despite Toffees fight back 💪 | Brighton 2-1 Everton |"
 ],
 "@premierleague": [
+"Erling Haaland’s Movement Is ELITE 🧠💡",
+"Szoboszlai OVER Haaland?! EA FC 27 TEAM OF THE YEAR Debate",
+"Florian Wirtz's Creativity Is Special! 🪄",
 "You NEED To See This Save 🤯",
 "EVERY Goal From The Weekend’s Matches | 2026/27 Premier League Highlig",
 "Martin Odegaard At His Brilliant Best ✨",
 "Thomas Frank LOVED Palace's Goals Against Man Utd 👏",
-"CLUTCH From Ronald Araujo ⏰",
-"Amazing James Trafford Double Save! 😱",
-"Can You Believe This Didn't Go In? 🍿",
-"FPL Deadline Countdown | Last-Minute Advice | GW15"
+"CLUTCH From Ronald Araujo ⏰"
 ]
 }
 }
