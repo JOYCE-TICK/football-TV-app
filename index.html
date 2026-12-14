@@ -275,7 +275,7 @@ async function snookerMatches(){
  return(j.matches||[]).filter(x=>x.t).map(x=>{const ev=E[x.e]||{};const where=[ev.v,ev.c].filter(Boolean).join(', ');
   return{id:'snooker:'+x.id,lg:'snooker',t:new Date(x.t),tbc:!!x.est,home:pl(x.p1,x.s1,x.w&&x.w===x.p1),away:pl(x.p2,x.s2,x.w&&x.w===x.p2),
    state:x.st||'pre',detail:x.st==='in'?(x.brk?'Interval':'Live'):'',round:x.r||'',grp:'snooker:'+x.e,grpN:ev.n||'Snooker',grpSub:where||'World Snooker Tour',ev:ev.n||'',
-   venue:where,city:'',note:x.bo?`Best of ${x.bo} frames`:'',bc:[],link:`https://www.snooker.org/res/index.asp?event=${encodeURIComponent(x.e)}`}});
+   venue:where,city:'',note:x.bo?`Best of ${x.bo} frames`:'',bc:[],link:`https://www.wst.tv/match-centre/${encodeURIComponent(x.id)}`}});
 }
 /* ESPN days are US Eastern; a local day D can hold matches from ESPN days D-1 and D */
 function range(){
@@ -505,7 +505,7 @@ async function openMatch(id){
  <h4>Rights holders this season</h4><div id="rights"><p class="note">Loading…</p></div>
  ${state.key?`<h4>This ${SPORTS[sp].one} (TheSportsDB)</h4><div id="tv"><p class="note">Looking up channels…</p></div>`:''}
  ${m.bc.length?`<h4>US listing (ESPN)</h4>${tvTable(new Map(m.bc.map(b=>[b.where,new Set([b.n])])))}`:''}
- <p class="note" style="margin-top:16px"><a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Search the web for channels</a>${m.link?` · <a href="${esc(m.link)}" target="_blank" rel="noopener">${sp==='snooker'?'Event on snooker.org':'Match page on ESPN'}</a>`:''}</p>`);
+ <p class="note" style="margin-top:16px"><a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Search the web for channels</a>${m.link?` · <a href="${esc(m.link)}" target="_blank" rel="noopener">${sp==='snooker'?'Match Centre on WST':'Match page on ESPN'}</a>`:''}</p>`);
  rights().then(R=>{const b=$('#rights');if(!b||cur!==m)return;const x=R[m.lg];
   b.innerHTML=x&&x.countries?`${tvTable(new Map(Object.entries(x.countries).map(([c,v])=>[c,new Set(v)])))}<p class="note">Rights holders for ${esc(LG[m.lg].n)}, ${esc(x.season)}.${x.note?' '+esc(x.note):''} The exact channel can vary per ${SPORTS[sp].one}. <a href="${esc(x.source)}" target="_blank" rel="noopener">Source</a></p>`
   :'<p class="note">No rights table for this competition yet. It can be added to rights.json in the repo.</p>'});
