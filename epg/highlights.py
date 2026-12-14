@@ -30,8 +30,13 @@ CHANNELS = {
     'uefa.euroq': ['@UEFA', '@belgianreddevils'],
     'fifa.worldq.uefa': ['@UEFA', '@belgianreddevils'],
     'fifa.friendly': ['@belgianreddevils'],
+    'nba': ['@NBA'],
+    'atp': ['@TennisTV'],
+    'wta': ['@WTA'],
+    'snooker': ['@WorldSnookerTour', '@eurosport'],
 }
-OFFICIAL_WORDS = re.compile(r'premier league|sky sports|play sports|laliga|dazn|bundesliga|ligue 1|serie a|pro league|uefa|champions league|vtm|eredivisie|espn|red devils|rode duivels|diables rouges', re.I)
+PATH = {'nba': 'basketball', 'wnba': 'basketball', 'atp': 'tennis', 'wta': 'tennis'}  # ESPN sport per league; default soccer
+OFFICIAL_WORDS = re.compile(r'premier league|sky sports|play sports|laliga|dazn|bundesliga|ligue 1|serie a|pro league|uefa|champions league|vtm|eredivisie|espn|red devils|rode duivels|diables rouges|\bnba\b|tennis tv|\bwta\b|snooker|eurosport', re.I)
 GENERIC = set('fc cf afc sc ac as fk sk kv krc rsc rc cd ud ssc sv vfl vfb tsg the and de la le el del di du der of united city real sporting club athletic atletico town county'.split())
 ALIAS = {'munchen': 'munich', 'spurs': 'tottenham', 'man': 'manchester', 'utd': 'united', 'wolves': 'wolverhampton',
          'nottm': 'nottingham', 'psg': 'paris', 'inter': 'internazionale', 'milano': 'milan', 'koln': 'cologne'}
@@ -53,9 +58,42 @@ def rfc3339(s):
     return t.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 
 def espn(lg, day):
-    url = f'https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/scoreboard?dates={day}'
-    with urllib.request.urlopen(url, timeout=30) as r:
+    url = f'https://site.api.espn.com/apis/site/v2/sports/{PATH.get(lg, "soccer")}/{lg}/scoreboard?dates={day}'
+    with urllib.request.urlopen(url, timeout=60) as r:
         return json.load(r).get('events', [])
+
+def side(c):
+    # a team, a tennis player or a doubles pair, as {displayName, shortDisplayName}
+    if c.get('team'):
+        return c['team']
+    a, ro = c.get('athlete') or {}, c.get('roster') or {}
+    name = a.get('displayName') or ro.get('displayName') or ' / '.join(x.get('displayName', '') for x in ro.get('athletes') or [])
+    return {'displayName': name, 'shortDisplayName': (name.split() or [''])[-1]}
+
+def finished(lg, day):
+    # [(key, start, home, away)] of finished matches; tennis days hold whole tournaments
+    out = []
+    for e in espn(lg, day):
+        comps = [c for g in e.get('groupings') or [] for c in g.get('competitions') or []] if PATH.get(lg) == 'tennis' else [None]
+        for c in comps:
+            st = ((c or e).get('status') or {}).get('type') or {}
+            if st.get('state') != 'post':
+                continue
+            c0 = c or (e.get('competitions') or [{}])[0]
+            cs = c0.get('competitors') or []
+            h = next((x for x in cs if x.get('homeAway') == 'home'), cs[0] if cs else {})
+            a = next((x for x in cs if x.get('homeAway') == 'away'), cs[1] if len(cs) > 1 else {})
+            out.append((f"{lg}:{(c or e)['id']}", (c or e).get('date'), side(h), side(a)))
+    return out
+
+def snooker_finished():
+    try:
+        j = json.load(open('snooker.json', encoding='utf-8'))
+    except Exception:
+        return []
+    P = j.get('players') or {}
+    nm = lambda i: {'displayName': (P.get(str(i)) or {}).get('n', ''), 'shortDisplayName': (P.get(str(i)) or {}).get('s', '')}
+    return [(f"snooker:{m['id']}", m.get('t'), nm(m['p1']), nm(m['p2'])) for m in j.get('matches') or [] if m.get('st') == 'post']
 
 def words(s):
     s = unicodedata.normalize('NFD', str(s or '')).encode('ascii', 'ignore').decode().lower().replace("'", '')
@@ -85,25 +123,21 @@ def main():
     # 1. finished matches of the last few days
     matches = []
     for lg in CHANNELS:
-        for d in range(DAYS_BACK + 1):
-            day = (now - dt.timedelta(days=d)).strftime('%Y%m%d')
-            try:
-                evs = espn(lg, day)
-            except Exception as e:
-                print('espn', lg, day, e); continue
-            for e in evs:
-                st = (e.get('status') or {}).get('type') or {}
-                if st.get('state') != 'post':
-                    continue
-                c = (e.get('competitions') or [{}])[0]
-                cs = c.get('competitors') or []
-                h = next((x for x in cs if x.get('homeAway') == 'home'), cs[0] if cs else {})
-                a = next((x for x in cs if x.get('homeAway') == 'away'), cs[1] if len(cs) > 1 else {})
-                key = f"{lg}:{e['id']}"
-                if key in found:
-                    continue
-                matches.append({'key': key, 'lg': lg, 'start': e.get('date'),
-                                'home': h.get('team', {}), 'away': a.get('team', {})})
+        if lg == 'snooker':
+            rows = snooker_finished()
+        else:
+            rows = []
+            for d in range(DAYS_BACK + 1):
+                day = (now - dt.timedelta(days=d)).strftime('%Y%m%d')
+                try:
+                    rows += finished(lg, day)
+                except Exception as e:
+                    print('espn', lg, day, e)
+        cutoff = (now - dt.timedelta(days=DAYS_BACK + 1)).strftime('%Y-%m-%d')
+        for key, start, h, a in rows:
+            if key in found or (start or '') < cutoff:
+                continue
+            matches.append({'key': key, 'lg': lg, 'start': start, 'home': h, 'away': a})
     matches = list({m['key']: m for m in matches}.values())
     print(len(matches), 'finished matches without highlights')
 
@@ -139,7 +173,7 @@ def main():
             if v['published'] < (m['start'] or '') : continue
             t = v['title']
             if not (mentions(t, hk) and mentions(t, ak)): continue
-            if re.search(r'highlight|samenvatting|résumé|resume|resumen|zusammenfassung|sintesi|hoogtepunten|all goals|goals', t, re.I) is None:
+            if re.search(r'highlight|samenvatting|résumé|resume|resumen|zusammenfassung|sintesi|hoogtepunten|all goals|goals|extended|best shots', t, re.I) is None:
                 continue
             out.append(v)
         return out
