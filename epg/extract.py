@@ -2,8 +2,10 @@
 """Turn the grabbed XMLTV guide into a compact tv.json for the app.
 
 Keeps programmes that look like a match broadcast: a title or subtitle with two
-sides ("A - B", "A v B", "A vs B", "A x B"), or a 90-200 minute slot (listings titled
-only with the competition carry the teams in the description). The app does the matching against fixtures.
+sides ("A - B", "A v B", "A vs B", "A x B", "A @ B"), or a 90-200 minute slot (listings titled
+only with the competition carry the teams in the description). Also keeps tennis, snooker and
+basketball listings of any length (tournament sessions run for hours; players are named in the
+description). The app does the matching against fixtures.
 """
 import json, re, sys, datetime as dt
 import xml.etree.ElementTree as ET
@@ -13,7 +15,8 @@ COUNTRY = {
     'es': 'Spain', 'il': 'Israel', 'de': 'Germany / Austria (Sky)', 'it': 'Italy (Sky)',
     'int': 'beIN Sports (MENA)', 'us': 'beIN Sports (USA)',
 }
-SIDES = re.compile(r'\S\s+(-|–|—|v|vs\.?|x|contre|gegen|tegen)\s+\S', re.I)
+SIDES = re.compile(r'\S\s+(-|–|—|v|vs\.?|x|@|contre|gegen|tegen)\s+\S', re.I)
+SPORT = re.compile(r'tennis|tenis|טניס|\batp\b|\bwta\b|wimbledon|roland|davis cup|billie jean|snooker|סנוקר|\bnba\b|\bwnba\b|basket|כדורסל', re.I)
 
 def ts(s):
     s = s.strip()
@@ -49,8 +52,9 @@ def main(src, dst):
             two_sides = SIDES.search(title) or SIDES.search(sub)
             # Listings titled only with the competition ("Premier League") carry the teams in the description.
             desc_sides = not two_sides and 90 <= mins <= 200
-            if two_sides or desc_sides:
-                extra = sub if sub else ('' if two_sides else desc[:120])
+            other = not two_sides and mins <= 720 and SPORT.search(' '.join((title, sub, desc)))
+            if two_sides or desc_sides or other:
+                extra = ' '.join(x for x in (sub, desc[:240] if other else '') if x) if other else (sub if sub else ('' if two_sides else desc[:120]))
                 progs.append([el.get('channel'), int(a.timestamp() // 60), int(b.timestamp() // 60), title, extra])
             el.clear()
     used = {p[0] for p in progs}
