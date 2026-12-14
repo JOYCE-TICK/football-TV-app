@@ -47,12 +47,13 @@
         "Premier Sports"
       ],
       "Israel": [
-        "Charlton"
+        "Charlton (Sport 1)"
       ],
       "United States": [
         "NBC Sports"
       ]
-    }
+    },
+    "israel_source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel"
   },
   "uefa.champions": {
     "season": "2026/27",
@@ -113,14 +114,16 @@
         "Virgin Media"
       ],
       "Israel": [
-        "The Sports Channel"
+        "The Sports Channel (Sport 5)"
       ],
       "United States": [
         "Paramount+",
         "TUDN",
         "DAZN"
       ]
-    }
+    },
+    "note": "Israel: DAZN from 2027/28.",
+    "israel_source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel"
   },
   "esp.1": {
     "season": "current listing (season not stated by source)",
@@ -169,8 +172,12 @@
       ],
       "United States": [
         "ESPN"
+      ],
+      "Israel": [
+        "ONE"
       ]
-    }
+    },
+    "israel_source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel"
   },
   "ger.1": {
     "season": "2026/27",
@@ -194,8 +201,12 @@
         "USA Network",
         "Fandango (free stream)",
         "Telemundo / Universo / Peacock (Spanish)"
+      ],
+      "Israel": [
+        "Sport 1"
       ]
-    }
+    },
+    "israel_source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel"
   },
   "uefa.nations": {
     "season": "2026/27",
@@ -269,15 +280,15 @@
         "Virgin Media Ireland"
       ],
       "Israel": [
-        "sport1",
-        "The Sports Channel"
+        "The Sports Channel (Sport 5)"
       ],
       "United States": [
         "FOX Sports",
         "FuboTV",
         "ViX"
       ]
-    }
+    },
+    "israel_source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel"
   },
   "nba": {
     "season": "2025/26",
@@ -314,9 +325,13 @@
         "ESPN / ABC",
         "NBC / Peacock",
         "Prime Video"
+      ],
+      "Israel": [
+        "The Sports Channel (Sport 5)"
       ]
     },
-    "note": "Prime Video carries NBA League Pass internationally."
+    "note": "Prime Video carries NBA League Pass internationally.",
+    "israel_source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel"
   },
   "atp": {
     "season": "2026",
@@ -343,9 +358,13 @@
       ],
       "United States": [
         "Tennis Channel"
+      ],
+      "Israel": [
+        "Eurosport"
       ]
     },
-    "note": "Masters 1000 and 500 events. Grand Slams have their own broadcasters. From January 2027 RTL Play has the ATP Tour in French-speaking Belgium; beIN Sports takes over in France from 2028."
+    "note": "Masters 1000 and 500 events. Grand Slams have their own broadcasters. From January 2027 RTL Play has the ATP Tour in French-speaking Belgium; beIN Sports takes over in France from 2028.",
+    "israel_source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel"
   },
   "wta": {
     "season": "2026",
@@ -362,9 +381,14 @@
       ],
       "Ireland": [
         "Sky Sports"
+      ],
+      "Israel": [
+        "Eurosport",
+        "Sport 1 (some events)"
       ]
     },
-    "note": "Grand Slams have their own broadcasters."
+    "note": "Grand Slams have their own broadcasters.",
+    "israel_source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel"
   },
   "snooker": {
     "season": "2025/26 – 2030/31",
@@ -406,5 +430,169 @@
       ]
     },
     "note": "Eurosport/HBO Max hold the World Snooker Tour across Europe."
+  },
+  "eng.2": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "Sport 1"
+      ]
+    }
+  },
+  "esp.copa_del_rey": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "Sport 1"
+      ]
+    }
+  },
+  "ger.dfb_pokal": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "Sport 1"
+      ]
+    }
+  },
+  "ita.1": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "ONE 2"
+      ]
+    }
+  },
+  "fra.coupe_de_france": {
+    "season": "2026/27 (Israel)",
+    "source": "https://sport1.maariv.co.il/world-football/Ligue1",
+    "countries": {
+      "Israel": [
+        "Sport 1"
+      ]
+    }
+  },
+  "bel.1": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "Sport 1"
+      ]
+    }
+  },
+  "ned.1": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "Sport 1"
+      ]
+    }
+  },
+  "por.1": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "Sport 1"
+      ]
+    }
+  },
+  "tur.1": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "Sport 1"
+      ]
+    }
+  },
+  "bra.1": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "Sport 1"
+      ]
+    }
+  },
+  "arg.1": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "Sport 1"
+      ]
+    }
+  },
+  "usa.1": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "Apple TV"
+      ]
+    }
+  },
+  "conmebol.libertadores": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "Sport 1"
+      ]
+    }
+  },
+  "uefa.europa": {
+    "season": "2026/27 (Israel)",
+    "source": "https://www.jfeed.com/sports/to1ot6",
+    "countries": {
+      "Israel": [
+        "Charlton (Sport 1)"
+      ]
+    },
+    "note": "Israel: DAZN from 2027/28."
+  },
+  "uefa.europa.conf": {
+    "season": "2026/27 (Israel)",
+    "source": "https://www.jfeed.com/sports/to1ot6",
+    "countries": {
+      "Israel": [
+        "Charlton (Sport 1)"
+      ]
+    },
+    "note": "Israel: DAZN from 2027/28."
+  },
+  "uefa.euroq": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "The Sports Channel (Sport 5)"
+      ]
+    }
+  },
+  "fifa.worldq.uefa": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "The Sports Channel (Sport 5)"
+      ]
+    }
+  },
+  "caf.nations": {
+    "season": "2026/27 (Israel)",
+    "source": "https://en.everybodywiki.com/Sports_broadcasting_contracts_in_Israel",
+    "countries": {
+      "Israel": [
+        "The Sports Channel (Sport 5)"
+      ]
+    }
   }
 }

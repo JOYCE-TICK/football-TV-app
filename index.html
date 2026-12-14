@@ -200,7 +200,8 @@ for(const k in SPORTS)if(!seenSp.includes(k))SPORTS[k].def.forEach(x=>sel.add(x)
 store.set('sports',Object.keys(SPORTS));store.set('sel',[...sel]);
 
 const state={sport:SPORTS[store.get('sport')]?store.get('sport'):'football',view:store.get('view','day'),date:startOfDay(new Date()),sel,key:store.get('key',''),
- pin:store.get('pin','Belgium, France, Netherlands, United Kingdom, England'),teams:store.get('teams',{}),showHidden:false,ytpkg:store.get('ytpkg','com.vanced.android.youtube')};
+ pin:store.get('pin','Belgium, Israel, France, Netherlands, United Kingdom, England'),teams:store.get('teams',{}),showHidden:false,ytpkg:store.get('ytpkg','com.vanced.android.youtube')};
+if(!store.get('pinIL',false)){if(!/israel/i.test(state.pin))state.pin=state.pin.replace(/^\s*([^,]+)/,'$1, Israel');store.set('pin',state.pin);store.set('pinIL',true)}
 const S=()=>SPORTS[state.sport];
 const tk=t=>t.id||t.name;
 const tState=t=>state.teams[tk(t)]?.s||'';
@@ -388,11 +389,16 @@ fetch('tv.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j
 const ALIAS={munchen:'munich',monaco:'monaco',milano:'milan',napoli:'naples',roma:'rome',lisboa:'lisbon',sevilla:'seville',koln:'cologne',torino:'turin',
  brugge:'bruges',antwerpen:'antwerp',anvers:'antwerp',gand:'gent',ghent:'gent',luik:'liege',praha:'prague',kobenhavn:'copenhagen',bergamo:'atalanta',
  psg:'paris',spurs:'tottenham',man:'manchester',utd:'united',nottm:'nottingham',wolves:'wolverhampton',bham:'birmingham',mboro:'middlesbrough',boro:'middlesbrough',palace:'palace',athenes:'athens',belgie:'belgium',belgique:'belgium'};
+/* Israeli TV guides write NBA teams in Hebrew */
+Object.assign(ALIAS,Object.fromEntries(Object.entries({lakers:'לייקרס ליקרס',clippers:'קליפרס',warriors:'ווריורס וריורס גולדן',celtics:'סלטיקס',knicks:'ניקס',nets:'נטס',bulls:'בולס',heat:'היט',bucks:'באקס',
+ '76ers':'סיקסרס',raptors:'ראפטורס',cavaliers:'קאבלירס קאבס',nuggets:'נאגטס',suns:'סאנס',mavericks:'מאבריקס מאבס',spurs:'ספרס',rockets:'רוקטס',grizzlies:'גריזליס',pelicans:'פליקנס',thunder:'תאנדר תנדר',
+ jazz:'גאז',blazers:'בלייזרס',kings:'קינגס',timberwolves:'טימברוולבס וולבס',hawks:'הוקס',hornets:'הורנטס',magic:'מגיק',pistons:'פיסטונס',pacers:'פייסרס',wizards:'וויזארדס ויזארדס'})
+ .flatMap(([en,he])=>he.split(' ').map(h=>[h,ALIAS[en]||en]))));
 const GENERIC=new Set('united city real sporting club athletic atletico town county rovers wanderers albion saint olympique racing stade union deportivo fc cf afc sc ac as fk sk kv krc rsc rc cd ud ssc sv vfl vfb tsg the and de la le el del di du der of royal los san new state golden van von da'.split(' '));
 /* words that say a listing is about a sport, and tournament-name words too common to identify one */
 const SPORTWORD={tennis:/tennis|tenis|טניס|\batp\b|\bwta\b|wimbledon|roland|billie jean|davis cup/i,snooker:/snooker|סנוקר/i,nba:/\bnba\b|basket|כדורסל/i};
 const EVGEN=new Set('open atp wta tour masters championship championships cup finals final next gen international world series grand prix classic snooker tennis the and of de tournament trophy women men mens womens singles doubles'.split(' '));
-const words=s=>String(s||'').replace(/['’]/g,'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^\p{L}\p{N} ]/gu,' ').split(/\s+/).filter(Boolean).map(w=>ALIAS[w]||w);
+const words=s=>String(s||'').replace(/['’׳״"]/g,'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^\p{L}\p{N} ]/gu,' ').split(/\s+/).filter(Boolean).map(w=>ALIAS[w]||w);
 const NAT={england:['engeland','angleterre','inglaterra','inghilterra','אנגליה'],scotland:['schotland','ecosse','escocia','scozia','schottland','סקוטלנד'],
  wales:['pays de galles','gales','galles','ויילס'],'northern ireland':['noord ierland','irlande du nord','irlanda del norte','nordirland','צפון אירלנד'],
  'republic of ireland':['ireland','ierland','irlande','irlanda','irland','אירלנד']};
@@ -507,7 +513,7 @@ async function openMatch(id){
  ${m.bc.length?`<h4>US listing (ESPN)</h4>${tvTable(new Map(m.bc.map(b=>[b.where,new Set([b.n])])))}`:''}
  <p class="note" style="margin-top:16px"><a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Search the web for channels</a>${m.link?` · <a href="${esc(m.link)}" target="_blank" rel="noopener">${sp==='snooker'?'Match Centre on WST':'Match page on ESPN'}</a>`:''}</p>`);
  rights().then(R=>{const b=$('#rights');if(!b||cur!==m)return;const x=R[m.lg];
-  b.innerHTML=x&&x.countries?`${tvTable(new Map(Object.entries(x.countries).map(([c,v])=>[c,new Set(v)])))}<p class="note">Rights holders for ${esc(LG[m.lg].n)}, ${esc(x.season)}.${x.note?' '+esc(x.note):''} The exact channel can vary per ${SPORTS[sp].one}. <a href="${esc(x.source)}" target="_blank" rel="noopener">Source</a></p>`
+  b.innerHTML=x&&x.countries?`${tvTable(new Map(Object.entries(x.countries).map(([c,v])=>[c,new Set(v)])))}<p class="note">Rights holders for ${esc(LG[m.lg].n)}, ${esc(x.season)}.${x.note?' '+esc(x.note):''} The exact channel can vary per ${SPORTS[sp].one}. <a href="${esc(x.source)}" target="_blank" rel="noopener">Source</a>${x.israel_source?` · <a href="${esc(x.israel_source)}" target="_blank" rel="noopener">Israel source</a>`:''}</p>`
   :'<p class="note">No rights table for this competition yet. It can be added to rights.json in the repo.</p>'});
  if(!state.key)return;
  try{const by=await tvFor(m);
