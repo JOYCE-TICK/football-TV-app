@@ -69,7 +69,24 @@ def parse_card(c):
     rest = [l for l in lines if not re.fullmatch(r'match centre|live now|live', l, re.I)]
     while rest and re.fullmatch(r'\d{1,2}:\d{2}|match\s*\d+|' + DATE, rest[0], re.I):
         rest = rest[1:]
+    rest = [l for l in rest if not re.search(r'stream|watch|option|ticket|highlight', l, re.I)]
     s1 = s2 = None
+    bo = 0
+    fi = next((i for i, l in enumerate(rest) if re.fullmatch(r'frames', l, re.I)), None)
+    if fi is not None:   # live card: "Frames 1 (7) 3 Points 45 5" between the players
+        nums = rest[fi + 1:fi + 4]
+        try:
+            s1, s2 = int(nums[0]), int(nums[-1])
+            bo = int(re.sub(r'\D', '', nums[1]) or 0) if len(nums) == 3 and '(' in nums[1] else 0
+        except (ValueError, IndexError):
+            pass
+        after = rest[fi + 4:]
+        pi = next((i for i, l in enumerate(after) if re.fullmatch(r'points', l, re.I)), None)
+        if pi is not None:
+            after = after[pi + 1:]
+        while after and re.fullmatch(r'\d{1,3}', after[0]):
+            after = after[1:]
+        return ' '.join(rest[:fi]).strip() or 'TBD', ' '.join(after).strip() or 'TBD', s1, s2, 'in' if live or s1 is not None else 'pre', bo
     for i in range(len(rest) - 1):
         if re.fullmatch(r'\d{1,2}', rest[i]) and re.fullmatch(r'\d{1,2}', rest[i + 1]):
             s1, s2 = int(rest[i]), int(rest[i + 1]); left, right = rest[:i], rest[i + 2:]; break
@@ -85,7 +102,11 @@ def parse_card(c):
     st = 'in' if live else ('post' if done or (s1 is not None and s1 != s2 and not re.search(r'upcoming', c.get('status', ''), re.I)) else 'pre')
     if st == 'post' and s1 is None:
         st = 'pre'
-    return p1 or 'TBD', p2 or 'TBD', s1, s2, st
+    return p1 or 'TBD', p2 or 'TBD', s1, s2, st, 0
+
+def nice(s):
+    # WST writes headings in capitals
+    return s.title().replace('Betvictor', 'BetVictor') if s.isupper() else s
 
 def pid(name):
     return re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-') or 'tbd'
@@ -135,17 +156,17 @@ def main():
                 cards = pg.evaluate(MATCHES_JS)
             except Exception as ex:
                 print('event', name, ex); continue
-            events[eid] = {'n': name, 'v': '', 'c': where}
+            events[eid] = {'n': nice(name), 'v': '', 'c': where}
             kept = 0
             for c in cards:
                 t = match_time(c['lines'], start)
                 if not t or not (lo <= t <= hi):
                     continue
-                p1, p2, s1, s2, st = parse_card(c)
+                p1, p2, s1, s2, st, bo = parse_card(c)
                 i1, i2 = pid(p1), pid(p2)
                 players[i1] = {'n': p1, 's': p1}; players[i2] = {'n': p2, 's': p2}
                 w = (i1 if s1 > s2 else i2) if st == 'post' and s1 is not None and s1 != s2 else 0
-                matches[c['id']] = {'id': c['id'], 'e': eid, 'r': c.get('round', ''), 'bo': 0, 'p1': i1, 'p2': i2,
+                matches[c['id']] = {'id': c['id'], 'e': eid, 'r': nice(c.get('round', '')), 'bo': bo, 'p1': i1, 'p2': i2,
                                     's1': s1 if s1 is not None else '', 's2': s2 if s2 is not None else '', 'w': w,
                                     't': t.strftime('%Y-%m-%dT%H:%M:%SZ'), 'est': False, 'st': st, 'brk': False}
                 kept += 1
@@ -155,6 +176,8 @@ def main():
     if not matches and not old.get('matches'):
         raise SystemExit('No matches read from wst.tv; the page layout may have changed.')
     used = {m['e'] for m in matches.values()}
+    who = {m[k] for m in matches.values() for k in ('p1', 'p2')}
+    players = {k: v for k, v in players.items() if k in who}
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump({'updated': now.isoformat(timespec='minutes'), 'source': 'wst.tv',
                    'events': {k: v for k, v in events.items() if k in used},

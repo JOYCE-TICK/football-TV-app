@@ -261,7 +261,7 @@ async function fetchTennisDay(lg,day){
  for(const e of j.events||[])for(const g of e.groupings||[])for(const c of g.competitions||[])if(c.date||c.startDate)data.push(normTennis(e,g,c,lg));
  cache.set(k,{at:Date.now(),data});return data;
 }
-/* ---- snooker.json, written by the repo's Snooker job from the snooker.org API ---- */
+/* ---- snooker.json, written by the repo's Snooker job from wst.tv ---- */
 let snP=null,snAt=0;
 function snookerJson(){
  if(!snP||Date.now()-snAt>300000){snAt=Date.now();snP=fetch('snooker.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(new Error(r.status))).catch(e=>{snP=null;throw e})}
