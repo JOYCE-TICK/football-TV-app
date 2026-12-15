@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T21:01+00:00",
+"updated": "2026-12-15T07:57+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -540,6 +540,16 @@
 "url": "https://www.youtube.com/watch?v=WXtZsAuV2fg",
 "title": "Landaluce Takes On Blanch For The Title 🔥🏆 | Next Gen ATP Finals Final Highlights",
 "channel": "Tennis TV"
+},
+"esp.1:401882772": {
+"url": "https://www.youtube.com/watch?v=juKx5iKW-Hg",
+"title": "RCD ESPANYOL 1 - 1 CELTA | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ita.1:401874783": {
+"url": "https://www.youtube.com/watch?v=irTuvFKMtnk",
+"title": "Absolute Scenes in Turin | JUVENTUS-MONZA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
 }
 },
 "tried": {
@@ -607,6 +617,9 @@
 "fifa.friendly:401930977": 1
 },
 "blocked_in_BE": {
+"eng.1:401879205": [
+"Sky Sports Premier League: GOOOOOD win for Tigers over toothless Tottenham! 🎭 | Hull 2-"
+],
 "eng.1:401878746": [
 "Sky Sports Premier League: Gunners top the table at Christmas! 🎄| Arsenal 4-1 Bournemou"
 ],
@@ -629,7 +642,7 @@
 "Sky Sports Premier League: Fernandez-Pardo BEAUTY and brace! 🤩 | Ipswich 0-3 Newcastle "
 ],
 "eng.1:401878743": [
-"Sky Sports Premier League: Lillywhites hold Reds to Anfield stalemate! 🤝 | Liverpool 0-"
+"Sky Sports Premier League: Leeds hold Reds to Anfield stalemate! 🤝 | Liverpool 0-0 Leed"
 ],
 "eng.1:401878742": [
 "Sky Sports Premier League: Chaotic six-goal thriller at the Etihad! 🔥 | Man City 3-3 Ch"
@@ -648,6 +661,38 @@
 ],
 "ned.1:401875513": [
 "ESPN NL: RIVERA EINDSTATION VAN PRACHTIGE AANVAL HEERENVEEN 🤩 | Samen"
+],
+"nba:401910104": [
+"NBA: RAPTORS at HORNETS | FULL GAME HIGHLIGHTS | December 14, 202"
+],
+"nba:401910105": [
+"NBA: EXTENDED: NETS at PISTONS | FULL GAME HIGHLIGHTS | December ",
+"NBA: NETS at PISTONS | FULL GAME HIGHLIGHTS | December 14, 2026"
+],
+"nba:401910106": [
+"NBA: 76ERS at MAGIC | FULL GAME HIGHLIGHTS | December 14, 2026"
+],
+"nba:401910107": [
+"NBA: WIZARDS at CELTICS | FULL GAME HIGHLIGHTS | December 14, 202"
+],
+"nba:401910108": [
+"NBA: HEAT at BULLS | FULL GAME HIGHLIGHTS | December 14, 2026"
+],
+"nba:401910109": [
+"NBA: BUCKS at MAVERICKS | FULL GAME HIGHLIGHTS | December 14, 202"
+],
+"nba:401910110": [
+"NBA: EXTENDED: WARRIORS at GRIZZLIES | FULL GAME HIGHLIGHTS | Dec",
+"NBA: WARRIORS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 14, "
+],
+"nba:401910111": [
+"NBA: KNICKS at ROCKETS | FULL GAME HIGHLIGHTS | December 14, 2026"
+],
+"nba:401910112": [
+"NBA: HAWKS at SUNS | FULL GAME HIGHLIGHTS | December 14, 2026"
+],
+"nba:401910113": [
+"NBA: TIMBERWOLVES at JAZZ | FULL GAME HIGHLIGHTS | December 14, 2"
 ],
 "nba:401910098": [
 "NBA: CELTICS at NETS | FULL GAME HIGHLIGHTS | December 13, 2026"
@@ -668,13 +713,11 @@
 "nba:401910103": [
 "NBA: PELICANS at KINGS | FULL GAME HIGHLIGHTS | December 13, 2026"
 ],
-"nba:401910090": [
-"NBA: BUCKS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 12, 202"
-],
 "nba:401910091": [
 "NBA: HORNETS at WIZARDS | FULL GAME HIGHLIGHTS | December 12, 202"
 ],
 "nba:401910092": [
+"NBA: 76ERS at MAGIC | FULL GAME HIGHLIGHTS | December 14, 2026",
 "NBA: MAGIC at 76ERS | FULL GAME HIGHLIGHTS | December 12, 2026"
 ],
 "nba:401910093": [
@@ -692,10 +735,6 @@
 ],
 "nba:401910097": [
 "NBA: HAWKS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 12,"
-],
-"nba:401909456": [
-"NBA: EXTENDED: SPURS vs CELTICS | EMIRATES NBA CUP CHAMPIONSHIP 🏆",
-"NBA: SPURS vs CELTICS | EMIRATES NBA CUP CHAMPIONSHIP 🏆 | FULL GA"
 ]
 },
 "errors": [
@@ -703,24 +742,24 @@
 ],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
-"\"Man Utd have got worse\" 📉 | Carra and Mason discuss Man Utd's form, P",
-"Ryan Mason's expert analysis on Hull City’s press and defensive shape!",
-"EXCLUSIVE! Jamie Carragher meets Roberto De Zerbi | Boss | Episode 4",
-"Palace pile more misery on Pochettino! | Crystal Palace 2-1 Man Utd | ",
-"\"It is just starting to gel\" 🤝 | How far can Aston Villa go this seaso",
-"Jackson hat-trick as Villa CRUSH Coventry 🔥 | Coventry 0-6 Aston Villa",
-"\"Such a good win!\" 😁 | Martin Ødegaard delighted as Arsenal top the ta",
-"Seagulls hold on despite Toffees fight back 💪 | Brighton 2-1 Everton |"
+"\"It's his job!\" 😅 McBurnie not giving too much praise to Tzolakis for ",
+"Oli McBurnie reveals the story behind *that* Jamie O'Hara mask 😂",
+"\"I was the new James Bond!\" 😅 Hull's Matt Crooks on his yellow card ac",
+"\"We gave Hull a big gift for Christmas\" 😬 | Roberto De Zerbi on Spurs'",
+"Oli McBurnie’s HILARIOUS post-match interview as he explains O'Hara ma",
+"GOOOOOD win for Tigers over toothless Tottenham! 🎭 | Hull 2-0 Spurs | ",
+"Have Man United gotten worse under Pochettino 🔍🔴 #manchesterunited #po",
+"\"Man Utd have got worse\" 📉 | Carra and Mason discuss Man Utd's form, P"
 ],
 "@premierleague": [
+"Incredible Last-Minute Emi Martinez Save v Man City! 🇦🇷🧤",
 "Erling Haaland’s Movement Is ELITE 🧠💡",
 "Szoboszlai OVER Haaland?! EA FC 27 TEAM OF THE YEAR Debate",
 "Florian Wirtz's Creativity Is Special! 🪄",
 "You NEED To See This Save 🤯",
 "EVERY Goal From The Weekend’s Matches | 2026/27 Premier League Highlig",
 "Martin Odegaard At His Brilliant Best ✨",
-"Thomas Frank LOVED Palace's Goals Against Man Utd 👏",
-"CLUTCH From Ronald Araujo ⏰"
+"Thomas Frank LOVED Palace's Goals Against Man Utd 👏"
 ]
 }
 }
