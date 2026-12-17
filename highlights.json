@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T23:14+00:00",
+"updated": "2026-12-17T06:36+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -635,18 +635,6 @@
 "eng.1:401879207": [
 "Sky Sports Premier League: Palace pile more misery on Pochettino! | Crystal Palace 2-1 "
 ],
-"eng.1:401879206": [
-"Sky Sports Premier League: Bees cruise to victory in west London derby! 💪| Fulham 0-2 B"
-],
-"eng.1:401878744": [
-"Sky Sports Premier League: Fernandez-Pardo BEAUTY and brace! 🤩 | Ipswich 0-3 Newcastle "
-],
-"eng.1:401878743": [
-"Sky Sports Premier League: Leeds hold Reds to Anfield stalemate! 🤝 | Liverpool 0-0 Leed"
-],
-"eng.1:401878742": [
-"Sky Sports Premier League: Chaotic six-goal thriller at the Etihad! 🔥 | Man City 3-3 Ch"
-],
 "ned.1:401875514": [
 "ESPN NL: 🎯 HATTRICKHELD RICARDO PEPI de GROTE man voor PSV 🇺🇸 | Samen"
 ],
@@ -659,8 +647,45 @@
 "ned.1:401875520": [
 "ESPN NL: BRANDT RONDT AF na FRAAIE COMBINATIE met ASSISTKONING GLOUKH"
 ],
-"ned.1:401875513": [
-"ESPN NL: RIVERA EINDSTATION VAN PRACHTIGE AANVAL HEERENVEEN 🤩 | Samen"
+"nba:401910117": [
+"NBA: EXTENDED: WIZARDS at CELTICS | FULL GAME HIGHLIGHTS | Decemb",
+"NBA: WIZARDS at CELTICS | FULL GAME HIGHLIGHTS | December 16, 202"
+],
+"nba:401910118": [
+"NBA: CLIPPERS at HORNETS | FULL GAME HIGHLIGHTS | December 16, 20"
+],
+"nba:401910119": [
+"NBA: SUNS at PISTONS | FULL GAME HIGHLIGHTS | December 16, 2026"
+],
+"nba:401910120": [
+"NBA: WARRIORS at PACERS | FULL GAME HIGHLIGHTS | December 16, 202"
+],
+"nba:401910121": [
+"NBA: CAVALIERS at MAGIC | FULL GAME HIGHLIGHTS | December 16, 202"
+],
+"nba:401910122": [
+"NBA: MAVERICKS at NETS | FULL GAME HIGHLIGHTS | December 16, 2026"
+],
+"nba:401910123": [
+"NBA: SPURS at RAPTORS | FULL GAME HIGHLIGHTS | December 16, 2026"
+],
+"nba:401910124": [
+"NBA: JAZZ at BULLS | FULL GAME HIGHLIGHTS | December 16, 2026"
+],
+"nba:401910125": [
+"NBA: HEAT at GRIZZLIES | FULL GAME HIGHLIGHTS | December 16, 2026"
+],
+"nba:401910126": [
+"NBA: KNICKS at PELICANS | FULL GAME HIGHLIGHTS | December 16, 202"
+],
+"nba:401910127": [
+"NBA: KINGS at THUNDER | FULL GAME HIGHLIGHTS | December 16, 2026"
+],
+"nba:401910128": [
+"NBA: BUCKS at ROCKETS | FULL GAME HIGHLIGHTS | December 16, 2026"
+],
+"nba:401910129": [
+"NBA: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 16,"
 ],
 "nba:401910115": [
 "NBA: SPURS at CAVALIERS | FULL GAME HIGHLIGHTS | December 15, 202"
@@ -668,17 +693,13 @@
 "nba:401910116": [
 "NBA: NUGGETS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 1"
 ],
-"nba:401910104": [
-"NBA: RAPTORS at HORNETS | FULL GAME HIGHLIGHTS | December 14, 202"
-],
 "nba:401910105": [
 "NBA: EXTENDED: NETS at PISTONS | FULL GAME HIGHLIGHTS | December ",
 "NBA: NETS at PISTONS | FULL GAME HIGHLIGHTS | December 14, 2026"
 ],
-"nba:401910106": [
-"NBA: 76ERS at MAGIC | FULL GAME HIGHLIGHTS | December 14, 2026"
-],
 "nba:401910107": [
+"NBA: EXTENDED: WIZARDS at CELTICS | FULL GAME HIGHLIGHTS | Decemb",
+"NBA: WIZARDS at CELTICS | FULL GAME HIGHLIGHTS | December 16, 202",
 "NBA: WIZARDS at CELTICS | FULL GAME HIGHLIGHTS | December 14, 202"
 ],
 "nba:401910108": [
@@ -702,28 +723,6 @@
 ],
 "nba:401910114": [
 "NBA: PELICANS at LAKERS | FULL GAME HIGHLIGHTS | December 14, 202"
-],
-"nba:401910098": [
-"NBA: CELTICS at NETS | FULL GAME HIGHLIGHTS | December 13, 2026"
-],
-"nba:401910099": [
-"NBA: RAPTORS at THUNDER | FULL GAME HIGHLIGHTS | December 13, 202"
-],
-"nba:401910100": [
-"NBA: PISTONS at PACERS | FULL GAME HIGHLIGHTS | December 13, 2026"
-],
-"nba:401910101": [
-"NBA: ROCKETS at BULLS | FULL GAME HIGHLIGHTS | December 13, 2026"
-],
-"nba:401910102": [
-"NBA: EXTENDED: CLIPPERS at SPURS | FULL GAME HIGHLIGHTS | Decembe",
-"NBA: CLIPPERS at SPURS | FULL GAME HIGHLIGHTS | December 13, 2026"
-],
-"nba:401910103": [
-"NBA: PELICANS at KINGS | FULL GAME HIGHLIGHTS | December 13, 2026"
-],
-"nba:401910092": [
-"NBA: 76ERS at MAGIC | FULL GAME HIGHLIGHTS | December 14, 2026"
 ]
 },
 "errors": [
