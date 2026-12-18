@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T19:16+00:00",
+"updated": "2026-12-18T23:53+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -550,6 +550,21 @@
 "url": "https://www.youtube.com/watch?v=irTuvFKMtnk",
 "title": "Absolute Scenes in Turin | JUVENTUS-MONZA | HIGHLIGHTS | Serie A 2026/27",
 "channel": "Serie A"
+},
+"ger.1:401884700": {
+"url": "https://www.youtube.com/watch?v=AQIZOXaqyMU",
+"title": "Bayern Are BACK On Track! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ita.1:401875016": {
+"url": "https://www.youtube.com/watch?v=ZFhFniGKsMY",
+"title": "Game, Set and Match Lazio | FROSINONE-LAZIO | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401874996": {
+"url": "https://www.youtube.com/watch?v=E3Wwx_HwXUk",
+"title": "The Nerazzurri Strike Five in Lecce | LECCE-INTER | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
 }
 },
 "tried": {
@@ -619,6 +634,9 @@
 "blocked_in_BE": {
 "eng.1:401879205": [
 "Sky Sports Premier League: GOOOOOD win for Tigers over toothless Tottenham! 🎭 | Hull 2-"
+],
+"ned.1:401875503": [
+"ESPN NL: AANVAL UIT HET BOEKJE IN DEGRADATIEKRAKER 👏📚 | Samenvatting "
 ],
 "nba:401910130": [
 "NBA: TRAIL BLAZERS at PACERS | FULL GAME HIGHLIGHTS | December 17"
