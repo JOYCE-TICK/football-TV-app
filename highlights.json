@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T12:45+00:00",
+"updated": "2026-12-19T18:48+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -565,6 +565,31 @@
 "url": "https://www.youtube.com/watch?v=E3Wwx_HwXUk",
 "title": "The Nerazzurri Strike Five in Lecce | LECCE-INTER | HIGHLIGHTS | Serie A 2026/27",
 "channel": "Serie A"
+},
+"eng.1:401879199": {
+"url": "https://www.youtube.com/watch?v=8EP1SlUK30Q",
+"title": "Man. City temt de tijgers van Hull - Samenvatting: Man. City - Hull",
+"channel": "Play Sports"
+},
+"esp.1:401882758": {
+"url": "https://www.youtube.com/watch?v=gyEHoBaiuxs",
+"title": "SEVILLA FC 4 - 0 R. RACING CLUB | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882757": {
+"url": "https://www.youtube.com/watch?v=IpONJxvZPp4",
+"title": "VALENCIA CF 0 - 2 RCD ESPANYOL | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ger.1:401884698": {
+"url": "https://www.youtube.com/watch?v=qqgTYCGf1Hk",
+"title": "Leverkusen Run Riot! | BAYER 04 LEVERKUSEN - EINTRACHT FRANKFURT | Highlights | MD 14 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ita.1:401874973": {
+"url": "https://www.youtube.com/watch?v=qHqI_EFffkY",
+"title": "Wild Turnaround In Emilian Derby! | SASSUOLO-PARMA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
 }
 },
 "tried": {
@@ -629,9 +654,19 @@
 "eng.1:401879207": 2,
 "ned.1:401875520": 2,
 "bel.1:401878917": 2,
-"fifa.friendly:401930977": 1
+"fifa.friendly:401930977": 1,
+"wta:187617": 1,
+"ned.1:401875511": 1,
+"eng.1:401878740": 1,
+"eng.1:401879201": 1
 },
 "blocked_in_BE": {
+"eng.1:401879203": [
+"Sky Sports Premier League: Barnes brace as Magpies thump 10-player Bees! | Brentford 1-"
+],
+"eng.1:401879201": [
+"Sky Sports Premier League: Calvert-Lewin brace & Robinson sent off! 👀 | Leeds 3-0 Fulha"
+],
 "ned.1:401875503": [
 "ESPN NL: AANVAL UIT HET BOEKJE IN DEGRADATIEKRAKER 👏📚 | Samenvatting "
 ],
@@ -713,19 +748,17 @@
 "NBA: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 16,"
 ]
 },
-"errors": [
-"search TBD TBD: HTTP Error 400: Bad Request {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Request contains an invalid argument.\",\n    \"errors\": [\n      {\n        \"message\": \"Request contains an invalid argument.\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
-],
+"errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"Calvert-Lewin brace & Robinson sent off! 👀 | Leeds 3-0 Fulham | Premie",
+"Haaland scores brace to beat Tigers! | Manchester City 2-1 Hull City |",
+"Sakamoto grabs last-gasp point for Coventry! 😱  | B'mouth 1-1 Coventry",
+"Barnes brace as Magpies thump 10-player Bees! | Brentford 1-4 Newcastl",
 "Predicting The BIGGEST January Transfer In EACH Position! 🔥 | Saturday",
-"The 5 players Arsenal MUST SIGN in January! 💰 | Saturday Social",
+"The five players Arsenal MUST SIGN in January! 💰 | Saturday Social",
 "David Raya's honest opinion on whether Arsenal will retain Premier Lea",
-"Sandro Tonali RANKS the Premier League's BEST midfielders ⭐️",
-"Palmer & Rogers Chelsea Gym Challenge ft. Harry Pinero and Max Khadar ",
-"“Alex Ferguson knows me better than I know myself” | Eric Cantona open",
-"Scoring ICONIC goals with RONALDINHO! 🇧🇷",
-"\"Man Utd can go to Arsenal and win\" | Can Cunha repeat his 87th-Minute"
+"Sandro Tonali RANKS the Premier League's BEST midfielders ⭐️"
 ],
 "@premierleague": [
 "FPL Deadline Countdown | Last-Minute Advice | GW16",
