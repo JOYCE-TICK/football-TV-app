@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T23:53+00:00",
+"updated": "2026-12-19T05:43+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -632,11 +632,46 @@
 "fifa.friendly:401930977": 1
 },
 "blocked_in_BE": {
-"eng.1:401879205": [
-"Sky Sports Premier League: GOOOOOD win for Tigers over toothless Tottenham! 🎭 | Hull 2-"
-],
 "ned.1:401875503": [
 "ESPN NL: AANVAL UIT HET BOEKJE IN DEGRADATIEKRAKER 👏📚 | Samenvatting "
+],
+"nba:401910133": [
+"NBA: THUNDER at HORNETS | FULL GAME HIGHLIGHTS | December 18, 202"
+],
+"nba:401910135": [
+"NBA: KNICKS at WIZARDS | FULL GAME HIGHLIGHTS | December 18, 2026"
+],
+"nba:401910139": [
+"NBA: EXTENDED: WARRIORS at RAPTORS | FULL GAME HIGHLIGHTS | Decem",
+"NBA: WARRIORS at RAPTORS | FULL GAME HIGHLIGHTS | December 18, 20"
+],
+"nba:401910136": [
+"NBA: JAZZ at CELTICS | FULL GAME HIGHLIGHTS | December 18, 2026"
+],
+"nba:401910137": [
+"NBA: MAGIC at NETS | FULL GAME HIGHLIGHTS | December 18, 2026"
+],
+"nba:401910138": [
+"NBA: CAVALIERS at PISTONS | FULL GAME HIGHLIGHTS | December 18, 2"
+],
+"nba:401910134": [
+"NBA: CLIPPERS at HEAT | FULL GAME HIGHLIGHTS | December 18, 2026"
+],
+"nba:401910140": [
+"NBA: ROCKETS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 18, 2"
+],
+"nba:401910141": [
+"NBA: SUNS at BUCKS | FULL GAME HIGHLIGHTS | December 18, 2026"
+],
+"nba:401910142": [
+"NBA: EXTENDED: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | De",
+"NBA: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 18,"
+],
+"nba:401910143": [
+"NBA: KINGS at PELICANS | FULL GAME HIGHLIGHTS | December 18, 2026"
+],
+"nba:401910144": [
+"NBA: BULLS at SPURS | FULL GAME HIGHLIGHTS | December 18, 2026"
 ],
 "nba:401910130": [
 "NBA: TRAIL BLAZERS at PACERS | FULL GAME HIGHLIGHTS | December 17"
@@ -654,15 +689,6 @@
 ],
 "nba:401910118": [
 "NBA: CLIPPERS at HORNETS | FULL GAME HIGHLIGHTS | December 16, 20"
-],
-"nba:401910119": [
-"NBA: SUNS at PISTONS | FULL GAME HIGHLIGHTS | December 16, 2026"
-],
-"nba:401910120": [
-"NBA: WARRIORS at PACERS | FULL GAME HIGHLIGHTS | December 16, 202"
-],
-"nba:401910121": [
-"NBA: CAVALIERS at MAGIC | FULL GAME HIGHLIGHTS | December 16, 202"
 ],
 "nba:401910122": [
 "NBA: MAVERICKS at NETS | FULL GAME HIGHLIGHTS | December 16, 2026"
@@ -686,17 +712,9 @@
 "NBA: BUCKS at ROCKETS | FULL GAME HIGHLIGHTS | December 16, 2026"
 ],
 "nba:401910129": [
+"NBA: EXTENDED: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | De",
+"NBA: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 18,",
 "NBA: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 16,"
-],
-"nba:401910115": [
-"NBA: SPURS at CAVALIERS | FULL GAME HIGHLIGHTS | December 15, 202"
-],
-"nba:401910116": [
-"NBA: NUGGETS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 1"
-],
-"nba:401910107": [
-"NBA: EXTENDED: WIZARDS at CELTICS | FULL GAME HIGHLIGHTS | Decemb",
-"NBA: WIZARDS at CELTICS | FULL GAME HIGHLIGHTS | December 16, 202"
 ]
 },
 "errors": [
@@ -709,7 +727,7 @@
 "“Alex Ferguson knows me better than I know myself” | Eric Cantona open",
 "Scoring ICONIC goals with RONALDINHO! 🇧🇷",
 "\"Man Utd can go to Arsenal and win\" | Can Cunha repeat his 87th-Minute",
-"Can ex-Premier League manager REMEMBER his FORMER PLAYERS? | Remember ",
+"Can ex-Premier League manager spot his FORMER PLAYERS? | Remember Me G",
 "Stephen Bunting VS Liverpool FC Darts Challenge! 🎯",
 "How Unai Emery's tactics have UNLOCKED Nicolas Jackson at Aston Villa!"
 ],
