@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T18:48+00:00",
+"updated": "2026-12-19T23:30+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -590,6 +590,31 @@
 "url": "https://www.youtube.com/watch?v=qHqI_EFffkY",
 "title": "Wild Turnaround In Emilian Derby! | SASSUOLO-PARMA | HIGHLIGHTS | Serie A 2026/27",
 "channel": "Serie A"
+},
+"esp.1:401882760": {
+"url": "https://www.youtube.com/watch?v=1cfSjBqnm5o",
+"title": "CA OSASUNA 1 - 3 VILLARREAL CF | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882762": {
+"url": "https://www.youtube.com/watch?v=y4r-IIDVqWY",
+"title": "FC BARCELONA 3 - 0 REAL SOCIEDAD | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ger.1:401884699": {
+"url": "https://www.youtube.com/watch?v=x-60PtVXA_U",
+"title": "Nkunku stars as Leipzig knock Dortmund off top spot! | RB LEIPZIG - BORUSSIA DORTMUND | Highlights",
+"channel": "Bundesliga"
+},
+"ita.1:401875044": {
+"url": "https://www.youtube.com/watch?v=4Q19WexL1jM",
+"title": "Pulisic And Paz On Target At San Siro | MILAN-COMO | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401874813": {
+"url": "https://www.youtube.com/watch?v=Ra8aiwdMw6A",
+"title": "Juve Strikers Sink Roma | ROMA-JUVENTUS | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
 }
 },
 "tried": {
@@ -658,7 +683,12 @@
 "wta:187617": 1,
 "ned.1:401875511": 1,
 "eng.1:401878740": 1,
-"eng.1:401879201": 1
+"eng.1:401879201": 1,
+"ned.1:401875510": 1,
+"bel.1:401878911": 1,
+"bel.1:401878912": 1,
+"ned.1:401875508": 1,
+"wta:187616": 1
 },
 "blocked_in_BE": {
 "eng.1:401879203": [
@@ -666,6 +696,15 @@
 ],
 "eng.1:401879201": [
 "Sky Sports Premier League: Calvert-Lewin brace & Robinson sent off! 👀 | Leeds 3-0 Fulha"
+],
+"eng.1:401879200": [
+"Sky Sports Premier League: Cody Gakpo scores twice to haunt Spurs | Liverpool 2-1 Spurs"
+],
+"ned.1:401875508": [
+"ESPN NL: Milan Zonneveld ONBERISPELIJK vanaf de STIP! 🎯 | Samenvattin"
+],
+"ned.1:401875510": [
+"ESPN NL: STEUNBETUIGING aan ZWAAR GEBLESSEERDE Ringo Meerveld 👕💙 | Sa"
 ],
 "ned.1:401875503": [
 "ESPN NL: AANVAL UIT HET BOEKJE IN DEGRADATIEKRAKER 👏📚 | Samenvatting "
@@ -721,9 +760,6 @@
 "nba:401910117": [
 "NBA: EXTENDED: WIZARDS at CELTICS | FULL GAME HIGHLIGHTS | Decemb"
 ],
-"nba:401910122": [
-"NBA: MAVERICKS at NETS | FULL GAME HIGHLIGHTS | December 16, 2026"
-],
 "nba:401910123": [
 "NBA: SPURS at RAPTORS | FULL GAME HIGHLIGHTS | December 16, 2026"
 ],
@@ -751,24 +787,24 @@
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"A Christmas race at the Etihad 🎄",
+"Can Trey Nyoni become one of the BEST number sixes in the world? 👀",
+"\"It's a penalty\" Jamie Redknapp and Daniel Sturridge debate Spurs pena",
+"\"Gakpo was clinical!\" | Jamie Redknapp & Daniel Sturridge analyse Live",
+"Cody Gakpo scores twice to haunt Spurs | Liverpool 2-1 Spurs | Premier",
 "Calvert-Lewin brace & Robinson sent off! 👀 | Leeds 3-0 Fulham | Premie",
 "Haaland scores brace to beat Tigers! | Manchester City 2-1 Hull City |",
-"Sakamoto grabs last-gasp point for Coventry! 😱  | B'mouth 1-1 Coventry",
-"Barnes brace as Magpies thump 10-player Bees! | Brentford 1-4 Newcastl",
-"Predicting The BIGGEST January Transfer In EACH Position! 🔥 | Saturday",
-"The five players Arsenal MUST SIGN in January! 💰 | Saturday Social",
-"David Raya's honest opinion on whether Arsenal will retain Premier Lea",
-"Sandro Tonali RANKS the Premier League's BEST midfielders ⭐️"
+"Sakamoto grabs last-gasp point for Coventry! 😱  | B'mouth 1-1 Coventry"
 ],
 "@premierleague": [
+"Cody Gakpo's Dancing Feet 🕺🦶",
 "FPL Deadline Countdown | Last-Minute Advice | GW16",
 "Matheus Cunha DANCES at the Emirates! 🏄‍♂️",
 "Just David De Gea Doing His Job… 🧤🚫",
 "Rock, Paper, Scissors, SHOOT? 😂",
 "Arsenal Fans Had NO IDEA What Was Coming... | Arsenal v Man Utd 2023/2",
 "Breaking Down THAT Nicolas Jackson Hat-Trick 🎩✨",
-"Asking Premier League Players Random Questions! | On The Spot",
-"How To Bolster Your BENCH! | FPL Podcast 2026/7"
+"Asking Premier League Players Random Questions! | On The Spot"
 ]
 }
 }
