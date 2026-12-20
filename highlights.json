@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T12:51+00:00",
+"updated": "2026-12-20T18:49+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -620,6 +620,41 @@
 "url": "https://www.youtube.com/watch?v=a_WjehYKc_I",
 "title": "Flagg scores a career-high 48 | Mavericks vs. Bulls Highlights",
 "channel": "ESPN Australia"
+},
+"esp.1:401882759": {
+"url": "https://www.youtube.com/watch?v=L1D_s0Cr0Pw",
+"title": "RAYO VALLECANO 3 - 2 MÁLAGA CF | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882764": {
+"url": "https://www.youtube.com/watch?v=4YJIo8-_ikU",
+"title": "CELTA 0 - 2 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ger.1:401884697": {
+"url": "https://www.youtube.com/watch?v=T-6DUjyVg3A",
+"title": "LAST-MINUTE DERBY-DRAMA! | SC FREIBURG - VFB STUTTGART | Highlights | Matchday 14 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ger.1:401884694": {
+"url": "https://www.youtube.com/watch?v=X64A8mBMd3M",
+"title": "DAGHIM Strikes Beautiful! | UNION BERLIN - HOFFENHEIM | Highlights | MD 14 – Bundesliga 2026/27",
+"channel": "Bundesliga"
+},
+"ita.1:401874836": {
+"url": "https://www.youtube.com/watch?v=ApETvtHeOkw",
+"title": "Comeback Win For Bologna! | FIORENTINA-BOLOGNA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401874785": {
+"url": "https://www.youtube.com/watch?v=jNS4rwrJ3MQ",
+"title": "Mandragora Does It For Toro! | TORINO-CAGLIARI | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401875118": {
+"url": "https://www.youtube.com/watch?v=Fr-ErhDB2Cw",
+"title": "Varela The Hero AGAIN! | VENEZIA-MONZA | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
 }
 },
 "tried": {
@@ -699,6 +734,15 @@
 "nba:401910145": 2
 },
 "blocked_in_BE": {
+"eng.1:401878739": [
+"Sky Sports Premier League: Gomez brace as Brighton THRASH Ipswich! 💥 | Brighton 4-0 Ips"
+],
+"eng.1:401879198": [
+"Sky Sports Premier League: Forest survive nervy end to secure win! | Nottingham Forest "
+],
+"eng.1:401878738": [
+"Sky Sports Premier League: Black Cats CLAW Eagles & equalise late! | Sunderland 2-2 Cry"
+],
 "eng.1:401879203": [
 "Sky Sports Premier League: Barnes brace as Magpies thump 10-player Bees! | Brentford 1-"
 ],
@@ -707,6 +751,12 @@
 ],
 "eng.1:401879200": [
 "Sky Sports Premier League: Cody Gakpo scores twice to haunt Spurs | Liverpool 2-1 Spurs"
+],
+"ned.1:401875509": [
+"ESPN NL: SHAQUEEL VAN PERSIE PAKT OLIEDOMME RODE KAART!🟨🟥 | Samenvatt"
+],
+"ned.1:401875504": [
+"ESPN NL: THOM VAN BERGEN WEER TREFZEKER VOOR FC GRONINGEN🔥 | Samenvat"
 ],
 "ned.1:401875508": [
 "ESPN NL: Milan Zonneveld ONBERISPELIJK vanaf de STIP! 🎯 | Samenvattin"
@@ -774,25 +824,24 @@
 "nba:401910132": [
 "NBA: HAWKS at NUGGETS | FULL GAME HIGHLIGHTS | December 17, 2026"
 ],
-"nba:401910117": [
-"NBA: EXTENDED: WIZARDS at CELTICS | FULL GAME HIGHLIGHTS | Decemb"
-],
 "nba:401910129": [
 "NBA: EXTENDED: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | De",
 "NBA: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 18,"
 ]
 },
-"errors": [],
+"errors": [
+"search To Be Continued Zhou Yuelong Wu Yize: HTTP Error 400: Bad Request {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Request contains an invalid argument.\",\n    \"errors\": [\n      {\n        \"message\": \"Request contains an invalid argument.\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"Full-time scenes as Arsenal go six points clear and Man Utd are bottom",
+"A disagreement between Roy Keane & Ian Wright on Man Utd's penalty 👀",
+"Forest survive nervy end to secure win! | Nottingham Forest 2-1 Everto",
+"Black Cats CLAW Eagles & equalise late! | Sunderland 2-2 Crystal Palac",
+"Gomez brace as Brighton THRASH Ipswich! 💥 | Brighton 4-0 Ipswich | Pre",
+"What would Roy Keane say if he was in the Manchester United dressing r",
 "Jurrien Timber looks ahead to Arsenal's HUGE clash with Man Utd 👀",
-"A Christmas race at the Etihad 🎄",
-"Can Trey Nyoni become one of the best number sixes in the world? 👀",
-"\"It's a penalty\" Jamie Redknapp and Daniel Sturridge debate Spurs pena",
-"\"Barcola has to do better\" | Sturridge & Redknapp discuss Liverpool's ",
-"Cody Gakpo scores twice to haunt Spurs | Liverpool 2-1 Spurs | Premier",
-"Calvert-Lewin brace & Robinson sent off! 👀 | Leeds 3-0 Fulham | Premie",
-"Haaland scores brace to beat Tigers! | Manchester City 2-1 Hull City |"
+"A Christmas race at the Etihad 🎄"
 ],
 "@premierleague": [
 "Haaland's Off-the-Ball Movement Is INSANE 👀",
