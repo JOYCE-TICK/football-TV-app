@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T18:49+00:00",
+"updated": "2026-12-20T23:50+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -655,6 +655,56 @@
 "url": "https://www.youtube.com/watch?v=Fr-ErhDB2Cw",
 "title": "Varela The Hero AGAIN! | VENEZIA-MONZA | HIGHLIGHTS | Serie A 2026/27",
 "channel": "Serie A"
+},
+"eng.1:401879204": {
+"url": "https://www.youtube.com/watch?v=vyaozargqF8",
+"title": "\"Man Utd cannot concede those two goals\" Pochettino frustrated after Arsenal loss",
+"channel": "Sky Sports Premier League"
+},
+"esp.1:401882766": {
+"url": "https://www.youtube.com/watch?v=0rOsyl858kw",
+"title": "DEPORTIVO ALAVÉS 2 - 0 ELCHE CF | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882761": {
+"url": "https://www.youtube.com/watch?v=kqgtiQ4Fnpk",
+"title": "GETAFE CF 1 - 0 LEVANTE UD | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"esp.1:401882763": {
+"url": "https://www.youtube.com/watch?v=Y4707hCQ3as",
+"title": "RC DEPORTIVO 0 - 3 REAL MADRID | RESUMEN LALIGA EA SPORTS",
+"channel": "LALIGA EA SPORTS"
+},
+"ger.1:401884693": {
+"url": "https://www.youtube.com/watch?v=BEtKOwpf41s",
+"title": "SCHALKE FINALLY SCORES AT HOME! | SCHALKE 04 - BORUSSIA M'GLADBACH | Highlights | MD 14 – Bundesliga",
+"channel": "Bundesliga"
+},
+"ger.1:401884696": {
+"url": "https://www.youtube.com/watch?v=Vqofn9vylBY",
+"title": "Wild 5-Goal Battle! | FC AUGSBURG - SC PADERBORN | Highlights | Matchday 14 – Bundesliga 2026/27",
+"channel": "Bundesliga"
+},
+"ger.1:401884695": {
+"url": "https://www.youtube.com/watch?v=dt2uCqqHFO0",
+"title": "Stunning Comeback! | MAINZ 05 - 1. FC KÖLN | Highlights | Matchday 14 – Bundesliga 2026/27",
+"channel": "Bundesliga"
+},
+"ita.1:401875045": {
+"url": "https://www.youtube.com/watch?v=B9amJp_SV7U",
+"title": "Udinese Claim First Away Win | GENOA-UDINESE | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ita.1:401874777": {
+"url": "https://www.youtube.com/watch?v=GMQVzvfaQkw",
+"title": "Points Shared In Four-Goal Thriller | ATALANTA-NAPOLI | HIGHLIGHTS | Serie A 2026/27",
+"channel": "Serie A"
+},
+"ned.1:401875505": {
+"url": "https://www.youtube.com/watch?v=SUU7duMKAUs",
+"title": "PSV versterkt zijn leidersplaats - Samenvatting: PSV - Zwolle",
+"channel": "Play Sports"
 }
 },
 "tried": {
@@ -731,7 +781,11 @@
 "wta:187616": 1,
 "nba:401910148": 2,
 "nba:401910146": 2,
-"nba:401910145": 2
+"nba:401910145": 2,
+"nba:401910151": 1,
+"nba:401910150": 1,
+"nba:401910149": 1,
+"snooker:02734ef9-0312-44a7-a7c8-00610ea1fbe4": 1
 },
 "blocked_in_BE": {
 "eng.1:401878739": [
@@ -758,6 +812,9 @@
 "ned.1:401875504": [
 "ESPN NL: THOM VAN BERGEN WEER TREFZEKER VOOR FC GRONINGEN🔥 | Samenvat"
 ],
+"ned.1:401875507": [
+"ESPN NL: 🟥 ROOD voor YVES BISSOUMA, meer dan 40 (!) SCHOTEN 🫨 | Samen"
+],
 "ned.1:401875508": [
 "ESPN NL: Milan Zonneveld ONBERISPELIJK vanaf de STIP! 🎯 | Samenvattin"
 ],
@@ -766,6 +823,15 @@
 ],
 "ned.1:401875503": [
 "ESPN NL: AANVAL UIT HET BOEKJE IN DEGRADATIEKRAKER 👏📚 | Samenvatting "
+],
+"nba:401910149": [
+"NBA: WIZARDS at NETS | FULL GAME HIGHLIGHTS | December 20, 2026"
+],
+"nba:401910150": [
+"NBA: ROCKETS at RAPTORS | FULL GAME HIGHLIGHTS | December 20, 202"
+],
+"nba:401910151": [
+"NBA: SUNS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 20, 2026"
 ],
 "nba:401910145": [
 "NBA: TRAIL BLAZERS at HORNETS | FULL GAME HIGHLIGHTS | December 1"
@@ -829,29 +895,27 @@
 "NBA: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 18,"
 ]
 },
-"errors": [
-"search To Be Continued Zhou Yuelong Wu Yize: HTTP Error 400: Bad Request {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Request contains an invalid argument.\",\n    \"errors\": [\n      {\n        \"message\": \"Request contains an invalid argument.\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
-],
+"errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
-"Full-time scenes as Arsenal go six points clear and Man Utd are bottom",
-"A disagreement between Roy Keane & Ian Wright on Man Utd's penalty 👀",
-"Forest survive nervy end to secure win! | Nottingham Forest 2-1 Everto",
-"Black Cats CLAW Eagles & equalise late! | Sunderland 2-2 Crystal Palac",
-"Gomez brace as Brighton THRASH Ipswich! 💥 | Brighton 4-0 Ipswich | Pre",
-"What would Roy Keane say if he was in the Manchester United dressing r",
-"Jurrien Timber looks ahead to Arsenal's HUGE clash with Man Utd 👀",
-"A Christmas race at the Etihad 🎄"
+"Gary Neville dissects Manchester United being rock-bottom at Christmas",
+"Christos Tzolis is buzzing after scoring his first Arsenal goal agains",
+"\"Man Utd cannot concede those two goals\" Pochettino frustrated after A",
+"\"It's not a penalty\" Roy Keane, Ian Wright and Micah Richards debate p",
+"\"Just because you're pals with him\" 😡 Keane and Micah heated debate ov",
+"What's the DNA of a Manchester United player?",
+"Bruno Fernandes believes Manchester United will get out of the relegat",
+"Havertz goal decisive as Gunners leave Red Devils bottom | Arsenal 3-2"
 ],
 "@premierleague": [
+"Gabriel And Konsa Make HUGE Identical Tackle 🧱💪",
+"ALL The Weekend's Goals From Matchweek 16 | 2026/27 Premier League Hig",
+"Tzolis' First Goal For Arsenal Was SPECIAL 🥇👏",
 "Haaland's Off-the-Ball Movement Is INSANE 👀",
 "Andoni Iraola Reacts To Liverpool 2-1 Spurs WINNER! 🤩",
 "Cody Gakpo's Dancing Feet 🕺🦶",
 "FPL Deadline Countdown | Last-Minute Advice | GW16",
-"Matheus Cunha DANCES at the Emirates! 🏄‍♂️",
-"Just David De Gea Doing His Job… 🧤🚫",
-"Rock, Paper, Scissors, SHOOT? 😂",
-"Arsenal Fans Had NO IDEA What Was Coming... | Arsenal v Man Utd 2023/2"
+"Matheus Cunha DANCES at the Emirates! 🏄‍♂️"
 ]
 }
 }
