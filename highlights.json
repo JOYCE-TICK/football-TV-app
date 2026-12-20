@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T23:30+00:00",
+"updated": "2026-12-20T05:38+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -615,6 +615,11 @@
 "url": "https://www.youtube.com/watch?v=Ra8aiwdMw6A",
 "title": "Juve Strikers Sink Roma | ROMA-JUVENTUS | HIGHLIGHTS | Serie A 2026/27",
 "channel": "Serie A"
+},
+"nba:401910147": {
+"url": "https://www.youtube.com/watch?v=a_WjehYKc_I",
+"title": "Flagg scores a career-high 48 | Mavericks vs. Bulls Highlights",
+"channel": "ESPN Australia"
 }
 },
 "tried": {
@@ -684,11 +689,14 @@
 "ned.1:401875511": 1,
 "eng.1:401878740": 1,
 "eng.1:401879201": 1,
-"ned.1:401875510": 1,
+"ned.1:401875510": 2,
 "bel.1:401878911": 1,
 "bel.1:401878912": 1,
 "ned.1:401875508": 1,
-"wta:187616": 1
+"wta:187616": 1,
+"nba:401910148": 1,
+"nba:401910146": 1,
+"nba:401910145": 1
 },
 "blocked_in_BE": {
 "eng.1:401879203": [
@@ -708,6 +716,15 @@
 ],
 "ned.1:401875503": [
 "ESPN NL: AANVAL UIT HET BOEKJE IN DEGRADATIEKRAKER 👏📚 | Samenvatting "
+],
+"nba:401910145": [
+"NBA: TRAIL BLAZERS at HORNETS | FULL GAME HIGHLIGHTS | December 1"
+],
+"nba:401910146": [
+"NBA: MAGIC at HAWKS | FULL GAME HIGHLIGHTS | December 19, 2026"
+],
+"nba:401910148": [
+"NBA: LAKERS at NUGGETS | FULL GAME HIGHLIGHTS | December 19, 2026"
 ],
 "nba:401910133": [
 "NBA: THUNDER at HORNETS | FULL GAME HIGHLIGHTS | December 18, 202"
@@ -760,24 +777,6 @@
 "nba:401910117": [
 "NBA: EXTENDED: WIZARDS at CELTICS | FULL GAME HIGHLIGHTS | Decemb"
 ],
-"nba:401910123": [
-"NBA: SPURS at RAPTORS | FULL GAME HIGHLIGHTS | December 16, 2026"
-],
-"nba:401910124": [
-"NBA: JAZZ at BULLS | FULL GAME HIGHLIGHTS | December 16, 2026"
-],
-"nba:401910125": [
-"NBA: HEAT at GRIZZLIES | FULL GAME HIGHLIGHTS | December 16, 2026"
-],
-"nba:401910126": [
-"NBA: KNICKS at PELICANS | FULL GAME HIGHLIGHTS | December 16, 202"
-],
-"nba:401910127": [
-"NBA: KINGS at THUNDER | FULL GAME HIGHLIGHTS | December 16, 2026"
-],
-"nba:401910128": [
-"NBA: BUCKS at ROCKETS | FULL GAME HIGHLIGHTS | December 16, 2026"
-],
 "nba:401910129": [
 "NBA: EXTENDED: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | De",
 "NBA: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 18,",
@@ -797,14 +796,14 @@
 "Sakamoto grabs last-gasp point for Coventry! 😱  | B'mouth 1-1 Coventry"
 ],
 "@premierleague": [
+"Andoni Iraola Reacts To Liverpool 2-1 Spurs WINNER! 🤩",
 "Cody Gakpo's Dancing Feet 🕺🦶",
 "FPL Deadline Countdown | Last-Minute Advice | GW16",
 "Matheus Cunha DANCES at the Emirates! 🏄‍♂️",
 "Just David De Gea Doing His Job… 🧤🚫",
 "Rock, Paper, Scissors, SHOOT? 😂",
 "Arsenal Fans Had NO IDEA What Was Coming... | Arsenal v Man Utd 2023/2",
-"Breaking Down THAT Nicolas Jackson Hat-Trick 🎩✨",
-"Asking Premier League Players Random Questions! | On The Spot"
+"Breaking Down THAT Nicolas Jackson Hat-Trick 🎩✨"
 ]
 }
 }
