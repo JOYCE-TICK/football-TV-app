@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T23:50+00:00",
+"updated": "2026-12-21T06:18+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -705,6 +705,11 @@
 "url": "https://www.youtube.com/watch?v=SUU7duMKAUs",
 "title": "PSV versterkt zijn leidersplaats - Samenvatting: PSV - Zwolle",
 "channel": "Play Sports"
+},
+"nba:401910156": {
+"url": "https://www.youtube.com/watch?v=I40IOSnTNxs",
+"title": "JAYSON TATUM &amp; PAUL GEORGE COMBINE FOR 65 PTS! Pistons vs. Celtics Highlights",
+"channel": "ESPN Australia"
 }
 },
 "tried": {
@@ -785,7 +790,11 @@
 "nba:401910151": 1,
 "nba:401910150": 1,
 "nba:401910149": 1,
-"snooker:02734ef9-0312-44a7-a7c8-00610ea1fbe4": 1
+"snooker:02734ef9-0312-44a7-a7c8-00610ea1fbe4": 1,
+"nba:401910158": 1,
+"nba:401910157": 1,
+"nba:401910154": 1,
+"nba:401910155": 1
 },
 "blocked_in_BE": {
 "eng.1:401878739": [
@@ -833,6 +842,24 @@
 "nba:401910151": [
 "NBA: SUNS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 20, 2026"
 ],
+"nba:401910152": [
+"NBA: JAZZ at CAVALIERS | FULL GAME HIGHLIGHTS | December 20, 2026"
+],
+"nba:401910153": [
+"NBA: KINGS at HEAT | FULL GAME HIGHLIGHTS | December 20, 2026"
+],
+"nba:401910154": [
+"NBA: THUNDER at HAWKS | FULL GAME HIGHLIGHTS | December 20, 2026"
+],
+"nba:401910155": [
+"NBA: SPURS at PELICANS | FULL GAME HIGHLIGHTS | December 20, 2026"
+],
+"nba:401910157": [
+"NBA: WARRIORS at BUCKS | FULL GAME HIGHLIGHTS | December 20, 2026"
+],
+"nba:401910158": [
+"NBA: PACERS at CLIPPERS | FULL GAME HIGHLIGHTS | December 20, 202"
+],
 "nba:401910145": [
 "NBA: TRAIL BLAZERS at HORNETS | FULL GAME HIGHLIGHTS | December 1"
 ],
@@ -879,20 +906,6 @@
 ],
 "nba:401910144": [
 "NBA: BULLS at SPURS | FULL GAME HIGHLIGHTS | December 18, 2026"
-],
-"nba:401910130": [
-"NBA: TRAIL BLAZERS at PACERS | FULL GAME HIGHLIGHTS | December 17"
-],
-"nba:401910131": [
-"NBA: EXTENDED: MAVERICKS at 76ERS | FULL GAME HIGHLIGHTS | Decemb",
-"NBA: MAVERICKS at 76ERS | FULL GAME HIGHLIGHTS | December 17, 202"
-],
-"nba:401910132": [
-"NBA: HAWKS at NUGGETS | FULL GAME HIGHLIGHTS | December 17, 2026"
-],
-"nba:401910129": [
-"NBA: EXTENDED: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | De",
-"NBA: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 18,"
 ]
 },
 "errors": [],
