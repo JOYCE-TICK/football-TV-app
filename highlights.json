@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T16:12+00:00",
+"updated": "2026-12-21T23:15+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -799,9 +799,17 @@
 "nba:401910158": 2,
 "nba:401910157": 2,
 "nba:401910155": 2,
-"nba:401910152": 1
+"nba:401910152": 1,
+"eng.1:401879202": 1,
+"esp.1:401882765": 1,
+"snooker:c2062f12-2507-4f2c-9db2-a625f04fbd6a": 1,
+"snooker:f855aed4-a2f1-4640-8add-f57f899b795f": 1,
+"snooker:b3dd1be4-b4d4-43d9-863e-69582414c5a7": 1
 },
 "blocked_in_BE": {
+"eng.1:401879202": [
+"Sky Sports Premier League: Alysson on fire as 10-player Villa hold on! 🔥 | Chelsea 0-2 "
+],
 "eng.1:401878739": [
 "Sky Sports Premier League: Gomez brace as Brighton THRASH Ipswich! 💥 | Brighton 4-0 Ips"
 ],
@@ -815,7 +823,7 @@
 "Sky Sports Premier League: Barnes brace as Magpies thump 10-player Bees! | Brentford 1-"
 ],
 "eng.1:401879201": [
-"Sky Sports Premier League: Calvert-Lewin brace & Robinson sent off! 👀 | Leeds 3-0 Fulha"
+"Sky Sports Premier League: Calvert-Lewin at the double & Robinson sent off!  | Leeds 3-"
 ],
 "eng.1:401879200": [
 "Sky Sports Premier League: Cody Gakpo scores twice to haunt Spurs | Liverpool 2-1 Spurs"
@@ -913,24 +921,24 @@
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"\"This is my day enjoying Christmas\" | Unai Emery is feeling good after",
+"Alysson was absolutely loving it at full-time! 👏",
+"Alysson on fire as 10-player Villa hold on! 🔥 | Chelsea 0-2 Aston Vill",
+"“Man Utd’s defence will take them down!” | Carra & Nev Arsenal 3-2 Man",
+"\"Huge result for Liverpool and Iraola\" | Jamie Carragher analyses Live",
+"\"My team would beat you up!\" 😤 | Jamie Carragher & Gary Neville's Team",
 "“I told you the Grinch would be here this Christmas!” 🤣",
-"Should Ipswich turn to Roy Keane as their new manager? 😅",
-"Roy Keane, Micah Richards & Ian Wright FULL Super Sunday post-match | ",
-"Gary Neville dissects Manchester United being rock-bottom at Christmas",
-"Christos Tzolis is buzzing after scoring his first Arsenal goal agains",
-"\"Man Utd cannot concede those two goals\" Pochettino frustrated after A",
-"\"It's not a penalty\" Roy Keane, Ian Wright and Micah Richards debate p",
-"\"Just because you're pals with him\" 😡 Keane and Micah heated debate ov"
+"Should Ipswich turn to Roy Keane as their new manager? 😅"
 ],
 "@premierleague": [
+"Bouaddi Stopped The Danger ⚠️",
 "90 Minutes of WILD Added Time Moments in the Premier League!",
 "How Close Was This Haaland Goal 😱",
 "Gabriel And Konsa Make HUGE Identical Tackle 🧱💪",
 "ALL The Weekend's Goals From Matchweek 16 | 2026/27 Premier League Hig",
 "Tzolis' First Goal For Arsenal Was SPECIAL 🥇👏",
 "Haaland's Off-the-Ball Movement Is INSANE 👀",
-"Andoni Iraola Reacts To Liverpool 2-1 Spurs WINNER! 🤩",
-"Cody Gakpo's Dancing Feet 🕺🦶"
+"Andoni Iraola Reacts To Liverpool 2-1 Spurs WINNER! 🤩"
 ]
 }
 }
