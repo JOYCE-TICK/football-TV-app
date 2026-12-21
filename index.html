@@ -65,6 +65,24 @@ main{padding:14px max(4vw,12px) calc(100px + env(safe-area-inset-bottom));max-wi
 .wm:first-of-type{border-top:0}.wm:hover{background:light-dark(#f1f5ef,#1b2822)}
 .wm .k{font:700 15px "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
 .wm .k.live{color:var(--live)}.wm .l{font-size:11px;color:var(--mute);display:block}
+.wbar{display:flex;margin-bottom:10px}.wseg{display:flex;flex:1;max-width:420px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px}
+.wseg button{flex:1;border:0;background:none;border-radius:8px;min-height:40px;font-weight:600;font-size:15px}
+.wseg button[aria-pressed=true]{background:var(--pitch);color:var(--chalk)}
+.wlgd{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.wchip,.wt{background:light-dark(var(--b),var(--bD));color:light-dark(var(--t),var(--tD))}
+.wchip{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid light-dark(var(--bd),var(--bdD))}
+.wday{margin-top:12px}.wdh{display:flex;justify-content:space-between;align-items:baseline;width:100%;border:0;background:none;padding:4px 2px 6px;text-align:left;min-height:36px}
+.wdh b{font:700 18px "Barlow Condensed",sans-serif}.wdh span{font-size:13px;color:var(--mute)}
+.wday.today .wdh b{color:var(--win)}
+.wgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}.wgrid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:700px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.wgrid.two{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.wt{display:flex;align-items:center;gap:10px;width:100%;border:0;border-left:5px solid light-dark(var(--bd),var(--bdD));border-radius:0 8px 8px 0;padding:8px 10px;min-height:48px;text-align:left}
+.wt.star{box-shadow:inset 0 0 0 2px var(--live)}
+.wk{font:700 16px "Barlow Condensed",sans-serif;min-width:40px;font-variant-numeric:tabular-nums;white-space:nowrap}.wk.live{color:var(--live)}
+.wb{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0;font-size:15px;line-height:1.25}
+.wc{width:24px;height:24px;object-fit:contain;flex:none}.wi{display:grid;place-items:center;border-radius:50%;font-size:9px;font-weight:700;background:rgba(255,255,255,.6);color:inherit}
+.wv{font:700 15px "Barlow Condensed",sans-serif;opacity:.8;padding:0 2px}
+.wn{font-weight:600}
 .empty{color:var(--mute);font-size:13px;padding:10px}
 .ov{position:fixed;inset:0;background:rgba(5,15,10,.55);z-index:10;display:none;align-items:flex-end;justify-content:center}
 .ov.open{display:flex}
@@ -199,7 +217,7 @@ const seenSp=store.get('sports',storedSel?['football']:[]);
 for(const k in SPORTS)if(!seenSp.includes(k))SPORTS[k].def.forEach(x=>sel.add(x));
 store.set('sports',Object.keys(SPORTS));store.set('sel',[...sel]);
 
-const state={sport:SPORTS[store.get('sport')]?store.get('sport'):'football',view:store.get('view','day'),date:startOfDay(new Date()),sel,key:store.get('key',''),
+const state={wkmode:['logo','name','both'].includes(store.get('wkmode'))?store.get('wkmode'):'both',sport:SPORTS[store.get('sport')]?store.get('sport'):'football',view:store.get('view','day'),date:startOfDay(new Date()),sel,key:store.get('key',''),
  pin:store.get('pin','Belgium, France, Netherlands, United Kingdom, England'),teams:store.get('teams',{}),showHidden:false,ytpkg:store.get('ytpkg','com.vanced.android.youtube')};
 const S=()=>SPORTS[state.sport];
 const tk=t=>t.id||t.name;
@@ -349,12 +367,33 @@ function renderDay(){
  return[...groups].sort((a,b)=>LG[a[1][0].lg].i-LG[b[1][0].lg].i||a[1][0].t-b[1][0].t).map(([k,ms])=>{const f=ms[0];
   return`<section class="lg"><h2>${esc(f.grpN||LG[f.lg].n)} <span>${esc(f.grpSub??LG[f.lg].g)}</span></h2><div class="list">${ms.sort((a,b)=>starred(b)-starred(a)||a.t-b.t).map(rowDay).join('')}</div></section>`}).join('')+hid;
 }
+/* ---- week view: days stacked, tiles tinted per league; show logos, names or both ---- */
+/* [light bg, light band, light text, dark bg, dark band, dark text] */
+const PAL={purple:['#EEEDFE','#534AB7','#26215C','#2B2566','#AFA9EC','#EEEDFE'],amber:['#FDF3E3','#EFA94A','#5C3A0A','#4A3210','#F0B867','#FBE8CC'],
+ red:['#FCEBEB','#A32D2D','#501313','#561717','#F09595','#FCEBEB'],blue:['#E6F1FB','#185FA5','#042C53','#0A3358','#85B7EB','#E6F1FB'],
+ teal:['#E1F5EE','#0F6E56','#04342C','#073F35','#5DCAA5','#E1F5EE'],green:['#EAF3DE','#3B6D11','#173404','#1D3D08','#97C459','#EAF3DE'],
+ pink:['#FBEAF0','#993556','#4B1528','#52182D','#ED93B1','#FBEAF0'],navy:['#E8EAF6','#283593','#151B4D','#1A2052','#9FA8DA','#E8EAF6'],
+ yellow:['#FFF8D6','#C9A400','#4A3D00','#3D3300','#E6C84A','#FFF6CC'],gray:['#EFEFEF','#5E5E5E','#2C2C2C','#333','#B3B3B3','#EFEFEF'],
+ cyan:['#E0F7FA','#00838F','#00363A','#08393D','#4DD0E1','#E0F7FA'],lime:['#F4F9E3','#7C9A1E','#2E3A08','#2F3A0C','#C5E064','#F4F9E3']};
+const LCOL={'eng.1':'purple','esp.1':'amber','ger.1':'red','uefa.champions':'blue','uefa.nations':'teal','ita.1':'green','fra.1':'navy','bel.1':'yellow',
+ 'uefa.europa':'pink','uefa.europa.conf':'lime','ned.1':'cyan','fifa.friendly':'gray'};
+const PALK=Object.keys(PAL);
+const lcol=lg=>PAL[LCOL[lg]||PALK[(LG[lg]?.i||0)%PALK.length]];
+const lstyle=lg=>{const c=lcol(lg);return`--b:${c[0]};--bd:${c[1]};--t:${c[2]};--bD:${c[3]};--bdD:${c[4]};--tD:${c[5]}`};
+const initials=t=>esc(String(t.short||t.name||'?').replace(/[^\p{L}\p{N} ]/gu,'').split(/\s+/).map(w=>w[0]).join('').slice(0,3).toUpperCase()||'?');
+const crest=t=>t.logo?`<img class="wc" src="${esc(t.logo)}" alt="">`:`<span class="wc wi">${initials(t)}</span>`;
 function renderWeek(){
- const m0=monday(state.date),today=new Date(),sp=S();
- return`<div class="week" id="week">${[0,1,2,3,4,5,6].map(i=>{
-  const d=addDays(m0,i),ms=visible(matches.filter(m=>sameDay(m.t,d))).sort((a,b)=>starred(b)-starred(a)||a.t-b.t);
-  return`<div class="day${sameDay(d,today)?' today':''}" data-d="${ymd(d)}"><button data-go="${ymd(d)}"><b>${d.toLocaleDateString([], {weekday:'long'})}</b><span>${d.toLocaleDateString([], {day:'numeric',month:'short'})} · ${ms.length} ${ms.length===1?sp.one:sp.many}</span></button>
-  ${ms.length?ms.map(m=>`<button class="wm${starred(m)?' star':''}" data-id="${esc(m.id)}"><span class="k${m.state==='in'?' live':''}">${m.state==='pre'?hm(m.t):m.state==='in'?'LIVE':esc(ftLabel(m))}</span> ${esc(m.home.short)} ${m.state==='pre'?'–':`<b>${esc(m.home.score)}–${esc(m.away.score)}</b>`} ${esc(m.away.short)}<span class="l">${esc(m.grpN||LG[m.lg].n)}</span></button>`).join(''):`<div class="empty">No ${sp.many}</div>`}</div>`}).join('')}</div>`;
+ const m0=monday(state.date),today=new Date(),sp=S(),mode=state.wkmode;
+ const wk=[0,1,2,3,4,5,6].map(i=>{const d=addDays(m0,i);return[d,visible(matches.filter(m=>sameDay(m.t,d))).sort((a,b)=>starred(b)-starred(a)||a.t-b.t)]});
+ const lgs=[...new Set(wk.flatMap(([,ms])=>ms.map(m=>m.lg)))].sort((a,b)=>LG[a].i-LG[b].i);
+ const team=t=>mode==='logo'?crest(t):mode==='name'?`<span class="wn">${esc(t.short)}</span>`:`${crest(t)}<span class="wn">${esc(t.short)}</span>`;
+ const tile=m=>{const mid=m.state==='pre'?(mode==='logo'?'v':'–'):`${esc(m.home.score)}–${esc(m.away.score)}`;
+  const k=m.state==='pre'?hm(m.t):m.state==='in'?'LIVE':esc(ftLabel(m));
+  return`<button class="wt${starred(m)?' star':''}" style="${lstyle(m.lg)}" data-id="${esc(m.id)}" aria-label="${esc(m.home.name)} v ${esc(m.away.name)}, ${esc(m.grpN||LG[m.lg].n)}"><span class="wk${m.state==='in'?' live':''}">${k}</span><span class="wb">${team(m.home)}<span class="wv">${mid}</span>${team(m.away)}</span></button>`};
+ return`<div class="wbar"><div class="wseg" role="group" aria-label="Show">${[['logo','Logos'],['name','Names'],['both','Both']].map(([v,l])=>`<button data-wk="${v}" aria-pressed="${mode===v}">${l}</button>`).join('')}</div></div>
+ ${lgs.length?`<div class="wlgd">${lgs.map(lg=>`<span class="wchip" style="${lstyle(lg)}">${esc(LG[lg].n)}</span>`).join('')}</div>`:''}
+ ${wk.map(([d,ms])=>`<section class="wday${sameDay(d,today)?' today':''}"><button class="wdh" data-go="${ymd(d)}"><b>${esc(d.toLocaleDateString([], {weekday:'short',day:'numeric',month:'short'}))}</b><span>${sameDay(d,today)?'Today · ':''}${ms.length} ${ms.length===1?sp.one:sp.many}</span></button>
+  ${ms.length?`<div class="wgrid${mode==='logo'?' two':''}">${ms.map(tile).join('')}</div>`:''}</section>`).join('')}`;
 }
 function header(){
  const d=state.date,wk=state.view==='week',sp=S();
@@ -378,7 +417,7 @@ function render(){
  let err=errors.length?`<div class="err">Couldn't load: ${esc(errors.join(', '))}. Pull again in a moment, or untick them.</div>`:'';
  if(state.sport==='snooker'&&snookerNote)err=`<div class="err">${esc(snookerNote)}</div>`;
  $('#main').innerHTML=err+(state.view==='day'?renderDay():renderWeek());
- if(state.view==='week'){const t=document.querySelector('.day.today');if(t)t.scrollIntoView({inline:'start',block:'nearest'})}
+
 }
 
 
@@ -580,6 +619,7 @@ document.addEventListener('keydown',e=>{
 });
 document.addEventListener('input',e=>{if(e.target.id==='tq')drawTeams(teamsLg)});
 document.addEventListener('click',e=>{
+ const wb=e.target.closest('[data-wk]');if(wb){state.wkmode=wb.dataset.wk;store.set('wkmode',state.wkmode);return render()}
  const t=e.target.closest('[data-sp],[data-id],[data-go],[data-close],[data-all],[data-none],[data-settings],[data-team],[data-teams],[data-lt],[data-back],#openL,#togH,#sSave');if(!t)return;
  if(t.dataset.sp)return setSport(t.dataset.sp);
  if(t.dataset.team){const tm=t.dataset.team==='0'?cur.home:cur.away;setTeam(tm,t.dataset.s);render();return openMatch(cur.id)}
