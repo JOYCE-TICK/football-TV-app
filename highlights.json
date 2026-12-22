@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T23:15+00:00",
+"updated": "2026-12-22T07:01+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -804,7 +804,12 @@
 "esp.1:401882765": 1,
 "snooker:c2062f12-2507-4f2c-9db2-a625f04fbd6a": 1,
 "snooker:f855aed4-a2f1-4640-8add-f57f899b795f": 1,
-"snooker:b3dd1be4-b4d4-43d9-863e-69582414c5a7": 1
+"snooker:b3dd1be4-b4d4-43d9-863e-69582414c5a7": 1,
+"nba:401910168": 1,
+"nba:401910167": 1,
+"nba:401910164": 1,
+"nba:401910165": 1,
+"nba:401910166": 1
 },
 "blocked_in_BE": {
 "eng.1:401879202": [
@@ -846,6 +851,39 @@
 "ned.1:401875503": [
 "ESPN NL: AANVAL UIT HET BOEKJE IN DEGRADATIEKRAKER 👏📚 | Samenvatting "
 ],
+"nba:401910159": [
+"NBA: 76ERS at HORNETS | FULL GAME HIGHLIGHTS | December 21, 2026"
+],
+"nba:401910160": [
+"NBA: KNICKS at CAVALIERS | FULL GAME HIGHLIGHTS | December 21, 20"
+],
+"nba:401910161": [
+"NBA: KINGS at MAGIC | FULL GAME HIGHLIGHTS | December 21, 2026"
+],
+"nba:401910162": [
+"NBA: TRAIL BLAZERS at NETS | FULL GAME HIGHLIGHTS | December 21, "
+],
+"nba:401910163": [
+"NBA: EXTENDED: BULLS at HEAT | FULL GAME HIGHLIGHTS | December 21",
+"NBA: BULLS at HEAT | FULL GAME HIGHLIGHTS | December 21, 2026"
+],
+"nba:401910164": [
+"NBA: EXTENDED: SUNS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | Dece",
+"NBA: SUNS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 21, 2"
+],
+"nba:401910165": [
+"NBA: GRIZZLIES at PELICANS | FULL GAME HIGHLIGHTS | December 21, "
+],
+"nba:401910166": [
+"NBA: BUCKS at SPURS | FULL GAME HIGHLIGHTS | December 21, 2026"
+],
+"nba:401910167": [
+"NBA: EXTENDED: PACERS at LAKERS | FULL GAME HIGHLIGHTS | December",
+"NBA: PACERS at LAKERS | FULL GAME HIGHLIGHTS | December 21, 2026"
+],
+"nba:401910168": [
+"NBA: NUGGETS at CLIPPERS | FULL GAME HIGHLIGHTS | December 21, 20"
+],
 "nba:401910149": [
 "NBA: WIZARDS at NETS | FULL GAME HIGHLIGHTS | December 20, 2026"
 ],
@@ -869,76 +907,29 @@
 ],
 "nba:401910158": [
 "NBA: PACERS at CLIPPERS | FULL GAME HIGHLIGHTS | December 20, 202"
-],
-"nba:401910145": [
-"NBA: TRAIL BLAZERS at HORNETS | FULL GAME HIGHLIGHTS | December 1"
-],
-"nba:401910146": [
-"NBA: MAGIC at HAWKS | FULL GAME HIGHLIGHTS | December 19, 2026"
-],
-"nba:401910148": [
-"NBA: LAKERS at NUGGETS | FULL GAME HIGHLIGHTS | December 19, 2026"
-],
-"nba:401910133": [
-"NBA: THUNDER at HORNETS | FULL GAME HIGHLIGHTS | December 18, 202"
-],
-"nba:401910135": [
-"NBA: KNICKS at WIZARDS | FULL GAME HIGHLIGHTS | December 18, 2026"
-],
-"nba:401910139": [
-"NBA: EXTENDED: WARRIORS at RAPTORS | FULL GAME HIGHLIGHTS | Decem",
-"NBA: WARRIORS at RAPTORS | FULL GAME HIGHLIGHTS | December 18, 20"
-],
-"nba:401910136": [
-"NBA: JAZZ at CELTICS | FULL GAME HIGHLIGHTS | December 18, 2026"
-],
-"nba:401910137": [
-"NBA: MAGIC at NETS | FULL GAME HIGHLIGHTS | December 18, 2026"
-],
-"nba:401910138": [
-"NBA: CAVALIERS at PISTONS | FULL GAME HIGHLIGHTS | December 18, 2"
-],
-"nba:401910134": [
-"NBA: CLIPPERS at HEAT | FULL GAME HIGHLIGHTS | December 18, 2026"
-],
-"nba:401910140": [
-"NBA: ROCKETS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 18, 2"
-],
-"nba:401910141": [
-"NBA: SUNS at BUCKS | FULL GAME HIGHLIGHTS | December 18, 2026"
-],
-"nba:401910142": [
-"NBA: EXTENDED: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | De",
-"NBA: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 18,"
-],
-"nba:401910143": [
-"NBA: KINGS at PELICANS | FULL GAME HIGHLIGHTS | December 18, 2026"
-],
-"nba:401910144": [
-"NBA: BULLS at SPURS | FULL GAME HIGHLIGHTS | December 18, 2026"
 ]
 },
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"Who has been the best player in the Premier League this season? | Carr",
+"\"I'm sick of players trying to get players sent off!\" | Carra full Che",
 "\"This is my day enjoying Christmas\" | Unai Emery is feeling good after",
 "Alysson was absolutely loving it at full-time! 👏",
 "Alysson on fire as 10-player Villa hold on! 🔥 | Chelsea 0-2 Aston Vill",
 "“Man Utd’s defence will take them down!” | Carra & Nev Arsenal 3-2 Man",
 "\"Huge result for Liverpool and Iraola\" | Jamie Carragher analyses Live",
-"\"My team would beat you up!\" 😤 | Jamie Carragher & Gary Neville's Team",
-"“I told you the Grinch would be here this Christmas!” 🤣",
-"Should Ipswich turn to Roy Keane as their new manager? 😅"
+"\"My team would beat you up!\" 😤 | Jamie Carragher & Gary Neville's Team"
 ],
 "@premierleague": [
+"This Zion Suzuki Triple Save 🤯",
 "Bouaddi Stopped The Danger ⚠️",
 "90 Minutes of WILD Added Time Moments in the Premier League!",
 "How Close Was This Haaland Goal 😱",
 "Gabriel And Konsa Make HUGE Identical Tackle 🧱💪",
 "ALL The Weekend's Goals From Matchweek 16 | 2026/27 Premier League Hig",
 "Tzolis' First Goal For Arsenal Was SPECIAL 🥇👏",
-"Haaland's Off-the-Ball Movement Is INSANE 👀",
-"Andoni Iraola Reacts To Liverpool 2-1 Spurs WINNER! 🤩"
+"Haaland's Off-the-Ball Movement Is INSANE 👀"
 ]
 }
 }
