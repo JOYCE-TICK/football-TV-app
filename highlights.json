@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T15:58+00:00",
+"updated": "2026-12-25T21:36+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -850,12 +850,17 @@
 "nba:401910176": 2,
 "nba:401910177": 2,
 "nba:401910178": 2,
-"nba:401910179": 1,
-"nba:401910172": 1,
-"nba:401910173": 1,
-"nba:401910174": 1
+"nba:401910179": 2,
+"nba:401910172": 2,
+"nba:401910173": 2,
+"nba:401910174": 2,
+"nba:401909097": 1
 },
 "blocked_in_BE": {
+"nba:401909097": [
+"NBA: EXTENDED: SPURS at KNICKS | FULL GAME HIGHLIGHTS | December ",
+"NBA: SPURS at KNICKS | FULL GAME HIGHLIGHTS | December 25, 2026"
+],
 "nba:401910172": [
 "NBA: PISTONS at HAWKS | FULL GAME HIGHLIGHTS | December 23, 2026"
 ],
@@ -897,13 +902,6 @@
 ],
 "nba:401910186": [
 "NBA: WARRIORS at CLIPPERS | FULL GAME HIGHLIGHTS | December 23, 2"
-],
-"nba:401910169": [
-"NBA: RAPTORS at WIZARDS | FULL GAME HIGHLIGHTS | December 22, 202"
-],
-"nba:401910171": [
-"NBA: EXTENDED: MAVERICKS at WARRIORS | FULL GAME HIGHLIGHTS | Dec",
-"NBA: MAVERICKS at WARRIORS | FULL GAME HIGHLIGHTS | December 22, "
 ]
 },
 "errors": [],
@@ -919,14 +917,14 @@
 "Mikel Arteta gets Arsenal Christmas presents & answers related questio"
 ],
 "@premierleague": [
+"Wirtz & Barcola FILTHY FOOTWORK! 🫨",
 "Kevin De Bruyne's INCREDIBLE Return! 🤩",
 "Standing Offside... BY CHOICE?! 😲",
 "Arsenal’s Football Is Just Different 😳",
 "Dan Burn Asked The Referee If He Could... 😅",
 "YOUR Boxing Day Game Plan 🎄| FPL Pod 2026/27",
 "Bruno Fernandes Rabona 🤤",
-"Alex Scott Names the FASTEST Player He's Played With",
-"Carlos Tevez 🆚 Man Utd"
+"Alex Scott Names the FASTEST Player He's Played With"
 ]
 }
 }
