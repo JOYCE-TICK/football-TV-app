@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T23:14+00:00",
+"updated": "2026-12-25T06:57+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -845,30 +845,13 @@
 "nba:401910185": 2,
 "nba:401910183": 2,
 "nba:401910180": 2,
-"nba:401910181": 1,
-"nba:401910182": 1,
-"nba:401910176": 1,
-"nba:401910177": 1
+"nba:401910181": 2,
+"nba:401910182": 2,
+"nba:401910176": 2,
+"nba:401910177": 2,
+"nba:401910178": 1
 },
 "blocked_in_BE": {
-"eng.1:401878739": [
-"Sky Sports Premier League: Gomez brace as Brighton THRASH Ipswich! 💥 | Brighton 4-0 Ips"
-],
-"eng.1:401879198": [
-"Sky Sports Premier League: Forest survive nervy end to secure win! | Nottingham Forest "
-],
-"eng.1:401878738": [
-"Sky Sports Premier League: Black Cats CLAW Eagles & equalise late! | Sunderland 2-2 Cry"
-],
-"ned.1:401875509": [
-"ESPN NL: SHAQUEEL VAN PERSIE PAKT OLIEDOMME RODE KAART!🟨🟥 | Samenvatt"
-],
-"ned.1:401875504": [
-"ESPN NL: THOM VAN BERGEN WEER TREFZEKER VOOR FC GRONINGEN🔥 | Samenvat"
-],
-"ned.1:401875507": [
-"ESPN NL: 🟥 ROOD voor YVES BISSOUMA, meer dan 40 (!) SCHOTEN 🫨 | Samen"
-],
 "nba:401910172": [
 "NBA: PISTONS at HAWKS | FULL GAME HIGHLIGHTS | December 23, 2026"
 ],
