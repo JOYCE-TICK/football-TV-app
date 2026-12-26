@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T16:39+00:00",
+"updated": "2026-12-26T20:28+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -872,9 +872,29 @@
 "nba:401909097": 2,
 "nba:401909101": 2,
 "nba:401909100": 2,
-"bel.1:401878906": 1
+"bel.1:401878906": 1,
+"eng.1:401878733": 1,
+"bel.1:401878902": 1,
+"eng.1:401879197": 1,
+"eng.1:401878734": 1,
+"eng.1:401879196": 1
 },
 "blocked_in_BE": {
+"eng.1:401879197": [
+"Sky Sports Premier League: Sadiki STUNNER helps Black Cats to big win 🚀 | Everton 0-2 S"
+],
+"eng.1:401878734": [
+"Sky Sports Premier League: Kostoulas shines as Seagulls thump Cottagers ⭐️ | Fulham 0-4"
+],
+"eng.1:401879196": [
+"Sky Sports Premier League: Managerless Tractor Boys hold Bees to draw 💪 | Ipswich 0-0 B"
+],
+"eng.1:401878731": [
+"Sky Sports Premier League: Maddison nets winner in end-to-end affair! 🔥 | Tottenham 1-0"
+],
+"eng.1:401878733": [
+"Sky Sports Premier League: Controversial Hull equaliser denies Reds win 😮 | Hull 1-1 Li"
+],
 "nba:401909097": [
 "NBA: EXTENDED: SPURS at KNICKS | FULL GAME HIGHLIGHTS | December ",
 "NBA: SPURS at KNICKS | FULL GAME HIGHLIGHTS | December 25, 2026"
@@ -891,14 +911,14 @@
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
-"One Player EVERY Premier League Club MUST SIGN in January… 👀 | Saturda",
-"The Premier League Team Of The Season SO FAR! 💫 | Saturday Social",
-"Senne Lammens on what has changed at Man Utd behind the scenes since M",
-"The BEST Premier League goals of 2026 ft Szoboszlai, Cherki, Gomez & m",
-"Mauricio Pochettino reveals his January plans to get Man Utd off the b",
-"Merse reminisces about living with Paul Gascoigne 🏡",
-"The truth behind Paul Merson's Arsenal departure | Transfer 360",
-"What Christmas presents would Everton players buy for each other? 🎁🎅"
+"Andoni Iraola fuming with officials after Liverpool's controversial dr",
+"Joe Gomez frustrated after Hull's controversial equaliser against Live",
+"Controversial Hull equaliser denies Reds win 😮 | Hull 1-1 Liverpool | ",
+"Andoni Iraola was not happy at full-time after Liverpool's draw at Hul",
+"Sadiki STUNNER helps Black Cats to big win 🚀 | Everton 0-2 Sunderland ",
+"Kostoulas shines as Seagulls thump Cottagers ⭐️ | Fulham 0-4 Brighton ",
+"Managerless Tractor Boys hold Bees to draw 💪 | Ipswich 0-0 Brentford |",
+"Maddison nets winner in end-to-end affair! 🔥 | Tottenham 1-0 Bournemou"
 ],
 "@premierleague": [
 "INCREDIBLE Premier League Boxing Day Goals",
