@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T21:36+00:00",
+"updated": "2026-12-26T02:38+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -854,33 +854,21 @@
 "nba:401910172": 2,
 "nba:401910173": 2,
 "nba:401910174": 2,
-"nba:401909097": 1
+"nba:401909097": 2,
+"nba:401909099": 1,
+"nba:401909098": 1
 },
 "blocked_in_BE": {
 "nba:401909097": [
 "NBA: EXTENDED: SPURS at KNICKS | FULL GAME HIGHLIGHTS | December ",
 "NBA: SPURS at KNICKS | FULL GAME HIGHLIGHTS | December 25, 2026"
 ],
-"nba:401910172": [
-"NBA: PISTONS at HAWKS | FULL GAME HIGHLIGHTS | December 23, 2026"
+"nba:401909098": [
+"NBA: EXTENDED: HEAT at CELTICS | FULL GAME HIGHLIGHTS | December ",
+"NBA: HEAT at CELTICS | FULL GAME HIGHLIGHTS | December 25, 2026"
 ],
-"nba:401910173": [
-"NBA: HORNETS at MAGIC | FULL GAME HIGHLIGHTS | December 23, 2026"
-],
-"nba:401910174": [
-"NBA: CAVALIERS at WIZARDS | FULL GAME HIGHLIGHTS | December 23, 2"
-],
-"nba:401910176": [
-"NBA: SPURS at NETS | FULL GAME HIGHLIGHTS | December 23, 2026"
-],
-"nba:401910177": [
-"NBA: BULLS at HEAT | FULL GAME HIGHLIGHTS | December 23, 2026"
-],
-"nba:401910178": [
-"NBA: JAZZ at KNICKS | FULL GAME HIGHLIGHTS | December 23, 2026"
-],
-"nba:401910179": [
-"NBA: ROCKETS at 76ERS | FULL GAME HIGHLIGHTS | December 23, 2026"
+"nba:401909099": [
+"NBA: 76ERS at LAKERS | FULL GAME HIGHLIGHTS | December 25, 2026"
 ],
 "nba:401910180": [
 "NBA: RAPTORS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 23, 2"
