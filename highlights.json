@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T13:57+00:00",
+"updated": "2026-12-27T19:08+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -750,6 +750,11 @@
 "url": "https://www.youtube.com/watch?v=5o927382_d8",
 "title": "Aston Villa breidt zijn ongeslagen reeks uit - Samenvatting: Aston Villa - Leeds",
 "channel": "Play Sports"
+},
+"eng.1:401878736": {
+"url": "https://www.youtube.com/watch?v=b78yFkUIoQQ",
+"title": "João Pedro loodst Chelsea eigenhandig naar de zege - Samenvatting: Coventry - Chelsea",
+"channel": "Play Sports"
 }
 },
 "tried": {
@@ -877,9 +882,16 @@
 "bel.1:401878902": 1,
 "eng.1:401879197": 1,
 "eng.1:401878734": 1,
-"eng.1:401879196": 1
+"eng.1:401879196": 1,
+"eng.1:401879195": 1,
+"bel.1:401878905": 1,
+"fifa.friendly:401931475": 1,
+"bel.1:401878901": 1
 },
 "blocked_in_BE": {
+"eng.1:401879195": [
+"Sky Sports Premier League: Rashford stunner as Man Utd out of bottom three! 🔥 | Man Utd"
+],
 "eng.1:401879197": [
 "Sky Sports Premier League: Sadiki STUNNER helps Black Cats to big win 🚀 | Everton 0-2 S"
 ],
@@ -936,29 +948,27 @@
 "NBA: NUGGETS at WARRIORS | FULL GAME HIGHLIGHTS | December 25, 20"
 ]
 },
-"errors": [
-"search Saudi Arabia Qatar: HTTP Error 400: Bad Request {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Request contains an invalid argument.\",\n    \"errors\": [\n      {\n        \"message\": \"Request contains an invalid argument.\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
-],
+"errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
-"Jamie Carragher meets Mikel Arteta | Boss | Episode 5",
-"“When you're at Chelsea, they demand you win trophies” 🏆 | Moisés Caic",
-"😂🕺",
-"Doku beauty spares Donnarumma’s blushes! 🔥 | Newcastle 1-2 Man City | ",
-"\"Look I don't score a lot but when I score I always try to make nice g",
-"Jamie Redknapp breaks down the controversial moment when Hull equalise",
-"Andoni Iraola fuming with officials after controversial goal cost Live",
-"Joe Gomez gives his point of view of controversial moment when Hull eq"
+"\"Rashford has the quality\" | Roy Keane & Ian Wright analyse Man Utd 2-",
+"Harry Maguire & Youri Tielemans react to Man Utd's huge win over Notti",
+"Rashford stunner as Man Utd out of bottom three! 🔥 | Man Utd 2-0 Fores",
+"Full-time scenes & immediate reaction as Man Utd move off the bottom o",
+"\"Even my dad is scared of Roy Keane!\" 😂",
+"Joao Pedro bags hat-trick on return! 🔥 | Coventry 1-3 Chelsea | Premie",
+"\"I'm BACK!\" 🇧🇷",
+"Gary Neville on what Manchester United need to do in January to surviv"
 ],
 "@premierleague": [
+"Accidental Skill or Pure Genius? 😅",
 "Szoboszlai's Hair Is OFF LIMITS 😂",
 "Haaland’s Movement Is SCARY! 🤯",
 "Unai Emery Punches The Air In Celebration 🤩",
 "INCREDIBLE Premier League Boxing Day Goals",
 "Haaland Couldn't Believe His Eyes! 🤯",
 "Wirtz & Barcola FILTHY FOOTWORK! 🫨",
-"Kevin De Bruyne's INCREDIBLE Return! 🤩",
-"Standing Offside... BY CHOICE?! 😲"
+"Kevin De Bruyne's INCREDIBLE Return! 🤩"
 ]
 }
 }
