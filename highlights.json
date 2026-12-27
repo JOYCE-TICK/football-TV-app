@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T20:28+00:00",
+"updated": "2026-12-27T00:01+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -895,6 +895,15 @@
 "eng.1:401878733": [
 "Sky Sports Premier League: Controversial Hull equaliser denies Reds win 😮 | Hull 1-1 Li"
 ],
+"eng.1:401878732": [
+"Sky Sports Premier League: Doku beauty spares Donnarumma’s blushes! 🔥 | Newcastle 1-2 M"
+],
+"nba:401910187": [
+"NBA: TRAIL BLAZERS at WIZARDS | FULL GAME HIGHLIGHTS | December 2"
+],
+"nba:401910188": [
+"NBA: HORNETS at HAWKS | FULL GAME HIGHLIGHTS | December 26, 2026"
+],
 "nba:401909097": [
 "NBA: EXTENDED: SPURS at KNICKS | FULL GAME HIGHLIGHTS | December ",
 "NBA: SPURS at KNICKS | FULL GAME HIGHLIGHTS | December 25, 2026"
@@ -908,27 +917,29 @@
 "NBA: NUGGETS at WARRIORS | FULL GAME HIGHLIGHTS | December 25, 20"
 ]
 },
-"errors": [],
+"errors": [
+"search Saudi Arabia Qatar: HTTP Error 400: Bad Request {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Request contains an invalid argument.\",\n    \"errors\": [\n      {\n        \"message\": \"Request contains an invalid argument.\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
-"Andoni Iraola fuming with officials after Liverpool's controversial dr",
-"Joe Gomez frustrated after Hull's controversial equaliser against Live",
+"😂🕺",
+"Doku beauty spares Donnarumma’s blushes! 🔥 | Newcastle 1-2 Man City | ",
+"\"Look I don't score a lot but when I score I always try to make nice g",
+"Jamie Redknapp breaks down the controversial moment when Hull equalise",
+"Andoni Iraola fuming with officials after controversial goal cost Live",
+"Joe Gomez gives his point of view of controversial moment when Hull eq",
 "Controversial Hull equaliser denies Reds win 😮 | Hull 1-1 Liverpool | ",
-"Andoni Iraola was not happy at full-time after Liverpool's draw at Hul",
-"Sadiki STUNNER helps Black Cats to big win 🚀 | Everton 0-2 Sunderland ",
-"Kostoulas shines as Seagulls thump Cottagers ⭐️ | Fulham 0-4 Brighton ",
-"Managerless Tractor Boys hold Bees to draw 💪 | Ipswich 0-0 Brentford |",
-"Maddison nets winner in end-to-end affair! 🔥 | Tottenham 1-0 Bournemou"
+"Andoni Iraola was not happy at full-time after Liverpool's draw at Hul"
 ],
 "@premierleague": [
+"Haaland’s Movement Is SCARY! 🤯",
+"Unai Emery Punches The Air In Celebration 🤩",
 "INCREDIBLE Premier League Boxing Day Goals",
 "Haaland Couldn't Believe His Eyes! 🤯",
 "Wirtz & Barcola FILTHY FOOTWORK! 🫨",
 "Kevin De Bruyne's INCREDIBLE Return! 🤩",
 "Standing Offside... BY CHOICE?! 😲",
-"Arsenal’s Football Is Just Different 😳",
-"Dan Burn Asked The Referee If He Could... 😅",
-"YOUR Boxing Day Game Plan 🎄| FPL Pod 2026/27"
+"Arsenal’s Football Is Just Different 😳"
 ]
 }
 }
