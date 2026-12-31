@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T01:18+00:00",
+"updated": "2026-12-31T09:51+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -800,6 +800,11 @@
 "url": "https://www.youtube.com/watch?v=EGuaQCG6LDY",
 "title": "Chelsea scoort prachtige doelpunten tegen Ipswich - Samenvatting: Ipswich - Chelsea",
 "channel": "Play Sports"
+},
+"nba:401910222": {
+"url": "https://www.youtube.com/watch?v=jPIFHqyVbSc",
+"title": "HISTORIC NIGHT IN CHICAGO! Bulls vs. Celtics Highlights",
+"channel": "ESPN Australia"
 }
 },
 "tried": {
@@ -955,7 +960,11 @@
 "nba:401910218": 2,
 "nba:401910215": 2,
 "eng.1:401878730": 1,
-"eng.1:401879193": 1
+"eng.1:401879193": 1,
+"nba:401910225": 1,
+"nba:401910223": 1,
+"nba:401910224": 1,
+"nba:401910221": 1
 },
 "blocked_in_BE": {
 "eng.1:401878730": [
@@ -978,6 +987,23 @@
 ],
 "eng.1:401878735": [
 "Sky Sports Premier League: Disasi header cancels out Havertz goal ❌ | Crystal Palace 1-"
+],
+"nba:401910220": [
+"NBA: PELICANS at PISTONS | FULL GAME HIGHLIGHTS | December 30, 20"
+],
+"nba:401910221": [
+"NBA: WIZARDS at RAPTORS | FULL GAME HIGHLIGHTS | December 30, 202"
+],
+"nba:401910223": [
+"NBA: EXTENDED: 76ERS at SUNS | FULL GAME HIGHLIGHTS | December 30",
+"NBA: 76ERS at SUNS | FULL GAME HIGHLIGHTS | December 30, 2026"
+],
+"nba:401910224": [
+"NBA: KNICKS at JAZZ | FULL GAME HIGHLIGHTS | December 30, 2026"
+],
+"nba:401910225": [
+"NBA: EXTENDED: ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | Decem",
+"NBA: ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | December 30, 20"
 ],
 "nba:401910212": [
 "NBA: MAGIC at HORNETS | FULL GAME HIGHLIGHTS | December 29, 2026"
@@ -1010,34 +1036,6 @@
 "nba:401910209": [
 "NBA: EXTENDED: WARRIORS at SUNS | FULL GAME HIGHLIGHTS | December",
 "NBA: WARRIORS at SUNS | FULL GAME HIGHLIGHTS | December 28, 2026"
-],
-"nba:401910196": [
-"NBA: WIZARDS at CAVALIERS | FULL GAME HIGHLIGHTS | December 27, 2"
-],
-"nba:401910197": [
-"NBA: HORNETS at HEAT | FULL GAME HIGHLIGHTS | December 27, 2026"
-],
-"nba:401910198": [
-"NBA: NETS at KNICKS | FULL GAME HIGHLIGHTS | December 27, 2026"
-],
-"nba:401910199": [
-"NBA: BUCKS at MAGIC | FULL GAME HIGHLIGHTS | December 27, 2026"
-],
-"nba:401910201": [
-"NBA: TRAIL BLAZERS at PISTONS | FULL GAME HIGHLIGHTS | December 2"
-],
-"nba:401910203": [
-"NBA: PACERS at NUGGETS | FULL GAME HIGHLIGHTS | December 27, 2026"
-],
-"nba:401910204": [
-"NBA: EXTENDED: TIMBERWOLVES at WARRIORS | FULL GAME HIGHLIGHTS | ",
-"NBA: TIMBERWOLVES at WARRIORS | FULL GAME HIGHLIGHTS | December 2"
-],
-"nba:401910205": [
-"NBA: 76ERS at CLIPPERS | FULL GAME HIGHLIGHTS | December 27, 2026"
-],
-"nba:401910206": [
-"NBA: GRIZZLIES at LAKERS | FULL GAME HIGHLIGHTS | December 27, 20"
 ]
 },
 "errors": [],
@@ -1053,14 +1051,14 @@
 "Burn sent off as Magpies blow 2-0 lead | Newcastle 2-2 Nottingham Fore"
 ],
 "@premierleague": [
+"Wirtz Does The Ozil Bounce 🤤",
 "EVERY Goal from Matchweek 18 | 2026/27 Premier League Highlights",
 "Rashford Finishes BEAUTIFUL Man Utd Move! 🔥",
 "Calvert-Lewin: Expert Number 9️⃣",
 "Man Utd Football Straight From Rio de Janeiro 🇧🇷",
 "Keep An Eye On Aaron Ramsey 👀",
 "Donnarumma Reacts To INCREDIBLE Rulli Save 😱",
-"FPL Deadline Countdown | Last-Minute Advice | GW18",
-"Midfielders Scoring Goals Strikers Dream Of 😮‍💨🔥"
+"FPL Deadline Countdown | Last-Minute Advice | GW18"
 ]
 }
 }
