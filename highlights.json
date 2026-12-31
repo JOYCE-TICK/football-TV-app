@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T19:53+00:00",
+"updated": "2026-12-31T01:18+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -785,6 +785,21 @@
 "url": "https://www.youtube.com/watch?v=fhSZq7cCED4",
 "title": "Flagg drops historic 39-POINT TRIBLE-DOUBLE | Mavericks vs. Heat Highlights",
 "channel": "ESPN Australia"
+},
+"eng.1:401879191": {
+"url": "https://www.youtube.com/watch?v=Q2WTIFSNllQ",
+"title": "Arsenal zet achterstand recht - Samenvatting: Fulham - Arsenal",
+"channel": "Play Sports"
+},
+"eng.1:401879194": {
+"url": "https://www.youtube.com/watch?v=1XWmxFxjeKM",
+"title": "La remontada des Reds – Résumé : Aston Villa-Liverpool",
+"channel": "Play Sports FR"
+},
+"eng.1:401879189": {
+"url": "https://www.youtube.com/watch?v=EGuaQCG6LDY",
+"title": "Chelsea scoort prachtige doelpunten tegen Ipswich - Samenvatting: Ipswich - Chelsea",
+"channel": "Play Sports"
 }
 },
 "tried": {
@@ -938,9 +953,23 @@
 "nba:401910219": 2,
 "nba:401910217": 2,
 "nba:401910218": 2,
-"nba:401910215": 2
+"nba:401910215": 2,
+"eng.1:401878730": 1,
+"eng.1:401879193": 1
 },
 "blocked_in_BE": {
+"eng.1:401878730": [
+"Sky Sports Premier League: Anthony curls in BEAUTY as Bees win on road! 🐝 | Coventry 1-"
+],
+"eng.1:401879193": [
+"Sky Sports Premier League: Cherries end seven-game winless run! ✅ | Crystal Palace 0-2 "
+],
+"eng.1:401879188": [
+"Sky Sports Premier League: Fernandes and Rashford on target! | Manchester United 2-0 Su"
+],
+"eng.1:401879187": [
+"Sky Sports Premier League: Burn sent off as Magpies blow 2-0 lead | Newcastle 2-2 Notti"
+],
 "eng.1:401879190": [
 "Sky Sports Premier League: Leeds THRASH Tigers in five-star performance! 🌟 | Hull 0-5 L"
 ],
@@ -949,24 +978,6 @@
 ],
 "eng.1:401878735": [
 "Sky Sports Premier League: Disasi header cancels out Havertz goal ❌ | Crystal Palace 1-"
-],
-"eng.1:401879197": [
-"Sky Sports Premier League: Sadiki STUNNER helps Black Cats to big win 🚀 | Everton 0-2 S"
-],
-"eng.1:401878734": [
-"Sky Sports Premier League: Kostoulas shines as Seagulls thump Cottagers ⭐️ | Fulham 0-4"
-],
-"eng.1:401879196": [
-"Sky Sports Premier League: Managerless Tractor Boys hold Bees to draw 💪 | Ipswich 0-0 B"
-],
-"eng.1:401878731": [
-"Sky Sports Premier League: Maddison nets winner in end-to-end affair! 🔥 | Tottenham 1-0"
-],
-"eng.1:401878733": [
-"Sky Sports Premier League: Controversial Hull equaliser denies Reds win 😮 | Hull 1-1 Li"
-],
-"eng.1:401878732": [
-"Sky Sports Premier League: Doku beauty spares Donnarumma’s blushes! 🔥 | Newcastle 1-2 M"
 ],
 "nba:401910212": [
 "NBA: MAGIC at HORNETS | FULL GAME HIGHLIGHTS | December 29, 2026"
@@ -1012,9 +1023,6 @@
 "nba:401910199": [
 "NBA: BUCKS at MAGIC | FULL GAME HIGHLIGHTS | December 27, 2026"
 ],
-"nba:401910200": [
-"NBA: JAZZ at KINGS | FULL GAME HIGHLIGHTS | December 27, 2026"
-],
 "nba:401910201": [
 "NBA: TRAIL BLAZERS at PISTONS | FULL GAME HIGHLIGHTS | December 2"
 ],
@@ -1035,24 +1043,24 @@
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
-"Gary Neville discusses Marcus Rashford's future & reflects on Man Utd ",
-"The BEST Sky Sports Premier League pundit moments of 2026! | Featuring",
-"New shirt for Erling... 😅👕",
-"Andy Robertson and Jamie Redknapp analyse Brighton's controversial equ",
-"Rulli keeps clean sheet in first PL start! | Everton 0-0 Man City | Pr",
-"Marmoush scores one chance and SQUANDERS another! 😳 | Spurs 1-1 Bright",
-"Leeds THRASH Tigers in five-star performance! 🌟 | Hull 0-5 Leeds | Pre",
-"\"I've never drunk a coffee in my life!\" 😳☕️ #football"
+"Pochettino labels Mainoo one of the best midfielders in the world 🌟",
+"Morgan Rogers is very happy with his goal against Ipswich! 🔥⚽️ #chelse",
+"Jamie Carragher critical of Liverpool's performance despite 5-2 win ag",
+"Reds come back to thrash 10-player Villa! | Aston Villa 2-5 Liverpool ",
+"Trey Nyoni and Lewis Koumas star in Liverpool's 5-2 win against Aston ",
+"Caicedo brace and Rogers STUNNER! 😍 | Ipswich 0-4 Chelsea | Premier Le",
+"Cherries end seven-game winless run! ✅ | Crystal Palace 0-2 Bournemout",
+"Burn sent off as Magpies blow 2-0 lead | Newcastle 2-2 Nottingham Fore"
 ],
 "@premierleague": [
+"EVERY Goal from Matchweek 18 | 2026/27 Premier League Highlights",
+"Rashford Finishes BEAUTIFUL Man Utd Move! 🔥",
 "Calvert-Lewin: Expert Number 9️⃣",
 "Man Utd Football Straight From Rio de Janeiro 🇧🇷",
 "Keep An Eye On Aaron Ramsey 👀",
 "Donnarumma Reacts To INCREDIBLE Rulli Save 😱",
 "FPL Deadline Countdown | Last-Minute Advice | GW18",
-"Midfielders Scoring Goals Strikers Dream Of 😮‍💨🔥",
-"Mazraoui INCREDIBLE Goal Line Clearance! 🇲🇦",
-"How Has He DENIED This Goal? 🚫"
+"Midfielders Scoring Goals Strikers Dream Of 😮‍💨🔥"
 ]
 }
 }
