@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:10+00:00",
+"updated": "2026-12-31T23:53+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -805,6 +805,11 @@
 "url": "https://www.youtube.com/watch?v=jPIFHqyVbSc",
 "title": "HISTORIC NIGHT IN CHICAGO! Bulls vs. Celtics Highlights",
 "channel": "ESPN Australia"
+},
+"nba:401910230": {
+"url": "https://www.youtube.com/watch?v=esloJAdDv8s",
+"title": "NUGGETS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 31, 2026",
+"channel": "NBA"
 }
 },
 "tried": {
@@ -965,7 +970,11 @@
 "nba:401910223": 2,
 "nba:401910224": 2,
 "nba:401910221": 2,
-"nba:401910220": 1
+"nba:401910220": 1,
+"nba:401910227": 1,
+"nba:401910228": 1,
+"nba:401910229": 1,
+"nba:401910226": 1
 },
 "blocked_in_BE": {
 "eng.1:401878730": [
@@ -988,6 +997,18 @@
 ],
 "eng.1:401878735": [
 "Sky Sports Premier League: Disasi header cancels out Havertz goal ❌ | Crystal Palace 1-"
+],
+"nba:401910226": [
+"NBA: SPURS at HORNETS | FULL GAME HIGHLIGHTS | December 31, 2026"
+],
+"nba:401910227": [
+"NBA: BUCKS at HAWKS | FULL GAME HIGHLIGHTS | December 31, 2026"
+],
+"nba:401910228": [
+"NBA: CLIPPERS at CAVALIERS | FULL GAME HIGHLIGHTS | December 31, "
+],
+"nba:401910229": [
+"NBA: MAGIC at PACERS | FULL GAME HIGHLIGHTS | December 31, 2026"
 ],
 "nba:401910220": [
 "NBA: PELICANS at PISTONS | FULL GAME HIGHLIGHTS | December 30, 20"
@@ -1028,28 +1049,21 @@
 "NBA: EXTENDED: ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | Decembe",
 "NBA: ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | December 29, 2026"
 ],
-"nba:401910207": [
-"NBA: PELICANS at RAPTORS | FULL GAME HIGHLIGHTS | December 28, 20"
-],
-"nba:401910208": [
-"NBA: CAVALIERS at CELTICS | FULL GAME HIGHLIGHTS | December 28, 2"
-],
 "nba:401910209": [
-"NBA: EXTENDED: WARRIORS at SUNS | FULL GAME HIGHLIGHTS | December",
-"NBA: WARRIORS at SUNS | FULL GAME HIGHLIGHTS | December 28, 2026"
+"NBA: EXTENDED: WARRIORS at SUNS | FULL GAME HIGHLIGHTS | December"
 ]
 },
 "errors": [],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
+"Gary Neville on whether Arsenal can win back-to-back Premier League ti",
 "Some things never change 🤩 Over six years later but almost identical f",
 "Can ex-Premier League manager spot his FORMER PLAYERS? | Remember Me G",
 "Have Manchester United turned a corner? | Gary Neville Podcast",
 "Harry Maguire looks back on signing for Hull City alongside Andrew Rob",
 "Harry Maguire on his £80m transfer to Man Utd 💰",
 "How Harry Maguire became the world's most expensive defender 💰 | Trans",
-"Pochettino labels Mainoo one of the best midfielders in the world 🌟",
-"Morgan Rogers is very happy with his goal against Ipswich! 🔥⚽️ #chelse"
+"Pochettino labels Mainoo one of the best midfielders in the world 🌟"
 ],
 "@premierleague": [
 "The BEST Premier League Goals Of 2026",
