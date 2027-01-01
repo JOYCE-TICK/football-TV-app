@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T23:53+00:00",
+"updated": "2027-01-01T07:38+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -974,7 +974,12 @@
 "nba:401910227": 1,
 "nba:401910228": 1,
 "nba:401910229": 1,
-"nba:401910226": 1
+"nba:401910226": 1,
+"atp:188957": 1,
+"wta:188957": 1,
+"atp:188959": 1,
+"wta:188959": 1,
+"atp:188955": 1
 },
 "blocked_in_BE": {
 "eng.1:401878730": [
@@ -995,9 +1000,6 @@
 "eng.1:401879186": [
 "Sky Sports Premier League: Marmoush scores one chance and SQUANDERS another! 😳 | Spurs "
 ],
-"eng.1:401878735": [
-"Sky Sports Premier League: Disasi header cancels out Havertz goal ❌ | Crystal Palace 1-"
-],
 "nba:401910226": [
 "NBA: SPURS at HORNETS | FULL GAME HIGHLIGHTS | December 31, 2026"
 ],
@@ -1009,6 +1011,19 @@
 ],
 "nba:401910229": [
 "NBA: MAGIC at PACERS | FULL GAME HIGHLIGHTS | December 31, 2026"
+],
+"nba:401910231": [
+"NBA: NETS at KINGS | FULL GAME HIGHLIGHTS | December 31, 2026"
+],
+"nba:401910232": [
+"NBA: LAKERS at PELICANS | FULL GAME HIGHLIGHTS | December 31, 202"
+],
+"nba:401910233": [
+"NBA: EXTENDED: HEAT at THUNDER | FULL GAME HIGHLIGHTS | December ",
+"NBA: HEAT at THUNDER | FULL GAME HIGHLIGHTS | December 31, 2026"
+],
+"nba:401910234": [
+"NBA: KNICKS at SUNS | FULL GAME HIGHLIGHTS | December 31, 2026"
 ],
 "nba:401910220": [
 "NBA: PELICANS at PISTONS | FULL GAME HIGHLIGHTS | December 30, 20"
@@ -1026,9 +1041,6 @@
 "nba:401910225": [
 "NBA: EXTENDED: ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | Decem",
 "NBA: ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | December 30, 20"
-],
-"nba:401910212": [
-"NBA: MAGIC at HORNETS | FULL GAME HIGHLIGHTS | December 29, 2026"
 ],
 "nba:401910213": [
 "NBA: CLIPPERS at PACERS | FULL GAME HIGHLIGHTS | December 29, 202"
@@ -1048,9 +1060,6 @@
 "nba:401910219": [
 "NBA: EXTENDED: ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | Decembe",
 "NBA: ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | December 29, 2026"
-],
-"nba:401910209": [
-"NBA: EXTENDED: WARRIORS at SUNS | FULL GAME HIGHLIGHTS | December"
 ]
 },
 "errors": [],
