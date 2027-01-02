@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T00:09+00:00",
+"updated": "2027-01-02T07:07+00:00",
 "channels": {
 "@ChampionsLeague": null,
 "@DAZNBelgie": null,
@@ -1008,6 +1008,25 @@
 "eng.1:401879186": [
 "Sky Sports Premier League: Marmoush scores one chance and SQUANDERS another! 😳 | Spurs "
 ],
+"nba:401910235": [
+"NBA: SPURS at WIZARDS | FULL GAME HIGHLIGHTS | January 1, 2027"
+],
+"nba:401910236": [
+"NBA: MAGIC at PISTONS | FULL GAME HIGHLIGHTS | January 1, 2027"
+],
+"nba:401910237": [
+"NBA: CLIPPERS at RAPTORS | FULL GAME HIGHLIGHTS | January 1, 2027"
+],
+"nba:401910238": [
+"NBA: EXTENDED: 76ERS at BUCKS | FULL GAME HIGHLIGHTS | January 1,",
+"NBA: 76ERS at BUCKS | FULL GAME HIGHLIGHTS | January 1, 2027"
+],
+"nba:401910239": [
+"NBA: MAVERICKS at ROCKETS | FULL GAME HIGHLIGHTS | January 1, 202"
+],
+"nba:401910240": [
+"NBA: CELTICS at JAZZ | FULL GAME HIGHLIGHTS | January 1, 2027"
+],
 "nba:401910226": [
 "NBA: SPURS at HORNETS | FULL GAME HIGHLIGHTS | December 31, 2026"
 ],
@@ -1049,22 +1068,14 @@
 "nba:401910225": [
 "NBA: EXTENDED: ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | Decem",
 "NBA: ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | December 30, 20"
-],
-"nba:401910217": [
-"NBA: NETS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 29, "
-],
-"nba:401910218": [
-"NBA: 76ERS at KINGS | FULL GAME HIGHLIGHTS | December 29, 2026"
-],
-"nba:401910219": [
-"NBA: EXTENDED: ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | Decembe",
-"NBA: ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | December 29, 2026"
 ]
 },
-"errors": [],
+"errors": [
+"search Saudi Arabia Jordan: HTTP Error 400: Bad Request {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Request contains an invalid argument.\",\n    \"errors\": [\n      {\n        \"message\": \"Request contains an invalid argument.\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+],
 "unmatched_sample": {
 "@SkySportsPremierLeague": [
-"\"Today it was more than football\" | Noah Okafor and Dominic Calvert-Le",
+"Dominic Calvert-Lewin's open and honest reflection over sad end to tim",
 "Longstaff scores BEAUTY as Peacocks win at home! 🔥 | Leeds 3-1 Everton",
 "Can Xabi Alonso Play Darts? Chelsea vs Saturday Social Darts Challenge",
 "1 Chaser VS The Liverpool Squad!",
